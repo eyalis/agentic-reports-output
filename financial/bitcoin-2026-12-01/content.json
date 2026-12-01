@@ -1,0 +1,117 @@
+{
+  "topic": "Bitcoin (BTC-USD)",
+  "date": "2026-12-01",
+  "generated_at": "1 de diciembre de 2026, 07:14 UTC",
+  "executive_summary": "BTC cotiza en vivo a USD 60.616,10 (07:14 UTC), con un rebote de +1,80% frente al cierre previo de USD 59.542,01 -tras un lunes 30-nov que cerró finalmente en USD 59.535,66 (cifra real de cierre, ligeramente por debajo del precio en vivo de USD 59.950,00 citado ayer a esa misma hora de la mañana). La novedad más concreta de hoy llena el vacío de datos señalado ayer: los ETFs spot de BTC en EE.UU. registraron un flujo neto de -USD 423,5M el 30-nov -el noveno día consecutivo de salidas netas-, con BlackRock IBIT liderando con -USD 410M y Ark21Shares (ARKB) con -USD 13,5M; el resto de los productos sin movimiento neto. Esto profundiza, no revierte, el deterioro de flujos ya reportado en días anteriores. En el frente de equities relacionadas con Bitcoin, el precio en vivo de Strategy (MSTR, vía el mismo tool de Yahoo Finance usado para BTC) cerró el 30-nov en USD 79,55 (-2,54%) -un dato nuevo y concreto: eso es aproximadamente 30% por debajo de los USD 114,41 a los que cotizaba a mediados de noviembre cuando se confirmó por primera vez su exclusión del índice MSCI USA, lo que sugiere que la presión sobre la acción excede largamente el efecto puntual de venta pasiva que JPMorgan estimó en ~USD 2.800M, y tiene más que ver con la debilidad general del activo y la compresión de su prima (mNAV) sobre sus tenencias de bitcoin que con el evento de índice en sí. No se encontró cobertura de prensa fechada y verificable sobre la reacción de mercado a la exclusión efectiva de hoy (1-dic, al cierre del 30-nov) -el precio en vivo de MSTR es la mejor referencia disponible por ahora; se recomienda revisar de nuevo en el reporte de mañana-. El Fear & Greed Index volvió a caer a 12 hoy (Extreme Fear), revirtiendo casi por completo el salto a 19 de ayer -un ida y vuelta que confirma que el sentimiento sigue frágil pese a la relativa estabilidad del precio en la semana-. La probabilidad de una subida de tasas de 25 puntos básicos en la reunión de la Fed del 8-9 de diciembre se ubica hoy en ~71,4% según CME FedWatch (Benzinga) -dentro del rango ya reportado ayer (71%-95% según el momento de corte), sin un cambio de magnitud significativo que amerite revisar la lectura de ayer-. No se encontraron opiniones nuevas y verificables de los expertos ya citados (Novogratz, Glassnode, Bitfinex Research, K33, Bitwise) desde el reporte de ayer, ni niveles técnicos adicionales: los USD 62.000 (alerta de Glassnode), USD 58.500 (mínimo de junio) y USD 53.700-53.200 (precio realizado, Glassnode/Bitfinex Research) siguen siendo el mapa de riesgo vigente sin actualización verificable hoy.",
+  "recent_context": [
+    {
+      "heading": "Nuevo: los ETFs spot de BTC extendieron a nueve días la racha de salidas netas -el dato diario que faltaba ayer",
+      "body": "El 30 de noviembre los ETFs spot de Bitcoin en EE.UU. registraron un flujo neto de -USD 423,5M, el noveno día consecutivo de salidas netas, según datos de SoSoValue/Farside citados por Kucoin. BlackRock IBIT lideró con -USD 410M y Ark21Shares (ARKB) aportó -USD 13,5M; el resto de los emisores no mostró movimiento neto ese día. Esta cifra confirma y profundiza -no revierte- el deterioro de flujos que ya se venía reportando, y responde directamente al vacío de datos señalado en el reporte de ayer (sin cifra diaria verificable para 28, 29 o 30 de noviembre al momento de esa edición)."
+    },
+    {
+      "heading": "Nuevo: MSTR profundiza su caída muy por encima de lo que explica el evento de índice MSCI",
+      "body": "El precio en vivo de Strategy (MSTR, vía Yahoo Finance) cerró el 30-nov en USD 79,55, una baja de -2,54% en el día. Es un dato nuevo no reportado antes en este workflow: comparado con los USD 114,41 a los que cotizaba a mediados de noviembre cuando se confirmó por primera vez la exclusión de MSCI, la acción acumula una caída adicional de aproximadamente 30% en poco más de dos semanas -muy por encima del efecto de venta pasiva que JPMorgan había estimado en ~USD 2.800M para el evento de índice en sí-. Esto apunta a que la debilidad de MSTR responde más a la caída general del precio de bitcoin y a la compresión de su prima de mercado (mNAV) sobre sus tenencias de BTC que al rebalanceo de índices puntual. No se encontró cobertura de prensa fechada sobre la reacción específica del mercado a la exclusión, que se efectiviza justo hoy (1-dic) al cierre del 30-nov -pendiente de confirmar en el reporte de mañana."
+    },
+    {
+      "heading": "El Fear & Greed Index retrocede a 12 (Extreme Fear), revirtiendo casi todo el salto de ayer",
+      "body": "El índice cayó de 19 (ayer) a 12 hoy, volviendo a niveles de miedo extremo similares a los de hace dos días (11, el 29-nov). El precio de BTC, en cambio, muestra un rebote de +1,80% en el día -un desacople entre sentimiento y precio que sugiere que el salto de ayer fue más ruido de corto plazo que un cambio de régimen en el ánimo del mercado."
+    },
+    {
+      "heading": "Sin cambios significativos en la probabilidad de una subida de tasas de la Fed del 8-9 de diciembre",
+      "body": "La última lectura disponible de CME FedWatch (vía Benzinga) ubica en ~71,4% la probabilidad de una subida de 25 puntos básicos en la reunión del 8-9 de diciembre, dentro del rango de 71%-95% ya reportado ayer según el momento de corte de cada fuente. No hay una novedad de magnitud que amerite revisar la lectura macro de días anteriores: el mercado sigue asignando probabilidad mayoritaria a una subida de tasas, no a un recorte."
+    },
+    {
+      "heading": "Sin novedades verificables en los niveles técnicos de Glassnode/Bitfinex ni en las posturas de los expertos ya citados",
+      "body": "No se encontró actualización fechada y verificable de Glassnode, Bitfinex Research, Novogratz, K33 (Vetle Lunde) ni Bitwise (Matt Hougan) desde el reporte de ayer. El mapa de riesgo técnico se mantiene sin cambios: USD 62.000 como nivel de alerta, con riesgo de caer hacia el mínimo de junio (USD 58.500) o hacia el precio realizado de la red (USD 53.200-53.700)."
+    }
+  ],
+  "indicators": [
+    {
+      "name": "Precio BTC-USD (última semana)",
+      "description": "Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo.",
+      "chart_type": "line",
+      "data": {
+        "labels": ["25-nov", "26-nov", "27-nov", "28-nov", "29-nov", "30-nov", "1-dic"],
+        "values": [60378.20, 60494.71, 59866.37, 59321.42, 59959.48, 59535.66, 60616.10]
+      },
+      "unit": "USD",
+      "current_value": "USD 60.616,10",
+      "change": "+1.80",
+      "as_of": "07:14 UTC"
+    },
+    {
+      "name": "Fear & Greed Index",
+      "description": "Índice de sentimiento del mercado cripto (alternative.me), 0 = miedo extremo, 100 = codicia extrema.",
+      "chart_type": "gauge",
+      "data": {
+        "labels": ["Fear & Greed"],
+        "values": [12]
+      },
+      "unit": "puntos",
+      "current_value": "12 (Extreme Fear)",
+      "change": "-7",
+      "as_of": "07:14 UTC"
+    },
+    {
+      "name": "Flujos netos diarios de ETFs spot BTC",
+      "description": "Flujo neto diario de los ETFs spot de Bitcoin en EE.UU. (en millones de USD).",
+      "chart_type": "bar",
+      "data": {
+        "labels": ["23-nov", "24-nov", "25-nov", "27-nov", "30-nov"],
+        "values": [-569.7, -231.4, -453.0, -389.0, -423.5]
+      },
+      "unit": "USD millones",
+      "current_value": "-423.5 (30-nov)",
+      "change": "-34.5"
+    }
+  ],
+  "outlook": {
+    "short_term": "El rebote intradía de hoy (+1,80%) convive con un Fear & Greed que volvió a 12 (Extreme Fear) y una racha de salidas de ETFs que ya llega a nueve días consecutivos -ninguno de los dos indicadores de flujo/sentimiento confirma el rebote de precio como cambio de tendencia. El catalizador más próximo sigue siendo la reunión de la Fed del 8-9 de diciembre, con probabilidad mayoritaria de una subida de tasas (~71,4%) sin cambios relevantes desde ayer.",
+    "medium_term": "Sin cambios desde el reporte de ayer: los niveles de Glassnode (USD 62.000 como alerta, con riesgo hacia USD 58.500 o el precio realizado de USD 53.700) y de Bitfinex Research (precio realizado ~USD 53.200 como piso histórico de mercados bajistas previos) siguen siendo el mapa de riesgo vigente. La debilidad adicional y no explicada por el evento de índice en MSTR (-30% desde mediados de noviembre) es un indicador secundario a vigilar como proxy de apetito de riesgo en el ecosistema bitcoin.",
+    "long_term": "Sin cambios respecto a reportes anteriores en la tesis de largo plazo de Bitwise (Hougan) ni en el marco de liquidez de CryptoQuant sobre la oferta de USDT. Tampoco hay novedades en el debate K33/Vitalik Buterin sobre IA y la seguridad criptográfica de Bitcoin (ECDSA)."
+  },
+  "recommendations": [
+    {
+      "title": "No interpretar el rebote de hoy como cambio de tendencia -la racha de salidas de ETFs ya suma nueve días",
+      "description": "El precio sube +1,80% en el día, pero el Fear & Greed volvió a 12 y los ETFs spot de BTC acumulan nueve días consecutivos de salidas netas (-USD 423,5M el 30-nov). Ninguno de los dos indicadores de flujo/sentimiento confirma el rebote como un giro de tendencia.",
+      "risk_level": "medio"
+    },
+    {
+      "title": "Monitorear la reunión de la Fed del 8-9 de diciembre como catalizador macro principal",
+      "description": "Sin cambios desde ayer: el mercado asigna probabilidad mayoritaria (~71,4%) a una subida de tasas de 25 puntos básicos, no a un recorte, bajo la presidencia de Kevin Warsh. Es el catalizador de mayor impacto potencial en el corto plazo.",
+      "risk_level": "medio"
+    },
+    {
+      "title": "Vigilar los niveles de USD 62.000 (Glassnode) y el precio realizado ~USD 53.200-53.700 (Bitfinex/Glassnode) como mapa de riesgo a la baja",
+      "description": "Sin cambios desde ayer: un cierre diario por debajo de USD 62.000 podría acelerar una caída hacia el mínimo de junio (USD 58.500) o hacia el precio realizado de la red.",
+      "risk_level": "alto"
+    },
+    {
+      "title": "Usar a MSTR como indicador secundario de apetito de riesgo tras su exclusión efectiva del MSCI",
+      "description": "MSTR cerró el 30-nov en USD 79,55, ~30% por debajo de los USD 114,41 de mediados de noviembre -una caída que excede largamente el efecto de venta pasiva estimado por JPMorgan (~USD 2.800M)-. Vigilar la sesión de hoy/mañana para ver si el mercado cripto en general reacciona a la exclusión, que recién se efectiviza al cierre del 30-nov.",
+      "risk_level": "bajo"
+    }
+  ],
+  "sources": [
+    {"title": "Kucoin - Bitcoin spot ETFs record $423M net outflow on Nov 30, marking 9th consecutive day of outflows", "url": "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-record-423m-net-outflow-on-nov-30-marking-9th-consecutive-day-of-outflows"},
+    {"title": "Kucoin - Bitcoin spot ETFs see $424M net outflow on Nov 30, BlackRock's IBIT leads with $410M exit", "url": "https://www.kucoin.com/news/flash/bitcoin-spot-etfs-see-424m-net-outflow-on-nov-30-blackrock-s-ibit-leads-with-410m-exit"},
+    {"title": "Benzinga - CME FedWatch: market pricing 71.4% odds of a December rate hike", "url": "https://www.benzinga.com/node/62728825"},
+    {"title": "Cointelegraph - Strategy shares fall ~6.49% to $114.41 after MSCI confirms index removal", "url": "https://cointelegraph.com/markets/strategy-shares-fall-5-msci-index-removal-bitcoin"},
+    {"title": "Alternative.me - Crypto Fear & Greed Index", "url": "https://alternative.me/crypto/fear-and-greed-index/"},
+    {"title": "BlockchainCenter.net - Bitcoin Rainbow Chart", "url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/"}
+  ],
+  "crypto_extras": {
+    "fear_greed": {
+      "value": 12,
+      "classification": "Extreme Fear",
+      "color": "#d03b3b",
+      "timestamp": "2026-12-01T00:00:00+00:00"
+    },
+    "btc_rainbow": {
+      "image": ".tmp/bitcoin-btc-rainbow.png",
+      "source": "BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)",
+      "source_url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/",
+      "captured_at": "2026-12-01"
+    }
+  }
+}
