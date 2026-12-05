@@ -1,40 +1,40 @@
 {
   "topic": "Bitcoin (BTC-USD)",
-  "date": "2026-12-04",
-  "generated_at": "4 de diciembre de 2026, 07:13 UTC",
-  "executive_summary": "La narrativa de ayer sobre el comunicado NSA/CISA/ONCD -que el reporte anterior calificaba de 'nothingburger' según Matt Corallo- escaló hoy hasta convertirse en el principal motor de la caída más violenta de BTC en meses: el 3 de diciembre BTC se desplomó hasta un mínimo de USD 50.713-50.910 (Bitstamp/Coin Metrics), su nivel más bajo desde agosto de 2024 (~28 meses), antes de recuperar parte del terreno. En vivo cotiza ahora a USD 51.049,35 (07:13 UTC), -3,24% frente al cierre previo de USD 52.761,32 -una caída adicional sobre el derrumbe de ayer, que por sí solo ya fue de -11% a -12% en 24 horas según CNBC/Coinglass-. El detonante que ayer se presentaba como una aclaración tranquilizadora se reforzó: el 3 de diciembre, Anthropic, Apple, Google y otras firmas tecnológicas respaldaron conjuntamente el llamado de la NSA a acelerar la migración criptográfica -una escalada institucional que no estaba en el reporte de ayer-. Aun así, los expertos matizan el pánico: James Butterfill (CoinShares) dice que 'no hay una amenaza inmediata, pero el desafío de largo plazo es real' y que Bitcoin y Ethereum 'necesitan planes de migración creíbles'; Jayke Kyndrede (QCP Group) remarca que 'no hay evidencia pública' de que la criptografía haya sido quebrada. Las liquidaciones apalancadas se dispararon a más de USD 2.000M en 24 horas según Coinglass (vía CNBC) -muy por encima de los ~USD 300M en una hora reportados ayer-, con la mayoría de posiciones liquidadas apostando al alza. El deterioro de la demanda que ayer citaba Alphractal (-308.000 BTC desde el 14-oct) se confirma con una fuente adicional: CryptoQuant reporta que la demanda aparente a 30 días cae a -331.000 BTC, con el premio de Coinbase (termómetro de compra institucional en EE.UU.) negativo por 86 días consecutivos. El precio realizado de USD 53.000 que CryptoQuant marcaba como soporte clave ya quedó atrás; el analista Keith Alan (Material Indicators) traza una nueva banda de soporte en USD 46.500-49.500, calificando los USD 49.500 como 'la última línea de defensa', y advierte que 'la amenaza más inmediata para tu portafolio cripto es el pánico vendedor y los ataques de phishing' -no la criptografía-. MSTR (Strategy) sufrió su peor sesión en meses: cotiza en vivo a USD 70,96, -15,49% frente al cierre previo de USD 83,97 -muy por encima de la caída de -1,66% reportada ayer-. En el plano macro, el economista Mohamed El-Erian señaló el 3-dic que una subida de tasas de 25 puntos básicos está 'totalmente descontada' para la reunión de la Fed del 8-9 de diciembre, un endurecimiento de la postura frente al ~71,4% de probabilidad citado ayer. El Fear & Greed Index se derrumbó de 13 a 6 (Extreme Fear), su nivel más bajo en semanas -a diferencia de ayer, cuando el sentimiento apenas se movió frente a la caída de precio, hoy sí refleja el shock-. Nota de transparencia: no se encontraron cifras confiables y fechadas del 3-4 de diciembre para los flujos netos diarios de ETFs spot de BTC -las búsquedas devolvieron datos contradictorios y mezclados con fechas de 2025-, por lo que se omite ese indicador hoy en vez de reportar un número no verificado.",
+  "date": "2026-12-05",
+  "generated_at": "5 de diciembre de 2026, 07:14 UTC",
+  "executive_summary": "El derrumbe que ayer llevó a BTC a un mínimo de dos años (USD 50.713) se profundizó de forma mucho más severa durante la noche: el cierre del 4 de diciembre fue de USD 45.419,41 -ya muy por debajo de la banda de soporte USD 46.500-49.500 que Keith Alan calificaba ayer como 'última línea de defensa'- y hoy BTC llegó a tocar un mínimo intradía de USD 43.277,99 antes de recuperar algo de terreno. En vivo cotiza a USD 44.789,79 (07:14 UTC), -1,39% frente al cierre previo -una caída adicional, aunque más moderada en términos porcentuales que el desplome de ayer, sobre una base que ya es muchísimo más baja-. En el frente corporativo, Metaplanet -la segunda mayor tesorería corporativa de Bitcoin del mundo- se convirtió hoy en vendedor forzado: abandonó su meta de acumular 100.000 BTC para fin de 2026 y habilitó la venta de hasta el 15% de sus tenencias (~6.600 BTC), citando volatilidad de mercado y la necesidad de flexibilidad financiera -el primer caso documentado de una tesorería cotizada cediendo ante la caída, después de que CNBC señalara que estas firmas cotizan con descuento sobre el valor de sus tenencias de BTC, lo que les dificulta levantar capital para seguir comprando-. MSTR (Strategy) profundizó su propio derrumbe: cotiza en vivo a USD 64,40, -9,25% adicional sobre el cierre de ayer (USD 70,96), que a su vez ya había caído -15,49% el día anterior -en dos días, la acción pasó de USD 83,97 a USD 64,40, una caída acumulada de -23,3%-. En el plano de la narrativa cuántica, Coinbase declaró internamente un 'Code Red' para acelerar su migración poscuántica, y su CEO Brian Armstrong insistió públicamente en que 'no hay una amenaza inmediata y Coinbase y las criptomonedas están a salvo'. El debate de fondo también se profundizó: Gautam Chhugani (Bernstein) planteó que 'el precio de Bitcoin se ha convertido en un mercado de predicción sobre si los investigadores van a implementar' las defensas poscuánticas a tiempo, y recordó que la última actualización mayor de Bitcoin (2021) tardó tres años en completarse, frente a las tres actualizaciones mayores que Ethereum completó en menos de dos años (la más reciente en diciembre de 2025) -una comparación de gobernanza que no estaba en el reporte de ayer-. Lance Vitanza (TD Cowen) reiteró que 'no hay evidencia pública de que la criptografía de Bitcoin haya sido comprometida', en línea con Butterfill y Kyndrede de ayer. El economista Peter Schiff, en el otro extremo, sostiene que una ruptura por debajo de USD 49.500 completa un patrón técnico de 'cabeza y hombros' y anticipa lo que llama 'el mayor desplome de la historia de Bitcoin' -una postura bajista más extrema que las citadas ayer-, mientras que Bill Miller (Miller Value Partners) sostiene en sentido opuesto que la advertencia de la NSA 'no cambia el caso de inversión en Bitcoin'. El Fear & Greed Index subió levemente de 6 a 9 (sigue en Extreme Fear) a pesar de la caída de precio adicional -una divergencia menor frente al deterioro de ayer, cuando el índice sí reflejó el shock con fuerza-. Nota de transparencia: no fue posible verificar con una fuente primaria y fechada los flujos netos de ETFs spot de BTC para el 3-5 de diciembre (una cifra de -USD 873,82M circuló en una sola fuente sin poder corroborarse en otra), ni una cifra concreta del reporte de empleo de noviembre en EE.UU. (una cifra de -6.000 nóminas circuló sin corroboración independiente) -ambos se omiten del reporte siguiendo la política de no publicar datos no verificados.",
   "recent_context": [
     {
-      "heading": "Nuevo: la narrativa de IA y criptografía post-cuántica escala de 'nothingburger' a motor principal de un derrumbe de -11% a -12% en 24 horas",
-      "body": "El comunicado NSA/CISA/ONCD que el reporte de ayer describía como contenido pero sin impacto práctico inmediato se convirtió hoy en el catalizador dominante de la caída. El 3 de diciembre, Anthropic, Apple, Google y otras empresas tecnológicas respaldaron conjuntamente el llamado de la NSA a acelerar la migración hacia criptografía post-cuántica -un paso institucional nuevo que no estaba en el reporte anterior-. BTC cayó entre -11% y -12% en 24 horas según CNBC (citando Coinglass), hasta un mínimo de USD 50.713-50.910 en Bitstamp/Coin Metrics, su nivel más bajo desde agosto de 2024. James Butterfill (CoinShares) matizó el pánico: 'no hay una amenaza inmediata, pero el desafío de largo plazo es real', y agregó que Bitcoin y Ethereum 'necesitan planes de migración creíbles'. Jayke Kyndrede (QCP Group) fue más tajante: 'no hay evidencia pública' de que la criptografía de curva elíptica que protege a Bitcoin y Ethereum haya sido comprometida, aunque coincide en que hace falta prepararse para la era post-cuántica."
+      "heading": "Nuevo: BTC perfora la 'última línea de defensa' de ayer y toca un mínimo intradía de USD 43.277,99, muy por debajo de los niveles citados el 4 de diciembre",
+      "body": "El cierre del 4 de diciembre fue de USD 45.419,41 -ya por debajo de la banda de soporte USD 46.500-49.500 que Keith Alan (Material Indicators) marcaba ayer como el nivel a vigilar-. Hoy, 5 de diciembre, BTC tocó un mínimo intradía de USD 43.277,99 (vía Yahoo Finance, fetch_market_price.py) antes de recuperar parcialmente terreno hasta cotizar en vivo a USD 44.789,79, -1,39% frente al cierre previo. Prensa especializada (CoinGabbar, CNBC) confirma de forma independiente que el 4 de diciembre BTC perforó el umbral psicológico de USD 50.000 por primera vez desde agosto de 2024, con analistas de CoinMarketCap citando niveles de USD 49.500-50.000 como el soporte técnico crítico que ya fue superado a la baja."
     },
     {
-      "heading": "Nuevo: liquidaciones apalancadas se disparan a más de USD 2.000M en 24 horas, muy por encima de los ~USD 300M/hora de ayer",
-      "body": "Coinglass (vía CNBC) reportó más de USD 2.000M en liquidaciones forzadas en 24 horas, con la mayoría de las posiciones liquidadas apostando a que BTC subiría -es decir, la caída tomó a los alcistas apalancados a contrapié-. Esto escala sensiblemente respecto a los ~USD 250-300M en una sola hora que CoinGlass reportaba ayer, aunque sobre ventanas de tiempo distintas (1h vs 24h). Más de USD 40.000M en posiciones de futuros de BTC seguían abiertas la mañana siguiente, según Cryptorank -el apalancamiento en el sistema sigue siendo alto pese al golpe."
+      "heading": "Nuevo: Metaplanet, segunda mayor tesorería corporativa de Bitcoin, se convierte en vendedor forzado -abandona su meta de 100.000 BTC y habilita vender hasta el 15% de sus tenencias",
+      "body": "CNBC reporta que Metaplanet revisó su política de asignación de capital el 4 de diciembre: abandonó la meta de acumular 100.000 BTC para fin de 2026 y ahora puede vender hasta el 15% de sus tenencias (~6.600 BTC), citando la volatilidad del mercado y la necesidad de flexibilidad financiera. Este es el primer caso documentado en este proyecto de una tesorería corporativa cotizada pasando de comprador neto a vendedor potencial. El trasfondo estructural: estas firmas cotizan con descuento frente al valor de sus tenencias de BTC, lo que dificulta levantar capital fresco para seguir comprando y puede forzarlas a vender para sostener el precio de su acción -un canal de contagio distinto al de las liquidaciones apalancadas reportadas ayer."
     },
     {
-      "heading": "Nuevo: el deterioro de la demanda se confirma con una segunda fuente -CryptoQuant reporta -331.000 BTC a 30 días y el premio de Coinbase negativo por 86 días consecutivos-",
-      "body": "El reporte de ayer citaba a Alphractal con una demanda spot de -308.000 BTC desde el 14 de octubre. Hoy, CryptoQuant (reporte del 1-dic) agrega una medición propia que apunta en la misma dirección pero con una metodología distinta: la demanda aparente a 30 días cae a -331.000 BTC, habiendo tocado -521.000 BTC el 22 de noviembre -su nivel más negativo desde inicios de 2022-. La demanda ha sido negativa en 316 de los 333 días transcurridos de 2026. El premio de Coinbase (que mide si los compradores institucionales de EE.UU. pagan por encima o por debajo del precio global) lleva 86 días consecutivos en negativo, en -0,12% al momento del reporte. El precio realizado de USD 53.000 que CryptoQuant marcaba como el soporte clave ya fue perforado por el mínimo de ayer."
+      "heading": "Nuevo: MSTR profundiza el derrumbe con otra caída de -9,25% hoy -acumula -23,3% en dos días",
+      "body": "MSTR (Strategy) cotiza en vivo a USD 64,40, -9,25% frente al cierre de ayer de USD 70,96 -que a su vez ya reflejaba la caída de -15,49% reportada el 4 de diciembre-. En dos sesiones, la acción pasó de USD 83,97 a USD 64,40 (-23,3% acumulado), consistente con la correlación apalancada de Strategy al precio de BTC, ahora agravada por la dinámica de venta forzada que empieza a verse en otras tesorerías corporativas como Metaplanet."
     },
     {
-      "heading": "Nuevo: mapa de soporte actualizado tras perforar los niveles citados ayer -Keith Alan traza USD 46.500-49.500 como 'última línea de defensa'",
-      "body": "El soporte de USD 55.100 (Wintermute) y el rango de precio realizado de USD 53.200-53.700 (Glassnode/Bitfinex Research) que el reporte de ayer presentaba como el 'siguiente mapa a la baja' ya quedaron atrás con el mínimo de USD 50.713 de ayer. Keith Alan, cofundador de Material Indicators, traza ahora una nueva banda de soporte entre USD 46.500 y USD 49.500, calificando los USD 49.500 como la 'última línea de defensa' según una herramienta propietaria de su firma. Alan resta importancia al miedo por la criptografía: 'la amenaza más inmediata y directa para tu portafolio cripto es el pánico vendedor y los ataques de phishing' -no un quiebre criptográfico-. Por el lado bajista, Fawad Razaqzada (FOREX.com) no descarta una caída por debajo de USD 50.000 pese a considerar el mercado sobrevendido, y ubica resistencias en USD 57.700 y USD 60.000."
+      "heading": "Nuevo: Coinbase declara 'Code Red' interno para acelerar su migración poscuántica; Armstrong insiste en que no hay amenaza inmediata",
+      "body": "Según CNBC, Coinbase declaró internamente un 'Code Red' para acelerar su trabajo de preparación poscuántica -un paso corporativo concreto que no estaba en el reporte de ayer-. Su CEO, Brian Armstrong, declaró públicamente: 'Para que quede claro, no hay una amenaza inmediata y Coinbase y las criptomonedas están a salvo'. CNBC señala que custodios, exchanges y proveedores de wallets pueden empezar a migrar su propia infraestructura ya, sin esperar a que cambie el protocolo de Bitcoin."
     },
     {
-      "heading": "Nuevo: MSTR sufre su peor sesión en meses (-15,49%), muy por encima de la caída de -1,66% reportada ayer",
-      "body": "MSTR (Strategy) cotiza en vivo a USD 70,96, -15,49% frente al cierre previo de USD 83,97 -una caída que borra varias veces el rebote de +7,34% del 1-dic y la corrección de -1,66% del 2-dic citada en el reporte anterior-. El movimiento es consistente con la correlación apalancada de Strategy al precio de BTC: al caer el activo subyacente a su nivel más bajo desde agosto de 2024, la acción -que mantiene una posición grande en Bitcoin financiada con deuda- amplifica el movimiento."
+      "heading": "Nuevo: el debate de gobernanza se profundiza -Bernstein enmarca el precio de BTC como 'un mercado de predicción' sobre la velocidad de respuesta de los desarrolladores",
+      "body": "Gautam Chhugani, analista de Bernstein, declaró a CNBC que 'en esta etapa, el precio de Bitcoin se ha convertido en un mercado de predicción sobre si los investigadores van a implementar' las defensas poscuánticas a tiempo. Chhugani recordó que la última actualización mayor de Bitcoin, en 2021, tardó tres años en completarse, mientras que Ethereum completó tres actualizaciones mayores en menos de dos años (la más reciente en diciembre de 2025) -una comparación de gobernanza que amplía, con una óptica distinta, el ángulo narrativo de ayer-. Aun así, Chhugani se dijo optimista de que los desarrolladores de Bitcoin mostrarán más urgencia de la habitual, citando el talento criptográfico de la comunidad y propuestas poscuánticas ya en marcha (ej. BIP 360)."
     },
     {
-      "heading": "Nuevo: la probabilidad de un alza de tasas de la Fed pasa de '~71,4%' a 'totalmente descontada' según El-Erian, de cara a la reunión del 8-9 de diciembre",
-      "body": "El reporte de ayer citaba un ~71,4% de probabilidad (CME FedWatch) de que la Fed suba 25 puntos básicos en su reunión del 8-9 de diciembre, bajo la presidencia de Kevin Warsh. El economista Mohamed El-Erian escribió el 3 de diciembre que esa subida de 25 puntos básicos está ahora 'totalmente descontada' por el mercado, y que haría falta una sorpresa bajista importante en empleo o salarios para cambiar esa expectativa -un endurecimiento de la postura frente a la lectura de ayer-. El reporte de empleo de noviembre en EE.UU. (nonfarm payrolls), publicado el 4 de diciembre, es el próximo dato relevante para esa expectativa, aunque no se encontraron resultados confirmados al momento de esta publicación."
+      "heading": "Cambio significativo: las posturas de expertos se polarizan más -Schiff anticipa 'el mayor desplome de la historia de Bitcoin', mientras Miller y Armstrong descartan que haya que cambiar la tesis de inversión",
+      "body": "Peter Schiff sostiene que una ruptura por debajo de USD 49.500 -ya ocurrida- completa un patrón técnico de 'cabeza y hombros' y anticipa lo que describe como el mayor desplome de la historia de Bitcoin, una postura más extrema que las citadas en reportes anteriores. En el otro extremo, Bill Miller (Miller Value Partners) dijo a CNBC que la advertencia de la NSA sobre criptografía poscuántica 'no cambia el caso de inversión en Bitcoin', y Lance Vitanza (TD Cowen) reiteró que 'no hay evidencia pública de que la criptografía de Bitcoin haya sido comprometida' -en línea con Butterfill y Kyndrede, citados ayer-."
     },
     {
-      "heading": "Cambio significativo: el Fear & Greed Index se derrumba de 13 a 6 (Extreme Fear) -a diferencia de ayer, cuando apenas se movió frente a la caída de precio",
-      "body": "El índice cayó de 13 a 6, ambos en la banda de Extreme Fear pero con una caída mucho más pronunciada que la de ayer (de 12 a 13, prácticamente plana). A diferencia del reporte anterior -donde el sentimiento no reflejaba la magnitud de la caída de precio-, hoy el índice sí capta el shock: es la lectura más baja reportada en las últimas semanas de este proyecto."
+      "heading": "Sin cambios relevantes: el Fear & Greed Index apenas se mueve (6 a 9) a pesar de la caída de precio adicional, tras el desplome brusco de ayer",
+      "body": "El índice subió levemente de 6 a 9, ambos niveles dentro de Extreme Fear. A diferencia de ayer -cuando el índice reflejó con fuerza el shock de precio (de 13 a 6)-, hoy el sentimiento apenas reacciona a la caída adicional de BTC, una divergencia leve que podría sugerir que el mercado ya había descontado la mayor parte del pánico ayer."
     },
     {
-      "heading": "Nota de transparencia: sin datos confiables de flujos de ETFs para el 3-4 de diciembre",
-      "body": "A diferencia de reportes anteriores, hoy no se incluye el indicador de flujos netos diarios de ETFs spot de BTC: las búsquedas disponibles devolvieron cifras contradictorias (algunas mezclando fechas de 2025 con 2026) sin una fuente única y fechada con confianza para el 3 o 4 de diciembre de 2026. Siguiendo la política del proyecto de no inventar datos, se omite el gráfico hasta confirmar la cifra con una fuente primaria (SoSoValue o Farside) en el próximo reporte."
+      "heading": "Nota de transparencia: dos cifras circulan sin poder verificarse con una fuente primaria fechada -flujos de ETFs y nóminas de noviembre en EE.UU.-",
+      "body": "Al igual que ayer, no fue posible confirmar con una fuente primaria y fechada los flujos netos de ETFs spot de BTC para el 3-5 de diciembre: una cifra de -USD 873,82 millones circuló en una sola fuente (CoinGabbar) sin poder corroborarse en SoSoValue, Farside u otra fuente independiente. Tampoco fue posible verificar una cifra de -6.000 nóminas no agrícolas para noviembre de EE.UU. que circuló en la misma fuente, sin corroboración en otro medio -los resultados de búsqueda disponibles sobre el reporte de empleo de noviembre de 2026 devolvieron sistemáticamente cobertura del reporte de noviembre de 2025 (publicado el 16 de diciembre de 2025) en su lugar-. Ambas cifras se omiten del reporte siguiendo la política del proyecto de no publicar datos no verificados."
     }
   ],
   "indicators": [
@@ -43,13 +43,13 @@
       "description": "Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo.",
       "chart_type": "line",
       "data": {
-        "labels": ["28-nov", "29-nov", "30-nov", "1-dic", "2-dic", "3-dic", "4-dic"],
-        "values": [59321.42, 59959.48, 59535.66, 59621.58, 58867.99, 52760.89, 51049.35]
+        "labels": ["29-nov", "30-nov", "1-dic", "2-dic", "3-dic", "4-dic", "5-dic"],
+        "values": [59959.48, 59535.66, 59621.58, 58867.99, 52760.89, 45358.29, 44789.79]
       },
       "unit": "USD",
-      "current_value": "USD 51.049,35",
-      "change": "-3.24",
-      "as_of": "07:13 UTC"
+      "current_value": "USD 44.789,79",
+      "change": "-1.39",
+      "as_of": "07:14 UTC"
     },
     {
       "name": "Fear & Greed Index",
@@ -57,84 +57,91 @@
       "chart_type": "gauge",
       "data": {
         "labels": ["Fear & Greed"],
-        "values": [6]
+        "values": [9]
       },
       "unit": "puntos",
-      "current_value": "6 (Extreme Fear)",
-      "change": "-7",
-      "as_of": "07:13 UTC"
+      "current_value": "9 (Extreme Fear)",
+      "change": "+3",
+      "as_of": "07:14 UTC"
     }
   ],
   "expert_opinions": [
     {
-      "expert": "James Butterfill",
-      "affiliation": "CoinShares (Head of Research)",
-      "quote": "No hay una amenaza inmediata, pero el desafío de largo plazo es real. Bitcoin y Ethereum necesitan planes de migración creíbles.",
-      "source_url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "expert": "Peter Schiff",
+      "affiliation": "Economista, Euro Pacific Capital",
+      "quote": "Una ruptura por debajo de USD 49.500 completa un patrón de 'cabeza y hombros' y anticipa el mayor desplome de la historia de Bitcoin.",
+      "source_url": "https://www.coingabbar.com/en/bitcoin-below-dollar50k-by-december-traders-see-80-odds",
+      "stance": "bearish"
+    },
+    {
+      "expert": "Gautam Chhugani",
+      "affiliation": "Bernstein (analista)",
+      "quote": "En esta etapa, el precio de Bitcoin se ha convertido en un mercado de predicción sobre si los investigadores van a implementar las defensas poscuánticas a tiempo.",
+      "source_url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
       "stance": "neutral"
     },
     {
-      "expert": "Jayke Kyndrede",
-      "affiliation": "QCP Group (Senior Sales Trader)",
-      "quote": "No hay evidencia pública de que esta criptografía haya sido quebrada.",
-      "source_url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+      "expert": "Lance Vitanza",
+      "affiliation": "TD Cowen (analista)",
+      "quote": "No hay evidencia pública de que la criptografía de Bitcoin haya sido comprometida.",
+      "source_url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
       "stance": "neutral"
     },
     {
-      "expert": "Keith Alan",
-      "affiliation": "Material Indicators (cofundador)",
-      "quote": "La amenaza más inmediata y directa para tu portafolio cripto es el pánico vendedor y los ataques de phishing.",
-      "source_url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels",
+      "expert": "Brian Armstrong",
+      "affiliation": "Coinbase (CEO)",
+      "quote": "Para que quede claro, no hay una amenaza inmediata y Coinbase y las criptomonedas están a salvo.",
+      "source_url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
       "stance": "bullish"
     },
     {
-      "expert": "Mohamed El-Erian",
-      "affiliation": "Economista (Allianz)",
-      "quote": "Con una subida de 25 puntos básicos totalmente descontada para la reunión del FOMC del 8-9 de diciembre, haría falta una sorpresa bajista importante en empleo o salarios para cambiar esa expectativa.",
-      "source_url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels",
-      "stance": "bearish"
+      "expert": "Bill Miller",
+      "affiliation": "Miller Value Partners (Chief Investment Officer)",
+      "quote": "La advertencia de la NSA sobre criptografía poscuántica no cambia el caso de inversión en Bitcoin.",
+      "source_url": "https://www.coingabbar.com/en/bitcoin-below-dollar50k-by-december-traders-see-80-odds",
+      "stance": "bullish"
     }
   ],
   "outlook": {
-    "short_term": "El soporte de referencia se desplaza a la banda USD 46.500-49.500 (Keith Alan, Material Indicators), con USD 49.500 como 'última línea de defensa' -los niveles de USD 55.100 y USD 53.200-53.700 citados ayer ya quedaron atrás-. Fawad Razaqzada (FOREX.com) no descarta un quiebre por debajo de USD 50.000 pese a considerar el mercado sobrevendido, con resistencias en USD 57.700 y USD 60.000. El reporte de empleo de EE.UU. del 4-dic y la reunión de la Fed del 8-9 de diciembre (alza de 25pb 'totalmente descontada' según El-Erian) son los catalizadores macro más próximos.",
-    "medium_term": "Sin cambios respecto al outlook 2027 de CoinShares (rango USD 60.000-90.000 hasta que la inflación baje con claridad) ni a los niveles técnicos de Glassnode/Wintermute (media móvil de 200 semanas, ~USD 68.000-68.300) citados en reportes anteriores -aunque esos niveles ahora quedan más lejos del precio actual tras la caída de hoy-. La demanda deteriorada que confirma CryptoQuant (-331.000 BTC a 30 días, premio de Coinbase negativo por 86 días) sugiere que una recuperación sostenida necesitaría primero una reversión de ese indicador, no solo un rebote técnico de precio.",
-    "long_term": "El debate de criptografía post-cuántica pasa de ser un episodio puntual a un tema de seguimiento obligado: el respaldo conjunto de Anthropic, Apple, Google y otras tecnológicas al llamado de la NSA es una escalada institucional nueva, aunque los expertos de la industria cripto (Butterfill, Kyndrede, Alan) coinciden en que no hay evidencia de un quiebre práctico hoy. La recomendación de preparar migraciones hacia esquemas post-cuánticos -ya presente en reportes anteriores- gana urgencia narrativa, aunque no cambia la evaluación técnica de que la criptografía de curva elíptica de Bitcoin sigue intacta."
+    "short_term": "El mapa de soporte vuelve a desplazarse a la baja: la banda USD 46.500-49.500 citada ayer ya fue perforada, con un mínimo intradía de hoy en USD 43.277,99 y el nivel psicológico de USD 50.000 operando ahora como resistencia desde abajo según analistas de CoinMarketCap/CMC. La reunión de la Fed del 8-9 de diciembre sigue siendo el catalizador macro más próximo (sin cambios respecto a la postura de El-Erian de ayer, dado que no se pudo verificar con una segunda fuente una cifra de probabilidad distinta hoy); la dinámica de venta forzada de tesorerías corporativas (Metaplanet) y el nuevo derrumbe de MSTR (-9,25% hoy) son los factores nuevos a vigilar en el muy corto plazo.",
+    "medium_term": "La aparición de Metaplanet como vendedor forzado introduce un canal de contagio distinto al de las liquidaciones apalancadas: tesorerías corporativas que cotizan con descuento sobre sus tenencias de BTC podrían verse obligadas a vender para sostener el precio de su acción, lo que de generalizarse presionaría la oferta disponible en un momento de demanda ya deteriorada (CryptoQuant, citado ayer: -331.000 BTC a 30 días). El rango de USD 60.000-90.000 para 2027 (CoinShares, citado en reportes anteriores) queda cada vez más lejos del precio actual.",
+    "long_term": "El encuadre de Bernstein -Bitcoin como 'mercado de predicción' sobre la velocidad de respuesta de sus propios desarrolladores- convierte la gobernanza técnica en un factor de valoración explícito, no solo un riesgo de cola. La comparación con la cadencia de actualizaciones de Ethereum (tres en menos de dos años, frente a los tres años que tomó la última actualización mayor de Bitcoin en 2021) es un nuevo punto de referencia que probablemente se repita en la cobertura de los próximos meses, aun cuando ningún experto citado hasta ahora reporta evidencia de que la criptografía actual haya sido comprometida."
   },
   "recommendations": [
     {
-      "title": "Separar la escalada narrativa de la evidencia técnica sobre criptografía post-cuántica",
-      "description": "El respaldo conjunto de Anthropic, Apple, Google y otras tecnológicas al llamado de la NSA es un hecho institucional nuevo y real, pero ningún experto citado (Butterfill, Kyndrede, Alan) reporta evidencia de que la criptografía de curva elíptica (ECDSA) que usa Bitcoin haya sido comprometida hoy. Keith Alan advierte explícitamente que el pánico vendedor y el phishing son amenazas más inmediatas para un portafolio que el riesgo criptográfico en sí.",
+      "title": "No tratar la postura más extrema (Schiff) como consenso -las opiniones de expertos siguen genuinamente divididas",
+      "description": "Frente al llamado de Schiff al 'mayor desplome de la historia de Bitcoin', Miller, Armstrong y Vitanza coinciden en que no hay evidencia de un quiebre técnico de la criptografía y que la tesis de inversión de largo plazo no cambió. Mantener ambas posturas presentes, no promediar.",
       "risk_level": "bajo"
     },
     {
-      "title": "Usar la nueva banda de soporte (USD 46.500-49.500) y el riesgo de ruptura bajo USD 50.000 como referencias técnicas actualizadas",
-      "description": "Los niveles de ayer (USD 55.100 y USD 53.200-53.700) ya fueron perforados por el mínimo de USD 50.713 del 3-dic. Keith Alan marca USD 49.500 como la 'última línea de defensa'; Fawad Razaqzada no descarta un quiebre por debajo de USD 50.000. Operar con ese nuevo mapa, no con el de reportes anteriores.",
+      "title": "Vigilar la dinámica de venta forzada en tesorerías corporativas de BTC (Metaplanet y, por extensión, MSTR) como un canal de presión distinto al de las liquidaciones apalancadas",
+      "description": "Metaplanet ya habilitó la venta de hasta el 15% de sus tenencias (~6.600 BTC) citando volatilidad y necesidad de flexibilidad financiera. MSTR acumula -23,3% en dos días. Si más tesorerías con descuento sobre NAV siguen el mismo camino, la presión de oferta se suma a la ya generada por el apalancamiento liquidado el 3 de diciembre.",
       "risk_level": "alto"
     },
     {
-      "title": "Monitorear si el deterioro de demanda (CryptoQuant, Alphractal) y el apalancamiento abierto (>USD 40.000M en futuros) anticipan más liquidaciones forzadas",
-      "description": "Dos fuentes independientes (CryptoQuant y Alphractal) coinciden en una demanda negativa prolongada, y más de USD 40.000M en posiciones de futuros de BTC seguían abiertas tras el golpe de liquidaciones de ayer -persiste el riesgo de una segunda ola si el precio sigue cayendo.",
-      "risk_level": "medio"
+      "title": "Operar con el nuevo mapa técnico (mínimo de hoy USD 43.277,99, resistencia en USD 49.500-50.000), no con los niveles ya perforados de reportes anteriores",
+      "description": "Los niveles de ayer (USD 46.500-49.500) y de anteayer (USD 53.200-55.100) ya quedaron atrás. El umbral de USD 50.000 pasó de soporte psicológico a resistencia técnica según CMC. Actualizar cualquier plan de entrada/salida con estos niveles, no con los de hace 24-48 horas.",
+      "risk_level": "alto"
     },
     {
-      "title": "Tratar con cautela cualquier cifra de flujos de ETFs hasta confirmarla con una fuente primaria fechada",
-      "description": "Las búsquedas de hoy no arrojaron un número confiable y verificado para los flujos netos de ETFs del 3 o 4 de diciembre -varias fuentes mezclaban cifras de 2025-. No tomar decisiones basadas en cifras de flujo de ETF citadas en redes sociales sin verificar la fecha contra SoSoValue o Farside directamente.",
+      "title": "Seguir sin tomar decisiones basadas en las cifras de flujos de ETFs o del reporte de empleo de noviembre citadas hoy en una sola fuente sin corroborar",
+      "description": "Tanto la cifra de -USD 873,82M en flujos de ETFs como la de -6.000 nóminas no agrícolas de noviembre circularon hoy en una sola fuente (CoinGabbar) sin poder confirmarse de forma independiente en SoSoValue, Farside o la cobertura habitual del dato de empleo de EE.UU. No operar sobre esas cifras hasta verificarlas contra una fuente primaria.",
       "risk_level": "bajo"
     }
   ],
   "sources": [
-    {"title": "Bitcoin drops 12% as quantum security worries grow (CNBC)", "url": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html"},
-    {"title": "Bitcoin bounces off $50K, analyst lays out key support levels (Cointelegraph)", "url": "https://cointelegraph.com/markets/bitcoin-bounces-50k-analyst-lays-out-key-support-levels"},
-    {"title": "CryptoQuant warns Bitcoin could drop to $50,000 as demand keeps shrinking (CryptoBriefing)", "url": "https://cryptobriefing.com/cryptoquant-bitcoin-50000-weak-demand/"},
-    {"title": "Bitcoin plunges below $51K as US quantum security warning rattles crypto (FXStreet)", "url": "https://fxstreet.com/cryptocurrencies/news/bitcoin-plunges-below-51k-as-us-quantum-security-warning-rattles-crypto-202612031837"},
-    {"title": "Bitcoin Price Crash: BTC Hits 2-Year Low Near $51K After AI Warning (Crypto Times)", "url": "https://www.cryptotimes.io/2026/12/04/bitcoin-price-crash-btc-hits-2-year-low-near-51k-after-ai-warning/"},
-    {"title": "Bitcoin Price Crashes Below $51,000, With $40 Billion Still in Futures (CryptoRank)", "url": "https://cryptorank.io/news/feed/73886-bitcoin-price-crash-quantum-leverage"},
+    {"title": "Bitcoin faces a race against time to prepare for quantum threat (CNBC)", "url": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html"},
+    {"title": "Bitcoin Below $50K? What Is Driving 2026 Year-End Market Fear? (CoinGabbar)", "url": "https://www.coingabbar.com/en/bitcoin-below-dollar50k-by-december-traders-see-80-odds"},
+    {"title": "Bitcoin crashes below $50K for first time in 34 months (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-crashes-below-50k-first-213205600.html"},
+    {"title": "Bitcoin dives below $50K for first time in two years on fears AI could hack cryptographic safeguards (Yahoo Finance)", "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-dives-below-50k-first-210621456.html"},
+    {"title": "Bitcoin falls below $50,000 for the first time since August 2024 (CryptoBriefing)", "url": "https://cryptobriefing.com/bitcoin-falls-below-50000-since-august-2024/"},
+    {"title": "Spot bitcoin ETFs report worst month on record with $6.2 billion in November outflows (The Block)", "url": "https://theblock.co/news/markets/2026-12-01-spot-bitcoin-etfs-report-worst-month-on-record-november-447656"},
     {"title": "Precio en vivo BTC-USD y MSTR (Yahoo Finance, vía tools/fetch_market_price.py)", "url": "https://finance.yahoo.com/quote/BTC-USD"},
     {"title": "Fear & Greed Index (alternative.me, vía tools/fetch_crypto_indicators.py)", "url": "https://alternative.me/crypto/fear-and-greed-index/"},
     {"title": "Bitcoin Rainbow Chart (BlockchainCenter.net)", "url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/"}
   ],
   "crypto_extras": {
-    "fear_greed": {"value": 6, "classification": "Extreme Fear", "color": "#d03b3b", "timestamp": "2026-12-04T00:00:00+00:00"},
-    "btc_rainbow": {"image": ".tmp/bitcoin-btc-rainbow.png", "source": "BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)", "source_url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/", "captured_at": "2026-12-04"}
+    "fear_greed": {"value": 9, "classification": "Extreme Fear", "color": "#d03b3b", "timestamp": "2026-12-05T00:00:00+00:00"},
+    "btc_rainbow": {"image": ".tmp/bitcoin-btc-rainbow.png", "source": "BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)", "source_url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/", "captured_at": "2026-12-05"}
   }
 }
