@@ -1,0 +1,131 @@
+{
+  "topic": "Bitcoin (BTC-USD)",
+  "date": "2026-12-07",
+  "generated_at": "7 de diciembre de 2026, 07:15 UTC",
+  "executive_summary": "BTC extiende el rebote por segundo día consecutivo: cotiza en vivo a USD 48.066,84 (07:15 UTC), +3,60% frente al cierre previo de USD 46.394,65 -un avance acumulado de +11,7% desde el mínimo de dos años de USD 43.018,34 tocado el 5 de diciembre-. La novedad central de hoy es macro, no cripto: el mercado pasó de no tener una cifra verificable sobre la probabilidad de movimiento de la Fed (como se dejó constancia en el reporte de ayer) a darse por hecho un alza de tasas -no un recorte- en la reunión del 8-9 de diciembre: CME FedWatch asigna 96,6% a un alza de 25 puntos básicos y 3,4% a una de 50 puntos, con 0% para mantener o recortar (Polymarket y Kalshi coinciden en ~97% para el alza de 25 pb). En paralelo, el presidente Trump publicó el domingo 6 de diciembre en Truth Social que 'no necesitamos un recorte de tasas pequeño, necesitamos uno gigante... la Fed debe actuar rápido', calificó a la Fed de responsable de tasas 'demasiado altas' y afirmó que 'no hay inflación real' -una presión pública directa que choca con la postura de los propios gobernadores de la Fed: Christopher Waller calificó un alza de 50 puntos básicos como 'probablemente necesaria', mientras Lisa Cook advirtió que un solo movimiento podría no ser suficiente. Los datos que sustentan ese sesgo de alza: el PCE (medida preferida de la Fed) subió 3,8% anual en octubre, casi el doble de la meta del 2%, y el reporte de empleo de noviembre fue mixto -nóminas no agrícolas cayeron en 6.000 frente a una expectativa de +90.000, pero la tasa de desempleo bajó a 4,0%-. El Fear & Greed Index, lejos de acompañar el rebote de precio, bajó de 8 a 6 (Extreme Fear), profundizando la divergencia ya señalada ayer. Sobre el derrumbe del 4-5 de diciembre ya reportado, hoy se pudieron confirmar cifras duras que ayer solo se describían de forma cualitativa: cerca de 133.000 BTC (~USD 6.900M) fluyeron a exchanges el 4 de diciembre -la mayor entrada diaria desde el colapso de FTX en 2022, según datos de CryptoQuant (Julio Moreno) citados por Cointelegraph- y Glassnode registró USD 4.000M en pérdidas realizadas el 3 de diciembre, superando el récord previo de USD 3.200M de junio de 2022. MSTR todavía no vuelve a cotizar: el mercado de EE.UU. reabre hoy lunes pero no había abierto al momento de este reporte (07:15 UTC), por lo que el precio en vivo sigue siendo el cierre del viernes 4 de diciembre (USD 64,40, -9,25%) ya reportado ayer. No se encontró información nueva sobre Metaplanet (sigue sin reportarse una venta efectiva bajo la autorización del 15%) ni una cifra fechada confiable de flujos de ETFs para el 4-5 de diciembre, los mismos vacíos señalados en el reporte de ayer.",
+  "recent_context": [
+    {
+      "heading": "Nuevo: BTC extiende el rebote por segundo día consecutivo -cotiza en vivo a USD 48.066,84 (+3,60%), +11,7% acumulado desde el mínimo del 5 de diciembre",
+      "body": "El cierre del 6 de diciembre quedó en USD 46.408,95 -ya por encima del precio en vivo de USD 43.689,08 que se reportó ayer a las 07:14 UTC, señal de que el rebote continuó durante el resto del día de ayer-. Hoy BTC sigue subiendo y cotiza en vivo a USD 48.066,84 (07:15 UTC), +3,60% frente al cierre previo de USD 46.394,65. Es la segunda sesión consecutiva al alza tras el mínimo de dos años de USD 43.018,34 del 5 de diciembre (USD 42.935,33 intradía), con un avance acumulado de +11,7% desde ese piso. Sigue siendo pronto para llamarlo una reversión de tendencia confirmada."
+    },
+    {
+      "heading": "Nuevo: el mercado da por hecho un alza de tasas de la Fed el 9 de diciembre -no un recorte- con 100% de probabilidad combinada entre 25 y 50 puntos básicos",
+      "body": "A diferencia de los reportes anteriores, que no pudieron verificar una cifra fechada sobre la reunión de la Fed del 8-9 de diciembre, hoy se pudo confirmar con CME FedWatch (vía Bitcoin.com News, 6 de diciembre): 96,6% de probabilidad para un alza de 25 puntos básicos (llevando la banda a 4,00%-4,25%) y 3,4% para una de 50 puntos básicos (a 4,25%-4,50%), con 0% de probabilidad asignada a mantener tasas o recortar. Polymarket y Kalshi coinciden con un ~97% para el alza de 25 puntos. La decisión se conoce el miércoles 9 de diciembre a las 14:00 ET. Es la primera vez que este proyecto puede reportar esta cifra con una fuente fechada -y el resultado es el opuesto de lo que suele impulsar un 'rally de Santa' cripto."
+    },
+    {
+      "heading": "Nuevo: Trump exige en Truth Social un recorte de tasas 'gigante' y niega que exista inflación real -en choque directo con el sesgo de alza de la propia Fed",
+      "body": "El domingo 6 de diciembre a las 10:15 ET, el presidente Trump publicó en Truth Social: 'No necesitamos un recorte de tasas pequeño, necesitamos uno gigante... La Fed debe actuar rápido. ¡El tiempo es esencial!'. Agregó que 'las tasas de interés de EE.UU. son demasiado altas' y que 'la Fed es responsable', y afirmó que 'no hay inflación real, hay deflación'. También argumentó que un recorte profundo liberaría dinero para pagar deuda federal. La presión pública choca directamente con el sesgo de alza que ya tiene priceado el mercado para la reunión del 9 de diciembre -ver arriba."
+    },
+    {
+      "heading": "Nuevo: los propios gobernadores de la Fed se inclinan por el alza -Waller considera 'probablemente necesario' un movimiento de 50 puntos básicos, Cook advierte que un solo alza podría no alcanzar",
+      "body": "En contraste directo con la presión de Trump, la gobernadora Lisa Cook advirtió que un único alza de tasas podría no ser suficiente, y el gobernador Christopher Waller calificó un alza de 50 puntos básicos como 'probablemente necesaria' -reforzando, no debilitando, la probabilidad de un movimiento agresivo el 9 de diciembre. Es la primera vez que este proyecto reporta una tensión institucional abierta entre la Casa Blanca y gobernadores de la Fed sobre la decisión de esta semana."
+    },
+    {
+      "heading": "Nuevo: los datos que sustentan el sesgo de alza -inflación PCE en 3,8% anual en octubre y un reporte de empleo de noviembre mixto",
+      "body": "El índice de precios PCE, la medida de inflación preferida de la Fed, subió 3,8% interanual en octubre -casi el doble de la meta del 2%-. El reporte de empleo de noviembre fue contradictorio: las nóminas no agrícolas cayeron en 6.000 puestos frente a una expectativa de +90.000, pero la tasa de desempleo bajó a 4,0%. Estos son los datos duros detrás del giro hacia un alza de tasas, no solo la postura de los gobernadores."
+    },
+    {
+      "heading": "Sin cambios (se profundiza): el Fear & Greed Index baja de 8 a 6 -la divergencia con el rebote de precio ya no es solo 'plana', ahora va en sentido contrario",
+      "body": "A diferencia de los dos días previos, donde el índice apenas se movía mientras el precio subía o bajaba, hoy el índice efectivamente bajó (de 8 a 6, ambos dentro de Extreme Fear) mientras el precio sube por segundo día consecutivo (+11,7% acumulado desde el mínimo del 5 de diciembre). Es la primera vez en esta serie de reportes que el sentimiento se mueve en sentido opuesto al precio, no solo que ignora su movimiento."
+    },
+    {
+      "heading": "Nuevo: se cuantifica con cifras duras el salto de entradas a exchanges y las pérdidas realizadas del derrumbe del 3-4 de diciembre, ya señalado ayer solo de forma cualitativa",
+      "body": "El reporte de ayer mencionó, sin cifras, un salto en las entradas de BTC a exchanges documentado por CryptoQuant. Hoy se pudo confirmar la magnitud: cerca de 133.000 BTC (~USD 6.900M) habían llegado a exchanges hacia la mañana del 4 de diciembre, la mayor entrada diaria desde el colapso de FTX en 2022, según datos de Julio Moreno (CryptoQuant) citados por Cointelegraph -aunque CryptoQuant aclara que no todo lo que llega a un exchange se vende efectivamente-. Por separado, Glassnode registró USD 4.000M en pérdidas realizadas el 3 de diciembre, superando el récord previo de USD 3.200M de junio de 2022, con casi la totalidad proveniente de monedas compradas en los últimos dos años."
+    },
+    {
+      "heading": "Sin cambios: MSTR todavía no vuelve a cotizar -el mercado de EE.UU. reabre hoy lunes pero no había abierto al momento de este reporte",
+      "body": "La consulta en vivo de hoy (07:15 UTC) sigue devolviendo el cierre del viernes 4 de diciembre (USD 64,40, -9,25%), el mismo dato ya reportado ayer, porque el mercado accionario de EE.UU. abre a las 14:30 UTC y este reporte se genera antes de esa hora. Habrá dato nuevo de MSTR recién en el reporte de mañana."
+    },
+    {
+      "heading": "Sin cambios: Metaplanet -no se encontró información nueva sobre una venta efectiva bajo la autorización del 15% ni sobre la reducción de transparencia ya señalada ayer",
+      "body": "La búsqueda de hoy no encontró actualizaciones sobre Metaplanet más allá de lo ya reportado: la autorización de venta de hasta 15% de sus tenencias sigue sin convertirse en una venta confirmada, y no se halló novedad sobre la publicación de direcciones de wallets."
+    },
+    {
+      "heading": "Sin cambios: los flujos de ETFs del 4-5 de diciembre siguen sin poder confirmarse con una fuente fechada",
+      "body": "Igual que ayer, no se encontró una cifra fechada y confiable de flujos de ETFs de BTC para el 4 o 5 de diciembre -los días del derrumbe más severo-. Se mantiene la política del proyecto de no publicar cifras no verificadas."
+    }
+  ],
+  "indicators": [
+    {
+      "name": "Precio BTC-USD (última semana)",
+      "description": "Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo.",
+      "chart_type": "line",
+      "data": {
+        "labels": ["1-dic", "2-dic", "3-dic", "4-dic", "5-dic", "6-dic", "7-dic"],
+        "values": [59621.58, 58867.99, 52760.89, 45358.29, 43018.34, 46408.95, 48066.84]
+      },
+      "unit": "USD",
+      "current_value": "USD 48.066,84",
+      "change": "+3.60",
+      "as_of": "07:15 UTC"
+    },
+    {
+      "name": "Fear & Greed Index",
+      "description": "Índice de sentimiento del mercado cripto (alternative.me), 0 = miedo extremo, 100 = codicia extrema.",
+      "chart_type": "gauge",
+      "data": {
+        "labels": ["Fear & Greed"],
+        "values": [6]
+      },
+      "unit": "puntos",
+      "current_value": "6 (Extreme Fear)",
+      "change": "-2",
+      "as_of": "07:15 UTC"
+    }
+  ],
+  "expert_opinions": [
+    {
+      "expert": "Donald Trump",
+      "affiliation": "Presidente de EE.UU.",
+      "quote": "No necesitamos un recorte de tasas pequeño, necesitamos uno gigante... La Fed debe actuar rápido. El tiempo es esencial. No hay inflación real, hay deflación.",
+      "source_url": "https://news.bitcoin.com/finance/trump-demands-giant-rate-cut-as-cme-fedwatch-signals-100-hike-odds/",
+      "stance": "bullish"
+    },
+    {
+      "expert": "Christopher Waller",
+      "affiliation": "Gobernador de la Reserva Federal",
+      "quote": "Un alza de tasas de 50 puntos básicos es 'probablemente necesaria' en la reunión del 9 de diciembre.",
+      "source_url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-climbs-8-trump-calls-200000830.html",
+      "stance": "bearish"
+    }
+  ],
+  "outlook": {
+    "short_term": "El catalizador inmediato ya no es la narrativa cuántica (Standard Chartered vs. Saylor, reportada ayer) sino la decisión de la Fed del 9 de diciembre, con 100% de probabilidad de alza ya priceada (96,6% a 25 pb, 3,4% a 50 pb). Con el movimiento tan descontado, lo que puede mover el precio es el tono de la comunicación de la Fed (dot plot, conferencia de Powell) más que la decisión en sí misma -como ya ocurrió en ciclos anteriores de este mismo proyecto reportados como 'sell the fact'. El choque público entre Trump (exigiendo recortes) y los propios gobernadores (inclinados al alza) agrega una fuente de ruido política a vigilar antes del miércoles.",
+    "medium_term": "El rebote acumulado de +11,7% desde el mínimo del 5 de diciembre ocurre con el Fear & Greed Index bajando, no subiendo -una divergencia que ya no es solo 'plana' sino en sentido contrario, lo que sugiere que el mercado de derivados/spot y el sentimiento agregado están leyendo señales distintas. La reunión de enero (27 de enero) ya tiene un 65,5% de probabilidad de un segundo alza (dato al 30 de noviembre), lo que indica que el ciclo de endurecimiento monetario no se agota necesariamente el 9 de diciembre.",
+    "long_term": "La tensión institucional entre la Casa Blanca y la Fed sobre la dirección de las tasas se suma, sin reemplazarlo, al debate de riesgo cuántico reportado ayer (Standard Chartered vs. Saylor) como un segundo eje de incertidumbre regulatoria/macro que pesa sobre los objetivos de precio de BTC a 2027-2030. Ningún analista citado hasta ahora en este proyecto ofrece un escenario base que combine ambos riesgos (cuántico + ciclo de tasas) de forma conjunta."
+  },
+  "recommendations": [
+    {
+      "title": "No tratar el 100% de probabilidad de alza como garantía de caída de BTC -el mercado ya lo tiene descontado y el tono de la Fed puede pesar más que la decisión",
+      "description": "Con 96,6%/3,4% ya priceado entre CME FedWatch, Polymarket y Kalshi, la sorpresa más probable no es el tamaño del alza sino la comunicación que la acompañe. Ciclos anteriores de 'alza totalmente descontada' han mostrado tanto ventas en el hecho como rallies de alivio, dependiendo del tono del comunicado.",
+      "risk_level": "alto"
+    },
+    {
+      "title": "No leer el rebote de +11,7% desde el mínimo del 5 de diciembre como confirmación de piso -el Fear & Greed Index se mueve en sentido contrario, no solo plano",
+      "description": "A diferencia de los dos días previos donde el índice ignoraba el movimiento de precio, hoy bajó mientras el precio sube. Esa divergencia en sentido contrario es una señal de alerta sobre la fragilidad del rebote, no de su solidez.",
+      "risk_level": "alto"
+    },
+    {
+      "title": "Vigilar la tensión pública entre Trump y los gobernadores de la Fed (Waller, Cook) como fuente de volatilidad hacia el miércoles 9 de diciembre",
+      "description": "La exigencia de un recorte 'gigante' por parte de Trump choca con el sesgo de alza que los propios gobernadores de la Fed están señalando. Un conflicto institucional abierto de cara a una decisión de tasas añade riesgo de titulares entre hoy y el miércoles.",
+      "risk_level": "medio"
+    },
+    {
+      "title": "Seguir sin operar sobre cifras de flujos de ETFs del 4-5 de diciembre o sobre una venta efectiva de Metaplanet que no tengan fuente primaria fechada",
+      "description": "Ambos vacíos de información señalados en el reporte de ayer persisten hoy tras una nueva búsqueda. No operar sobre cifras no confirmadas.",
+      "risk_level": "bajo"
+    }
+  ],
+  "sources": [
+    {"title": "Bitcoin Climbs 8% as Trump Calls for a 'Giant' Rate Cut: Will the Fed Comply? (Yahoo Finance / BeInCrypto)", "url": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-climbs-8-trump-calls-200000830.html"},
+    {"title": "Trump Demands 'Giant' Rate Cut as CME Fedwatch Signals 100% Hike Odds (Bitcoin.com News)", "url": "https://news.bitcoin.com/finance/trump-demands-giant-rate-cut-as-cme-fedwatch-signals-100-hike-odds/"},
+    {"title": "Bitcoin Exchange Inflows Hit Four-Year High as Investor Losses Mount (Cointelegraph)", "url": "https://cointelegraph.com/news/bitcoin-exchange-inflows-hit-four-year-high-investor-losses"},
+    {"title": "Precio en vivo BTC-USD y MSTR (Yahoo Finance, vía tools/fetch_market_price.py)", "url": "https://finance.yahoo.com/quote/BTC-USD"},
+    {"title": "Fear & Greed Index (alternative.me, vía tools/fetch_crypto_indicators.py)", "url": "https://alternative.me/crypto/fear-and-greed-index/"},
+    {"title": "Bitcoin Rainbow Chart (BlockchainCenter.net)", "url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/"}
+  ],
+  "crypto_extras": {
+    "fear_greed": {"value": 6, "classification": "Extreme Fear", "color": "#d03b3b", "timestamp": "2026-12-07T00:00:00+00:00"},
+    "btc_rainbow": {"image": ".tmp/bitcoin-btc-rainbow.png", "source": "BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)", "source_url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/", "captured_at": "2026-12-07"}
+  }
+}
