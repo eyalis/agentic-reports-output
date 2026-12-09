@@ -1,0 +1,133 @@
+{
+  "topic": "Bitcoin (BTC-USD)",
+  "date": "2026-12-09",
+  "generated_at": "9 de diciembre de 2026, 07:15 UTC",
+  "executive_summary": "El rebote de BTC, que ayer parecía perder fuerza, se reactivó: cotiza en vivo a USD 48.031,37 (07:15 UTC), +1,56% frente al cierre previo de USD 47.294,38, y el avance acumulado desde el mínimo de dos años del 5 de diciembre (USD 43.018,34) volvió a +11,7% -el mismo nivel reportado hace dos días, tras haber bajado a +10,4% ayer-. La novedad central de hoy es que la decisión de tasas de la Fed se anuncia a las 2:00pm ET (~19:00 UTC), horas después de este corte de datos, con la conferencia de Kevin Warsh -el nuevo chair- a las 2:30pm ET: este reporte se publica antes de ese evento, así que no hay resultado ni declaraciones de Warsh que reportar todavía -no se inventa ninguno-. Las probabilidades de CME FedWatch no tienen lectura más reciente que la del 4 de diciembre (94,6% a 25pb, 5,4% a 50pb), sin cambios frente a ayer. Corrección propia importante: la cifra de compra de Strategy publicada ayer (10.624 BTC / ~USD 962,7M entre el 1 y el 7 de diciembre) no pudo verificarse con una fuente fechada confiable y probablemente vino de un artículo con titular casi idéntico mal fechado de 2025; la cifra verificada con fecha de publicación confirmada (The Block, 7 de diciembre de 2026) es: Strategy compró 500 BTC (~USD 24,1M) entre el 30 de noviembre y el 6 de diciembre a un precio promedio de USD 48.270, llevando sus tenencias totales a 853.000 BTC. En la narrativa de riesgo cuántico, hay novedad con cifras concretas: Standard Chartered recortó sus objetivos de precio de BTC el 4 de diciembre por riesgos de IA/computación cuántica (fin-2026: de USD 100K a USD 60K; fin-2027: de USD 200K a USD 100K; fin-2030: de USD 500K a USD 250K), mientras Michael Saylor respondió el 6 de diciembre reiterando que no hay evidencia pública de que la IA o la computación cuántica puedan romper la criptografía de Bitcoin hoy. Los flujos de ETFs siguen sin cifra confirmada para el 5-8 de diciembre -se mantiene el vacío ya señalado ayer-, y no hubo declaraciones nuevas de Waller, Cook o Warsh desde el 8 de diciembre. El Fear & Greed Index bajó de 7 a 5 (Extreme Fear) justo cuando el precio sube -la divergencia entre sentimiento y precio se profundiza en vez de corregirse-. Sin novedades en Metaplanet.",
+  "recent_context": [
+    {
+      "heading": "Nuevo: el rebote se reactiva -el avance acumulado desde el mínimo del 5-dic vuelve a +11,7% tras haber bajado a +10,4% ayer",
+      "body": "Ayer se reportó que el rebote post-mínimo perdía tracción: el avance acumulado desde el mínimo de dos años del 5 de diciembre (USD 43.018,34) había bajado de +11,7% a +10,4%. Hoy el precio en vivo (USD 48.031,37, 07:15 UTC) sube +1,56% frente al cierre previo de USD 47.294,38, y el avance acumulado vuelve a +11,7% -el mismo nivel de hace dos días-. El estancamiento de ayer no se confirma como un cambio de tendencia, al menos por ahora."
+    },
+    {
+      "heading": "Nuevo: la decisión de tasas de la Fed se conoce hoy a las 2:00pm ET (~19:00 UTC) -horas después de este corte de datos, sin resultado todavía",
+      "body": "La reunión del FOMC del 9 de diciembre -la misma que se viene anticipando en los últimos reportes- anuncia su decisión hoy a las 2:00pm ET, con la conferencia de prensa de Kevin Warsh (el nuevo chair desde mayo de 2026) a las 2:30pm ET (fuente: CME Group, 4 de diciembre, https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.html). Este reporte se genera y publica a las 07:15 UTC de hoy, varias horas antes de ese anuncio -por lo tanto no hay resultado de la reunión ni declaraciones de Warsh que reportar; se dejará constancia explícita en el reporte de mañana en lugar de inventar un resultado o una cita hoy. Las probabilidades de CME FedWatch siguen ancladas en la lectura del 4 de diciembre (94,6% a 25pb, 5,4% a 50pb), sin una lectura más nueva disponible."
+    },
+    {
+      "heading": "Corrección: la cifra de compra de Strategy reportada ayer (10.624 BTC) no se pudo verificar -el dato confirmado con fecha es 500 BTC (~USD 24,1M) entre el 30-nov y el 6-dic",
+      "body": "El reporte de ayer afirmó que Strategy compró 10.624 BTC (~USD 962,7M) entre el 1 y el 7 de diciembre. Una revisión más a fondo no encontró una fuente fechada que respalde esa cifra para ese rango de fechas -es probable que haya provenido de un artículo con titular casi idéntico pero mal fechado de diciembre de 2025-. La cifra que sí se pudo verificar con fecha de publicación confirmada es de The Block (7 de diciembre de 2026, https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894): Strategy compró 500 BTC (~USD 24,1M) entre el 30 de noviembre y el 6 de diciembre, a un precio promedio de USD 48.270, llevando sus tenencias totales a 853.000 BTC. Se corrige la cifra para los próximos reportes."
+    },
+    {
+      "heading": "Nuevo: Standard Chartered recorta objetivos de precio de BTC por riesgo de IA/cuántica -de USD 100K a USD 60K para fin de 2026-, Saylor responde que no hay evidencia pública de ese riesgo hoy",
+      "body": "Standard Chartered recortó sus objetivos de precio de Bitcoin el 4 de diciembre citando riesgos de inteligencia artificial y computación cuántica sobre la criptografía: el objetivo de fin de 2026 bajó de USD 100.000 a USD 60.000, el de fin de 2027 de USD 200.000 a USD 100.000, y el de fin de 2030 de USD 500.000 a USD 250.000 (analista Geoff Kendrick, quien aclaró que solo las wallets con claves públicas expuestas están en riesgo, no las blockchains en sí -fuente: https://theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663). Michael Saylor respondió el 6 de diciembre reiterando que Bitcoin es seguro hoy y que no hay evidencia pública de que la IA o la computación cuántica puedan romper su criptografía, mencionando que OpenAI y Anthropic reportaron debilidades matemáticas en cierta criptografía de uso en internet el 5 de diciembre -adelantando sus propias migraciones, no las de Bitcoin-. Este es el primer recorte de objetivos con cifras concretas en esta narrativa, que en reportes anteriores se venía describiendo solo como un debate sin números."
+    },
+    {
+      "heading": "Sin cambios: los flujos de ETFs siguen sin cifra confirmada para el 5-8 de diciembre, los días clave del derrumbe y del rebote",
+      "body": "Igual que ayer, no se encontró una cifra fechada y verificable de flujos netos de los ETFs spot de BTC en EE.UU. para el 5, 6, 7 u 8 de diciembre. Se mantienen las únicas cifras confirmadas: USD 715,6M de salida neta el 3 de diciembre y USD 535,7M el 4 de diciembre (liderada por IBIT de BlackRock), acumulando USD 1.375,5M de salidas en diciembre. El vacío persiste justo en los días de mayor movimiento de precio."
+    },
+    {
+      "heading": "Sin cambios: ninguna declaración nueva de Waller, Cook o Warsh desde el 8 de diciembre",
+      "body": "No se encontraron declaraciones nuevas de los gobernadores de la Fed desde el reporte de ayer. Las posturas siguen siendo las ya reportadas: Waller (hawkish, prefiere 50pb o una señal clara para enero) y Cook (hawkish, advierte contra demorar las alzas), ambas en tensión con la exigencia de recorte de Trump."
+    },
+    {
+      "heading": "Sin cambios: Metaplanet sin novedades confirmadas",
+      "body": "Igual que en los últimos reportes, no hay confirmación de una venta efectiva bajo la autorización de hasta 15% de las tenencias de Metaplanet anunciada el 4 de diciembre."
+    },
+    {
+      "heading": "Nuevo: el Fear & Greed Index baja de 7 a 5 justo cuando el precio sube -la divergencia entre sentimiento y precio se profundiza",
+      "body": "El índice bajó de 7 a 5 (ambos valores dentro de Extreme Fear) mientras el precio en vivo sube +1,56% y el avance acumulado desde el mínimo vuelve a +11,7%. A diferencia de los últimos dos días, donde la divergencia se venía suavizando levemente, hoy se profundiza: el sentimiento agregado del mercado se mueve en la dirección opuesta al precio."
+    }
+  ],
+  "indicators": [
+    {
+      "name": "Precio BTC-USD (última semana)",
+      "description": "Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo.",
+      "chart_type": "line",
+      "data": {
+        "labels": ["3-dic", "4-dic", "5-dic", "6-dic", "7-dic", "8-dic", "9-dic"],
+        "values": [52760.89, 45358.29, 43018.34, 46408.95, 47403.43, 47297.52, 48031.37]
+      },
+      "unit": "USD",
+      "current_value": "USD 48.031,37",
+      "change": "+1.56",
+      "as_of": "07:15 UTC"
+    },
+    {
+      "name": "Fear & Greed Index",
+      "description": "Índice de sentimiento del mercado cripto (alternative.me), 0 = miedo extremo, 100 = codicia extrema.",
+      "chart_type": "gauge",
+      "data": {
+        "labels": ["Fear & Greed"],
+        "values": [5]
+      },
+      "unit": "puntos",
+      "current_value": "5 (Extreme Fear)",
+      "change": "-2",
+      "as_of": "07:15 UTC"
+    }
+  ],
+  "expert_opinions": [
+    {
+      "expert": "Geoff Kendrick",
+      "affiliation": "Analista, Standard Chartered",
+      "quote": "Solo las wallets con claves públicas expuestas están en riesgo frente a la computación cuántica, no las blockchains en sí -pero aun así recortamos nuestros objetivos de precio.",
+      "source_url": "https://theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663",
+      "stance": "bearish"
+    },
+    {
+      "expert": "Michael Saylor",
+      "affiliation": "Ejecutivo, Strategy (ex MicroStrategy)",
+      "quote": "Bitcoin is secure today. No public evidence shows that AI or quantum computing can defeat the cryptography.",
+      "source_url": "https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+      "stance": "bullish"
+    },
+    {
+      "expert": "Gautam Chhugani",
+      "affiliation": "Analista, Bernstein",
+      "quote": "We would expect the path to be choppy although our bias is to buy the discount today.",
+      "source_url": "https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894",
+      "stance": "bullish"
+    }
+  ],
+  "outlook": {
+    "short_term": "El foco inmediato es la decisión de tasas de la Fed de hoy (2:00pm ET / ~19:00 UTC) y la primera conferencia de prensa de Kevin Warsh como chair (2:30pm ET) -este reporte se publica horas antes de ese evento, así que el resultado queda pendiente para el reporte de mañana. Las probabilidades no muestran cambios (~95% a 25pb, ~5% a 50pb) frente a la lectura del 4 de diciembre. El rebote de precio se reactivó hoy (+11,7% acumulado desde el mínimo del 5-dic), pero la caída simultánea del Fear & Greed Index (de 7 a 5) sugiere que el mercado sigue sin convencerse de que el piso esté confirmado.",
+    "medium_term": "BNP Paribas mantiene su proyección de alzas de 25 puntos básicos en diciembre, enero y marzo -un ciclo más largo que el que implica el foco del mercado solo en la reunión de esta semana-. A esto se suma, por primera vez con cifras concretas, el recorte de objetivos de precio de Standard Chartered (fin-2026: USD 60.000; fin-2027: USD 100.000) por riesgo de IA/cuántica, que marca un piso más bajo para el caso bajista de los próximos 12-24 meses frente a lo que se venía describiendo solo como un debate sin números.",
+    "long_term": "El objetivo de Standard Chartered para fin de 2030 bajó de USD 500.000 a USD 250.000 -la primera cifra concreta de largo plazo ligada al riesgo cuántico en esta serie de reportes-, en tensión directa con la postura de Saylor de que no hay evidencia pública de ese riesgo hoy. Esta tensión se suma, sin reemplazarla, a la incertidumbre institucional sobre la dirección de las tasas de la Fed bajo el nuevo liderazgo de Warsh."
+  },
+  "recommendations": [
+    {
+      "title": "No tomar posiciones direccionales grandes antes de la conferencia de Warsh de hoy a las 19:00 UTC",
+      "description": "El rebote de precio se reactivó, pero la decisión de tasas y el tono de la primera comunicación de Warsh como chair pueden mover el mercado en cualquier dirección horas después de este reporte -esperar esa señal antes de actuar sobre el movimiento de hoy.",
+      "risk_level": "alto"
+    },
+    {
+      "title": "Tratar con escepticismo cifras de compras corporativas (ej. Strategy) que no tengan una fuente fechada verificable",
+      "description": "Esta serie de reportes encontró hoy una cifra de compra de Strategy (10.624 BTC) que no pudo verificarse y probablemente vino de una fuente mal fechada -aplicar el mismo escrutinio a cifras similares de otras empresas antes de tomarlas como base para una decisión.",
+      "risk_level": "medio"
+    },
+    {
+      "title": "Vigilar si la divergencia entre el Fear & Greed Index y el precio se sigue profundizando",
+      "description": "El índice bajó justo cuando el precio subió, lo opuesto a lo esperado. Si esta divergencia se mantiene varios días más, puede ser una señal de que el mercado no confía en la sostenibilidad del rebote aunque el precio lo sugiera.",
+      "risk_level": "bajo"
+    }
+  ],
+  "sources": [
+    {"title": "CME Group - A 94.6% hike probability sets the stage for the Fed and CPI (4-dic-2026)", "url": "https://www.cmegroup.com/videos/2026/12/04/a-94-6-hike-probability-sets-the-stage-for-the-fed-and-cpi-12-.html"},
+    {"title": "The Block - Michael Saylor's Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears (7-dic-2026)", "url": "https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"},
+    {"title": "The Block - Standard Chartered revises Bitcoin price targets on AI, quantum risks (4-dic-2026)", "url": "https://theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663"},
+    {"title": "alternative.me - Crypto Fear & Greed Index", "url": "https://alternative.me/crypto/fear-and-greed-index/"}
+  ],
+  "crypto_extras": {
+    "fear_greed": {
+      "value": 5,
+      "classification": "Extreme Fear",
+      "color": "#d03b3b",
+      "timestamp": "2026-12-09T00:00:00+00:00"
+    },
+    "btc_rainbow": {
+      "image": ".tmp/bitcoin-btc-rainbow.png",
+      "source": "BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)",
+      "source_url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/",
+      "captured_at": "2026-12-09"
+    }
+  }
+}
