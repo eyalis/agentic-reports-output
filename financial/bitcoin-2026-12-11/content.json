@@ -1,0 +1,124 @@
+{
+  "topic": "Bitcoin (BTC-USD)",
+  "date": "2026-12-11",
+  "generated_at": "11 de diciembre de 2026, 07:14 UTC",
+  "executive_summary": "BTC extiende la caída: el precio en vivo marca USD 46.813,65 (07:14 UTC), -0,13% frente al cierre previo, y queda muy por debajo del USD 48.630,53 reportado ayer a esta hora -una baja acumulada de casi 4 puntos porcentuales en 24 horas, y el cierre oficial del 10 de diciembre terminó en USD 46.876,63, no en los USD 50.420,13 del 9 de diciembre que había impulsado el rebote-. Lo nuevo de hoy es la magnitud del apalancamiento detrás de esa caída: las liquidaciones de largos en futuros de bitcoin llegan a USD 9.970 millones en el cuarto trimestre (segundo registro más alto desde 2020, solo detrás de los USD 12.660 millones del 4T-2025), con diciembre acumulando ya USD 3.460 millones en sus primeros 10 días -más que todo el tercer trimestre-, y Glassnode señala que el interés abierto subió 9% tras el derrumbe de fines de noviembre en vez de purgarse, lo que anticipa más volatilidad. En el frente narrativo, ejecutivos de Strategy (Michael Saylor, Phong Le) y de Strive calificaron el miedo cuántico de exagerado el 8 de diciembre, mientras el mercado de opciones reduce apuestas extremas: la probabilidad de que BTC cierre la Navidad bajo USD 40.000 cayó de un pico de 46% el sábado a 8%-14% hoy. El Fear & Greed Index se mantiene sin cambios en 5 (Extreme Fear) por tercer día consecutivo, ahora divergiendo de una caída de precio en vez de un rebote. Sin cifra diaria confirmada de flujos de ETFs para el 9-11 de diciembre; sin compra nueva de Strategy desde el 7 de diciembre; sin venta ejecutada de Metaplanet más allá de la autorización del 4 de diciembre.",
+  "recent_context": [
+    {
+      "heading": "Nuevo: el cierre real del 10 de diciembre fue USD 46.876,63, no el rebote de USD 50.420 del 9-dic -y hoy el precio en vivo sigue cayendo a USD 46.813,65",
+      "body": "El reporte de ayer citaba el precio en vivo de las 07:13 UTC (USD 48.630,53), pero el cierre oficial del 10 de diciembre terminó más abajo, en USD 46.876,63 -el retroceso continuó durante el resto del día-. Hoy el precio en vivo (USD 46.813,65, 07:14 UTC) se mantiene prácticamente plano frente a ese cierre (-0,13%), pero la caída acumulada desde el salto post-Fed del 9 de diciembre (USD 50.420,13) ya suma -7,1%. El rebote desde el mínimo de dos años del 5 de diciembre (USD 43.018,34), que ayer se reportaba en +13,0%, se reduce hoy a +8,8%."
+    },
+    {
+      "heading": "Nuevo: liquidaciones de futuros en el 4T-2026 llegan a USD 9.970 millones -segundo trimestre más alto desde 2020- y el interés abierto no se purga",
+      "body": "Según datos de Coinalyze citados por The Block (10-dic), las liquidaciones de posiciones largas en futuros de bitcoin acumulan USD 9.970 millones en el cuarto trimestre de 2026, más que el triple de los USD 3.090 millones del tercer trimestre, y solo por detrás de los USD 12.660 millones del 4T-2025 (el único trimestre más alto desde 2020). Diciembre por sí solo ya registra USD 3.460 millones en liquidaciones largas en sus primeros 10 días -más que todo el tercer trimestre completo-. Sumando largos y cortos, el trimestre acumula USD 13.770 millones. Glassnode señaló esta semana que el interés abierto en futuros subió 9% tras el derrumbe de fines de noviembre, a diferencia de mínimos de mercado anteriores donde el apalancamiento se purga -una señal de que el riesgo de más liquidaciones no se disipó."
+    },
+    {
+      "heading": "Nuevo: ejecutivos de Strategy y Strive llaman exagerado al miedo cuántico -\"Bitcoin is secure today\"- con estimaciones de costo de ataque",
+      "body": "En un seminario de StoneX el 8 de diciembre (reportado por The Block el 10), Michael Saylor (presidente ejecutivo de Strategy) dijo \"Bitcoin is secure today\" y describió el momento como el inicio de una \"transición cuántica voluntaria\" (según el reporte de StoneX). Phong Le (CEO de Strategy) agregó: \"The gap between perception and reality is opportunity\". El Chief Risk Officer de Strive estimó que, aun si la supuesta debilidad criptográfica que afirma haber hallado un investigador de Ethereum fuera real, romper una sola clave privada de bitcoin tomaría cerca de dos años usando todos los chips de IA del mundo, y que atacar la mayor dirección expuesta sin reclamar (~91.850 BTC, ~USD 4.600 millones) costaría unos USD 16.000 millones en electricidad."
+    },
+    {
+      "heading": "Nuevo: el mercado de opciones reduce apuestas a un \"crash\" navideño -de 46% a 8%-14% de probabilidad de cerrar bajo USD 40.000-, pero la volatilidad implícita sigue elevada",
+      "body": "Según Derive (CEO Nick Forster, citado por The Block el 10-dic), la probabilidad de que BTC cierre la Navidad por debajo de USD 40.000 llegó a un pico de 46% el sábado 6 de diciembre y hoy bajó a entre 8% y 14%, con una probabilidad de 7% de cerrar por encima de USD 60.000. La volatilidad implícita cayó de 106% a aproximadamente 67% -\"Fear is easing, but it hasn't disappeared\", dijo Forster-, aunque sigue por encima del ~45% previo al desplome."
+    },
+    {
+      "heading": "Nuevo contexto: posturas divididas sobre el plazo de la migración poscuántica -Bitwise optimista, CryptoQuant cauteloso-",
+      "body": "Matt Hougan (CIO de Bitwise, nota del 10-dic) calificó la respuesta de los desarrolladores al susto cuántico como \"the best of all possible worlds\" y dijo que, \"if leading blockchains can successfully deliver post-quantum upgrades, I believe they will exit stronger than ever\". En la misma nota, Joel Kruger (estratega de mercado de LMAX) señaló que el RSI semanal cayó a ~26 (sobreventa profunda) y espera \"several months of accumulation before a stronger recovery takes shape in the second half of 2027\". En contraste, CryptoQuant advirtió el 9 de diciembre que una migración completa hacia criptografía poscuántica podría tomar todo 2027 o más, atando el precio de bitcoin al ritmo de esa actualización."
+    },
+    {
+      "heading": "Nuevo: un minero liquidó todo su tesoro de bitcoin para pivotar a IA, y Metaplanet deja de publicar sus direcciones de wallet",
+      "body": "Ionic Digital, minero listado en Nasdaq, vendió la totalidad de su tesoro de bitcoin (2.991 BTC, ~USD 175 millones) hacia el 7 de diciembre para redirigir el capital a infraestructura de IA -un caso puntual de un tenedor corporativo saliendo de bitcoin en medio del susto cuántico-. Por separado, Metaplanet dejó de publicar las direcciones de sus wallets en su panel desde el 1 de diciembre; sus acciones cayeron 12,5% el viernes anterior y acumulan -67% en el año. La autorización de venta de hasta 15% de sus tenencias (anunciada el 4 de diciembre) sigue sin confirmarse como una venta ejecutada."
+    },
+    {
+      "heading": "Sin cambios: Fear & Greed Index se mantiene en 5 (Extreme Fear) por tercer día consecutivo, ahora divergiendo de una caída en vez de un rebote",
+      "body": "El índice repite exactamente el mismo valor que los dos días anteriores (5, Extreme Fear). La diferencia es que ayer esa lectura divergía de un precio que subía; hoy divergen en la misma dirección -precio y sentimiento cayendo juntos-, así que lo que se corrigió no fue la divergencia sino la dirección del precio."
+    },
+    {
+      "heading": "Sin cambios: flujos de ETFs sin cifra diaria confirmada para el 9-11 de diciembre; sin compra nueva de Strategy",
+      "body": "Sigue sin aparecer un dato de flujo neto diario confirmado para el 9, 10 u 11 de diciembre -el mismo vacío señalado en los dos reportes anteriores-. Tampoco hay ninguna compra nueva de Strategy desde los 500 BTC confirmados el 7 de diciembre (853.000 BTC en tenencias totales)."
+    }
+  ],
+  "indicators": [
+    {
+      "name": "Precio BTC-USD (última semana)",
+      "description": "Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo.",
+      "chart_type": "line",
+      "data": {
+        "labels": ["5-dic", "6-dic", "7-dic", "8-dic", "9-dic", "10-dic", "11-dic"],
+        "values": [43018.34, 46408.95, 47403.43, 47297.52, 50420.13, 46876.63, 46813.65]
+      },
+      "unit": "USD",
+      "current_value": "USD 46.813,65",
+      "change": "-0.13",
+      "as_of": "07:14 UTC"
+    },
+    {
+      "name": "Fear & Greed Index",
+      "description": "Índice de sentimiento del mercado cripto (alternative.me), 0 = miedo extremo, 100 = codicia extrema.",
+      "chart_type": "gauge",
+      "data": {
+        "labels": ["Fear & Greed"],
+        "values": [5]
+      },
+      "unit": "puntos",
+      "current_value": "5 (Extreme Fear)",
+      "change": "0",
+      "as_of": "07:14 UTC"
+    }
+  ],
+  "expert_opinions": [
+    {
+      "expert": "Matt Hougan",
+      "affiliation": "CIO, Bitwise",
+      "quote": "if leading blockchains can successfully deliver post-quantum upgrades, I believe they will exit stronger than ever",
+      "source_url": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
+      "stance": "bullish"
+    },
+    {
+      "expert": "Joel Kruger",
+      "affiliation": "Estratega de mercado, LMAX Group",
+      "quote": "We could still see several months of accumulation before a stronger recovery takes shape in the second half of 2027",
+      "source_url": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364",
+      "stance": "neutral"
+    },
+    {
+      "expert": "Michael Saylor",
+      "affiliation": "Presidente ejecutivo, Strategy",
+      "quote": "Bitcoin is secure today",
+      "source_url": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239",
+      "stance": "bullish"
+    }
+  ],
+  "outlook": {
+    "short_term": "La caída de hoy (-0,13% en vivo, pero -7,1% desde el salto del 9-dic) ocurre con un trasfondo de apalancamiento sin purgar: el interés abierto subió 9% tras el derrumbe de fines de noviembre en vez de bajar, y diciembre ya acumula más liquidaciones largas que todo el tercer trimestre. Eso sugiere que el mercado sigue expuesto a nuevos movimientos bruscos en cualquier dirección. El mercado de opciones ya refleja menos pánico que el sábado (probabilidad de cerrar la Navidad bajo USD 40.000 cayó de 46% a 8%-14%), pero la volatilidad implícita (~67%) sigue muy por encima del ~45% previo al desplome.",
+    "medium_term": "El plazo de la migración poscuántica de las principales blockchains se volvió el eje central del caso alcista y bajista de mediano plazo: Bitwise ve un camino a nuevos máximos si las actualizaciones se completan en 6-12 meses, mientras CryptoQuant advierte que el proceso podría tomar todo 2027 o más. Strive estima que, incluso si la debilidad criptográfica reportada fuera real, un ataque práctico seguiría costando años de cómputo y miles de millones en electricidad -lo que no cierra el debate, pero sí acota el escenario de riesgo inmediato frente al de pánico extremo del fin de semana pasado.",
+    "long_term": "Sin cambios desde los últimos reportes: el objetivo de Standard Chartered para fines de 2030 (USD 250.000, recortado desde USD 500.000) sigue en tensión con la postura de Saylor y de los ejecutivos de Strive de que no hay evidencia pública de un ataque cuántico viable a corto plazo. La salida completa de un tenedor corporativo como Ionic Digital (que vendió todo su tesoro de BTC para pivotar a IA) es un primer ejemplo concreto de capital institucional abandonando la tesis bitcoin por el miedo cuántico, en vez de solo debatirla."
+  },
+  "recommendations": [
+    {
+      "title": "No asumir que el apalancamiento ya se purgó solo porque el precio cayó fuerte",
+      "description": "El aumento de 9% en el interés abierto tras el derrumbe de fines de noviembre (en vez de la caída típica en un mínimo de mercado) sugiere que persiste una porción significativa de posiciones apalancadas que todavía puede liquidarse en una nueva baja -distinto a un piso ya purgado.",
+      "risk_level": "alto"
+    },
+    {
+      "title": "Seguir el ritmo real de las actualizaciones poscuánticas, no solo las declaraciones tranquilizadoras",
+      "description": "El debate pasó de \"¿hay riesgo cuántico?\" a \"¿cuánto tardan las actualizaciones?\" -Bitwise habla de 6-12 meses, CryptoQuant de todo 2027 o más-. El calendario real de implementación en las blockchains principales es más relevante para el precio que las declaraciones de ejecutivos individuales.",
+      "risk_level": "medio"
+    },
+    {
+      "title": "Vigilar si la divergencia del Fear & Greed Index se resuelve a la baja esta vez",
+      "description": "El índice lleva tres días fijo en 5 (Extreme Fear) sin reaccionar ni al rebote del 9-dic ni a la caída posterior. Si finalmente se mueve -en cualquier dirección- junto con el precio, sería la primera señal de que el sentimiento vuelve a sincronizarse con el mercado.",
+      "risk_level": "bajo"
+    }
+  ],
+  "sources": [
+    {"title": "The Block - Bitcoin long liquidations near $10 billion in Q4, second-highest on record (10-dic-2026)", "url": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274"},
+    {"title": "The Block - Strategy and Strive executives say Bitcoin's quantum threat is overblown: StoneX (10-dic-2026)", "url": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239"},
+    {"title": "The Block - Bitwise CIO sees path to new crypto highs as bitcoin Christmas crash bets ease (10-dic-2026)", "url": "https://www.theblock.co/news/markets/2026-12-10-bitwise-sees-path-new-crypto-highs-bitcoin-christmas-crash-bets-ease-453364"},
+    {"title": "alternative.me - Crypto Fear & Greed Index", "url": "https://alternative.me/crypto/fear-and-greed-index/"},
+    {"title": "Yahoo Finance - BTC-USD (precio en vivo e histórico)", "url": "https://finance.yahoo.com/quote/BTC-USD/"}
+  ],
+  "crypto_extras": {
+    "fear_greed": {"value": 5, "classification": "Extreme Fear", "color": "#d03b3b", "timestamp": "2026-12-11T00:00:00+00:00"},
+    "btc_rainbow": {"image": ".tmp/bitcoin-btc-rainbow.png", "source": "BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)", "source_url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/", "captured_at": "2026-12-11"}
+  }
+}
