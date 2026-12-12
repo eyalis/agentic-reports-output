@@ -1,0 +1,114 @@
+{
+  "topic": "Bitcoin (BTC-USD)",
+  "date": "2026-12-12",
+  "generated_at": "12 de diciembre de 2026, 07:12 UTC",
+  "executive_summary": "BTC rompe tres días de estancamiento/caída: el precio en vivo marca USD 47.575,99 (07:12 UTC), +1,37% frente al cierre previo, y ya supera tanto el cierre oficial de ayer (USD 46.876,63) como el nivel que mostraba el precio en vivo a esta misma hora el día anterior (USD 46.813,65) -un rebote de +1,6% en 24 horas, en sentido contrario a la caída que se reportaba ayer-. El Fear & Greed Index acompaña el giro: sube de 5 a 7 (sigue en Extreme Fear, pero es la primera suba después de tres días fijo en 5). No hay noticias confirmadas nuevas desde el reporte de ayer en los demás ejes: las liquidaciones de futuros del 4T siguen ancladas en los USD 9.970 millones citados el 10 de diciembre (sin cifra actualizada para el 11); el debate sobre el plazo de la migración poscuántica (Bitwise vs. CryptoQuant) no tuvo declaraciones nuevas; no hay compra confirmada de Strategy desde los 500 BTC del 7 de diciembre ni venta ejecutada de Metaplanet más allá de la autorización del 4 de diciembre; y no se pudo verificar con una segunda fuente independiente la cifra de flujo neto de ETFs citada para el 11 de diciembre (USD 223 millones, solo reportada por crypto.news, en conflicto con otras fuentes para ese período), por lo que se omite del reporte de hoy en vez de citarla sin confirmar.",
+  "recent_context": [
+    {
+      "heading": "Nuevo: el precio rompe la racha de estancamiento -USD 47.575,99 en vivo, +1,37%- y recupera el nivel de ayer a esta hora",
+      "body": "El reporte de ayer cerraba con el precio en vivo prácticamente plano (USD 46.813,65, -0,13%) tras el retroceso desde el salto post-Fed del 9 de diciembre. Hoy el precio en vivo sube a USD 47.575,99 (+1,37% frente al cierre previo de USD 46.934,47), superando tanto ese cierre de ayer (USD 46.876,63) como el nivel de referencia de hace 24 horas -un giro al alza de +1,6% día a día-. El rebote desde el mínimo de dos años del 5 de diciembre (USD 43.018,34) se amplía a +10,6%."
+    },
+    {
+      "heading": "Nuevo: el Fear & Greed Index sube de 5 a 7 -primera suba en cuatro días, aún Extreme Fear-",
+      "body": "El índice había quedado fijo en 5 (Extreme Fear) durante tres días consecutivos, divergiendo primero de un rebote de precio y luego de una caída. Hoy se mueve por primera vez en ese lapso, a 7 -sigue en la misma categoría (Extreme Fear), pero es la primera señal de que el sentimiento empieza a reaccionar, en la misma dirección que el repunte de precio de hoy."
+    },
+    {
+      "heading": "Sin cambios: liquidaciones del 4T-2026 siguen en USD 9.970 millones -sin cifra confirmada para el 11 de diciembre-",
+      "body": "No se encontró una actualización con fuente verificable (Coinalyze/The Block) de las liquidaciones de futuros para el 11 de diciembre. La última cifra confirmada sigue siendo la del 10 de diciembre reportada ayer: USD 9.970 millones en liquidaciones largas en el trimestre, segundo registro más alto desde 2020, con diciembre acumulando USD 3.460 millones en sus primeros 10 días."
+    },
+    {
+      "heading": "Sin cambios: debate sobre el plazo de la migración poscuántica, sin declaraciones nuevas desde ayer",
+      "body": "No se hallaron declaraciones adicionales de Bitwise, CryptoQuant, Saylor o Strive posteriores a las citadas en el reporte de ayer (8-10 de diciembre). El eje del debate sigue siendo el mismo: Bitwise estima 6-12 meses para actualizaciones poscuánticas exitosas, CryptoQuant advierte que el proceso podría tomar todo 2027 o más."
+    },
+    {
+      "heading": "Sin cambios: sin compra nueva de Strategy, sin venta confirmada de Metaplanet, y cifra de ETFs del 11-dic sin verificar",
+      "body": "Sigue sin aparecer una compra nueva de Strategy desde los 500 BTC confirmados el 7 de diciembre (853.000 BTC en tenencias totales), ni una venta ejecutada de Metaplanet más allá de la autorización del 4 de diciembre para vender hasta 15% de sus tenencias. Para el flujo neto de ETFs del 11 de diciembre, la única cifra encontrada (USD 223 millones de entradas, crypto.news citando SoSoValue) no pudo confirmarse con una segunda fuente independiente -se omite del reporte de hoy hasta poder verificarla, en vez de citarla sin respaldo-."
+    }
+  ],
+  "indicators": [
+    {
+      "name": "Precio BTC-USD (última semana)",
+      "description": "Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo.",
+      "chart_type": "line",
+      "data": {
+        "labels": ["6-dic", "7-dic", "8-dic", "9-dic", "10-dic", "11-dic", "12-dic"],
+        "values": [46408.95, 47403.43, 47297.52, 50420.13, 46876.63, 46930.45, 47575.99]
+      },
+      "unit": "USD",
+      "current_value": "USD 47.575,99",
+      "change": "+1.37",
+      "as_of": "07:12 UTC"
+    },
+    {
+      "name": "Fear & Greed Index",
+      "description": "Índice de sentimiento del mercado cripto (alternative.me), 0 = miedo extremo, 100 = codicia extrema.",
+      "chart_type": "gauge",
+      "data": {
+        "labels": ["Fear & Greed"],
+        "values": [7]
+      },
+      "unit": "puntos",
+      "current_value": "7 (Extreme Fear)",
+      "change": "+2",
+      "as_of": "07:12 UTC"
+    }
+  ],
+  "outlook": {
+    "short_term": "El rebote de hoy (+1,37% en vivo, +1,6% día a día) junto con la primera suba del Fear & Greed Index en cuatro días es la primera señal conjunta de que precio y sentimiento vuelven a moverse en la misma dirección, tras varios días de divergencia. Sin embargo, el trasfondo de apalancamiento sin purgar señalado ayer (interés abierto +9% tras el derrumbe de fines de noviembre) no cambió, así que el mercado sigue expuesto a reversiones bruscas en cualquier dirección.",
+    "medium_term": "Sin cambios desde el reporte de ayer: el plazo de la migración poscuántica de las principales blockchains sigue siendo el eje central del debate de mediano plazo, con Bitwise viendo un camino a nuevos máximos si las actualizaciones se completan en 6-12 meses y CryptoQuant advirtiendo que el proceso podría extenderse a todo 2027.",
+    "long_term": "Sin cambios desde los últimos reportes: el objetivo de Standard Chartered para fines de 2030 (USD 250.000, recortado desde USD 500.000) sigue en tensión con la postura de que no hay evidencia pública de un ataque cuántico viable a corto plazo, mientras algunos tenedores corporativos (como Ionic Digital, que liquidó todo su tesoro de BTC) ya reasignaron capital por el miedo cuántico."
+  },
+  "recommendations": [
+    {
+      "title": "No confundir una suba de un día con el fin de la divergencia de sentimiento",
+      "description": "El Fear & Greed Index subió de 5 a 7 hoy, pero sigue en Extreme Fear y es un solo punto de dato tras tres días fijo. Conviene esperar a ver si el sentimiento sigue acompañando al precio en los próximos días antes de leerlo como una señal de cambio de régimen.",
+      "risk_level": "bajo"
+    },
+    {
+      "title": "El apalancamiento sin purgar sigue siendo el riesgo de cola, independientemente del rebote de precio",
+      "description": "El aumento de 9% en el interés abierto tras el derrumbe de fines de noviembre no se revirtió con el rebote de hoy. Mientras esa lectura no baje, persiste el riesgo de liquidaciones adicionales en cualquier movimiento brusco, al alza o a la baja.",
+      "risk_level": "alto"
+    },
+    {
+      "title": "Verificar cifras de flujos de ETFs contra al menos dos fuentes antes de operar con ellas",
+      "description": "La cifra de entradas de USD 223 millones citada para el 11 de diciembre no pudo confirmarse de forma independiente y se omitió de este reporte. Es un recordatorio de que, para datos de flujos diarios, conviene esperar a que coincidan fuentes como SoSoValue, Farside y al menos un medio especializado antes de tomar decisiones basadas en esa cifra.",
+      "risk_level": "medio"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Yahoo Finance - BTC-USD (precio en vivo e histórico)",
+      "url": "https://finance.yahoo.com/quote/BTC-USD/"
+    },
+    {
+      "title": "alternative.me - Crypto Fear & Greed Index",
+      "url": "https://alternative.me/crypto/fear-and-greed-index/"
+    },
+    {
+      "title": "The Block - Bitcoin long liquidations near $10 billion in Q4, second-highest on record (10-dic-2026)",
+      "url": "https://www.theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274"
+    },
+    {
+      "title": "The Block - Strategy and Strive executives say Bitcoin's quantum threat is overblown: StoneX (10-dic-2026)",
+      "url": "https://www.theblock.co/news/markets/2026-12-10-strategy-strive-executives-bitcoin-quantum-threat-overblown-stonex-454239"
+    },
+    {
+      "title": "The Block - Metaplanet opens door to sell 15% of bitcoin holdings, scraps year-end 100,000 BTC target (4-dic-2026)",
+      "url": "https://theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130"
+    }
+  ],
+  "crypto_extras": {
+    "fear_greed": {
+      "value": 7,
+      "classification": "Extreme Fear",
+      "color": "#d03b3b",
+      "timestamp": "2026-12-12T00:00:00+00:00"
+    },
+    "btc_rainbow": {
+      "image": ".tmp/bitcoin-btc-rainbow.png",
+      "source": "BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)",
+      "source_url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/",
+      "captured_at": "2026-12-12"
+    }
+  }
+}
