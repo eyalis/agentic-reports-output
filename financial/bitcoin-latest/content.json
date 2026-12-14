@@ -1,28 +1,20 @@
 {
   "topic": "Bitcoin (BTC-USD)",
-  "date": "2026-12-13",
-  "generated_at": "13 de diciembre de 2026, 07:13 UTC",
-  "executive_summary": "BTC encadena un segundo día de subas: el precio en vivo marca USD 48.422,92 (07:13 UTC), +1,73% frente al cierre previo, y +1,78% frente al precio en vivo de ayer a esta misma hora (USD 47.575,99) -el rebote desde el mínimo de dos años del 5 de diciembre (USD 43.018,34) ya suma +12,6%-. El Fear & Greed Index, en cambio, se frena: queda fijo en 7 (Extreme Fear), igual que ayer, tras haber subido de 5 a 7 el día anterior -la primera vez en dos días que el sentimiento no acompaña el ritmo del precio-. Lo más nuevo desde el reporte de ayer está en el debate de migración poscuántica: por primera vez aparecen fechas concretas sobre la mesa -el desarrollador de Bitcoin Core Matt Corallo advirtió que vendería sus BTC si no hay migración sustancial fuera de secp256k1 para marzo de 2027, mientras que el presidente de Strategy, Phong Le, estimó que la migración más amplia podría completarse para fines del 2T-2027-. También se conoció el movimiento de una wallet dormida desde hace más de 15 años (568,23 BTC, ~USD 28 millones). En liquidaciones, compras corporativas y flujos de ETFs no hay novedades verificables desde ayer: las liquidaciones del 4T siguen en USD 9.970 millones (sin dato nuevo para el 11-12 de diciembre), Strategy y Metaplanet no registran acciones nuevas, y el flujo neto de ETFs de los últimos dos días sigue sin poder confirmarse con al menos dos fuentes independientes, por lo que se omite en vez de citarlo sin respaldo.",
+  "date": "2026-12-14",
+  "generated_at": "14 de diciembre de 2026, 07:13 UTC",
+  "executive_summary": "El rebote de dos días se frena: BTC cotiza en vivo a USD 47.500,00 (07:13 UTC), -0,17% frente al cierre previo y -1,91% frente al precio en vivo de ayer a esta misma hora (USD 48.422,92) -el rebote desde el mínimo de dos años del 5 de diciembre (USD 43.018,34) se reduce de +12,6% ayer a +10,4% hoy-. El Fear & Greed Index también retrocede, de 7 a 6 (Extreme Fear), con lo que la divergencia señalada ayer -el sentimiento sin acompañar al precio- se resuelve en la dirección contraria: hoy ambos bajan juntos. Fuera de estos dos indicadores en vivo, no se encontró ninguna novedad verificable desde el reporte de ayer: ni en el debate de migración poscuántica (siguen vigentes el límite de marzo de 2027 de Matt Corallo y el objetivo de 2T-2027 de Strategy, ambos del 11 de diciembre, además del compromiso de los desarrolladores de Bitcoin Core del 3 de diciembre de publicar las BIPs de firmas poscuánticas antes de fin de enero de 2027), ni en liquidaciones del 4T (siguen en USD 9.970 millones, confirmadas el 10 de diciembre), ni en compras/ventas corporativas (Strategy y Metaplanet sin movimientos nuevos), ni en flujos de ETFs (sin cifra verificable con dos fuentes independientes para el 12-13 de diciembre), ni en movimientos de wallets dormidas. Se buscó explícitamente cobertura fechada 12-14 de diciembre en The Block, CoinDesk y Decrypt sin encontrar ediciones indexadas para esos días.",
   "recent_context": [
     {
-      "heading": "Nuevo: segundo día consecutivo de subas -USD 48.422,92 en vivo, +1,73%- y el rebote desde el mínimo de diciembre ya suma +12,6%",
-      "body": "El precio en vivo extiende la recuperación de ayer: sube a USD 48.422,92 (+1,73% frente al cierre previo de USD 47.601,47), un +1,78% por encima del nivel que marcaba el precio en vivo ayer a esta misma hora (USD 47.575,99). Es el segundo día seguido de ganancias tras el giro al alza reportado ayer, y amplía el rebote desde el mínimo de dos años del 5 de diciembre (USD 43.018,34) a +12,6%."
+      "heading": "Nuevo: el rebote se frena -BTC baja a USD 47.500,00 en vivo, -1,91% vs. el precio en vivo de ayer- y el alza desde el mínimo de diciembre se reduce a +10,4%",
+      "body": "Tras dos días consecutivos de subas (reportados ayer y anteayer), el precio en vivo retrocede hoy a USD 47.500,00, prácticamente plano frente al cierre previo (-0,17%) pero un -1,91% por debajo del nivel que marcaba el precio en vivo ayer a esta misma hora (USD 48.422,92). El rebote acumulado desde el mínimo de dos años del 5 de diciembre (USD 43.018,34) se achica de +12,6% ayer a +10,4% hoy -la primera pausa en la recuperación desde que empezó."
     },
     {
-      "heading": "Nuevo: el Fear & Greed Index se frena en 7 -primera vez en dos días que el sentimiento no acompaña al precio-",
-      "body": "Después de subir de 5 a 7 ayer (su primer movimiento tras tres días fijo en 5), el índice hoy no se mueve: sigue en 7, aún en Extreme Fear. Es la primera señal, en esta racha de dos días de subas de precio, de que el sentimiento no está acompañando al mismo ritmo -algo a vigilar si la divergencia se repite mañana."
+      "heading": "Nuevo: el Fear & Greed Index también retrocede -de 7 a 6-, resolviendo en baja la divergencia señalada ayer",
+      "body": "Ayer se señaló como señal a vigilar que el índice se había frenado en 7 mientras el precio seguía subiendo -la primera divergencia en dos días de rebote-. Hoy esa divergencia se resuelve, pero en la dirección contraria: el índice retrocede un punto (de 7 a 6) acompañando la baja del precio, en vez de validar una continuación del rebote. Sigue en zona de Extreme Fear."
     },
     {
-      "heading": "Nuevo: el debate poscuántico suma fechas concretas -Corallo amenaza con vender si no hay migración para marzo de 2027, Strategy apunta a mediados de 2027-",
-      "body": "Hasta ayer el debate seguía en términos generales (Bitwise: 6-12 meses; CryptoQuant: todo 2027 o más). Hoy aparecen declaraciones nuevas, del 11 de diciembre: el desarrollador de Bitcoin Core Matt Corallo dijo que casi con certeza vendería el BTC que tiene desde 2011 si para marzo de 2027 no se migraron cantidades sustanciales fuera de la dependencia exclusiva de firmas secp256k1 -estima que podrían migrar unos 18 millones de BTC para fines de 2027 si un fork se activa en febrero-. Michael Saylor (Strategy) sostuvo que la migración debería volverse obligatoria solo con \"evidencia creíble y reproducible\" de que las firmas actuales pueden falsificarse, mientras que el presidente de Strategy, Phong Le, estimó que la migración más amplia del ecosistema podría completarse para fines del segundo trimestre de 2027. Jeff Walton (Strive) calculó que romper una sola clave privada tomaría todos los chips de IA del mundo combinados durante unos dos años. Los desarrolladores todavía no acuerdan una fecha de activación; apuntan a enero para las primeras propuestas de actualización."
-    },
-    {
-      "heading": "Nuevo: una wallet dormida desde hace 15 años mueve 568 BTC (~USD 28 millones)",
-      "body": "El 11 de diciembre, la wallet de un minero temprano movió 568,23 BTC (~USD 28 millones) -su primer movimiento en más de 15 años, según datos on-chain-. Kairos Research indica que las monedas se recibieron como recompensa de minería en 2010-2011 (cuando valían ~USD 400) y que habrían pasado a custodia de Fidelity; se desconoce la identidad del titular y el motivo. Por separado, Ki Young Ju (CEO de CryptoQuant) señaló que otro minero movió ~19.800 BTC (~USD 954 millones) durante la última semana, sin que nada se enviara a exchanges."
-    },
-    {
-      "heading": "Sin cambios: liquidaciones del 4T siguen en USD 9.970 millones, sin compras/ventas corporativas nuevas y flujo de ETFs de los últimos dos días sin confirmar",
-      "body": "No hay cifra actualizada de liquidaciones de futuros para el 11-12 de diciembre; se mantiene la de USD 9.970 millones del trimestre, confirmada el 10 de diciembre. Strategy no registra compras nuevas desde los 500 BTC del 7 de diciembre (853.000 BTC en tenencias) ni Metaplanet una venta ejecutada más allá de la autorización del 4 de diciembre para vender hasta 15%. El flujo neto de ETFs de los dos últimos días sigue sin una cifra que pueda confirmarse con dos fuentes independientes -se omite del reporte de hoy, igual que ayer."
+      "heading": "Sin cambios: debate poscuántico, liquidaciones, compras corporativas y flujos de ETFs sin novedades verificables desde ayer",
+      "body": "No se encontró información nueva y confirmable con fuentes independientes desde el reporte de ayer en los demás ejes. El debate de migración poscuántica mantiene las mismas fechas reportadas ayer (límite de marzo de 2027 de Matt Corallo, objetivo de 2T-2027 de Strategy vía Phong Le) y el compromiso más amplio de los desarrolladores de Bitcoin Core (3 de diciembre) de publicar las BIPs de firmas poscuánticas antes de fin de enero de 2027, sin un mecanismo de activación acordado todavía. Las liquidaciones de futuros del 4T siguen en USD 9.970 millones (confirmadas el 10 de diciembre, sobre un total trimestral de USD 13.770 millones). Strategy (853.000 BTC) y Metaplanet no registran compras ni ventas nuevas. El flujo neto de ETFs de los últimos días sigue sin una cifra que pueda confirmarse con al menos dos fuentes independientes -se omite, igual que en los dos reportes anteriores- y no se detectaron movimientos nuevos de wallets dormidas."
     }
   ],
   "indicators": [
@@ -31,12 +23,12 @@
       "description": "Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo.",
       "chart_type": "line",
       "data": {
-        "labels": ["7-dic", "8-dic", "9-dic", "10-dic", "11-dic", "12-dic", "13-dic"],
-        "values": [47403.43, 47297.52, 50420.13, 46876.63, 46930.45, 47602.06, 48422.92]
+        "labels": ["8-dic", "9-dic", "10-dic", "11-dic", "12-dic", "13-dic", "14-dic"],
+        "values": [47297.52, 50420.13, 46876.63, 46930.45, 47602.06, 47585.77, 47500.00]
       },
       "unit": "USD",
-      "current_value": "USD 48.422,92",
-      "change": "+1.73",
+      "current_value": "USD 47.500,00",
+      "change": "-0.17",
       "as_of": "07:13 UTC"
     },
     {
@@ -45,11 +37,11 @@
       "chart_type": "gauge",
       "data": {
         "labels": ["Fear & Greed"],
-        "values": [7]
+        "values": [6]
       },
       "unit": "puntos",
-      "current_value": "7 (Extreme Fear)",
-      "change": "0",
+      "current_value": "6 (Extreme Fear)",
+      "change": "-1",
       "as_of": "07:13 UTC"
     }
   ],
@@ -70,24 +62,24 @@
     }
   ],
   "outlook": {
-    "short_term": "El segundo día consecutivo de subas de precio sin que el Fear & Greed Index lo acompañe (se frena en 7) es la primera divergencia desde que ambos empezaron a moverse juntos ayer -si se repite mañana, sería una señal de que el rebote corre por delante del sentimiento. El trasfondo de apalancamiento sin purgar (interés abierto +9% tras el derrumbe de fines de noviembre) sigue sin cambios, así que persiste el riesgo de reversiones bruscas en cualquier dirección.",
-    "medium_term": "El debate de la migración poscuántica pasa de posturas generales a fechas concretas: Matt Corallo (Bitcoin Core) puso un límite de marzo de 2027 para migrar fuera de secp256k1 o vendería sus BTC, y Phong Le (Strategy) habló de fines del 2T-2027 para la migración más amplia -un calendario más ajustado que el rango 6-12 meses vs. todo 2027 que manejaban Bitwise y CryptoQuant hasta ayer. Los desarrolladores aún no fijan fecha de activación (apuntan a enero solo para las primeras propuestas), así que el plazo real sigue siendo incierto.",
-    "long_term": "Sin cambios desde los últimos reportes en el objetivo de precio: Standard Chartered mantiene su proyección de USD 250.000 para fines de 2030 (recortada desde USD 500.000), en tensión con la falta de evidencia pública de un ataque cuántico viable a corto plazo. Un factor nuevo a vigilar en el plano regulatorio: la demócrata Maxine Waters vuelve a liderar el Comité de Servicios Financieros de la Cámara de Representantes, con la legislación cripto cediendo prioridad a tareas de supervisión -incluyendo un escrutinio más cercano a los intereses cripto de Trump- y con Elizabeth Warren asumiendo un rol de liderazgo en la Comisión Bancaria del Senado."
-  },
+    "short_term": "La pausa de hoy en el rebote -precio y sentimiento bajando juntos tras dos días de subas- resuelve la divergencia de ayer pero en sentido negativo: no hay todavía evidencia de que la recuperación desde el mínimo de diciembre esté consolidada. El apalancamiento sin purgar (interés abierto +9% tras el derrumbe de fines de noviembre) sigue sin cambios, por lo que persiste el riesgo de reversiones bruscas en cualquier dirección.",
+    "medium_term": "Sin cambios desde ayer: el debate de la migración poscuántica mantiene las fechas concretas conocidas -límite de marzo de 2027 de Matt Corallo (Bitcoin Core) para migrar fuera de secp256k1 o vendería sus BTC, y objetivo de fines del 2T-2027 de Phong Le (Strategy) para la migración más amplia-, dentro del compromiso general de los desarrolladores de Bitcoin Core de publicar las BIPs de firmas poscuánticas antes de fin de enero de 2027. Sigue sin fijarse un mecanismo de activación.",
+    "long_term": "Sin cambios desde los últimos reportes: Standard Chartered mantiene su proyección de USD 250.000 para fines de 2030 (recortada desde USD 500.000), y en el plano regulatorio Maxine Waters (Cámara) y Elizabeth Warren (Comisión Bancaria del Senado) mantienen roles de supervisión más estrecha sobre la agenda cripto, sin eventos nuevos reportados hoy."
+    },
   "recommendations": [
     {
-      "title": "Vigilar si la divergencia entre precio y sentimiento de hoy se repite mañana",
-      "description": "Después de un día en que precio y Fear & Greed subían juntos, hoy el índice se frena en 7 mientras el precio sigue subiendo. Un solo día de divergencia no es concluyente, pero si se repite mañana sería una señal de que el rebote no está siendo validado por el sentimiento del mercado.",
+      "title": "La pausa de hoy en el rebote es la señal a seguir mañana: ¿continúa la baja o retoma el alza?",
+      "description": "Después de dos días de subas con sentimiento rezagado, hoy precio y Fear & Greed bajan juntos. Un solo día de retroceso no define una tendencia, pero vale la pena confirmar si la baja se profundiza o si el rebote desde el mínimo de diciembre (todavía +10,4%) se retoma en los próximos días.",
       "risk_level": "bajo"
     },
     {
-      "title": "El apalancamiento sin purgar sigue siendo el riesgo de cola, independientemente de dos días de rebote",
-      "description": "El aumento de 9% en el interés abierto tras el derrumbe de fines de noviembre no se revirtió con los dos días de subas. Mientras esa lectura no baje, persiste el riesgo de liquidaciones adicionales ante cualquier movimiento brusco, al alza o a la baja.",
+      "title": "El apalancamiento sin purgar sigue siendo el riesgo de cola",
+      "description": "El aumento de 9% en el interés abierto tras el derrumbe de fines de noviembre no se revirtió con los días de rebote ni con la pausa de hoy. Mientras esa lectura no baje, persiste el riesgo de liquidaciones adicionales ante cualquier movimiento brusco, al alza o a la baja.",
       "risk_level": "alto"
     },
     {
-      "title": "Seguir de cerca los plazos concretos de la migración poscuántica como nuevo catalizador de mediano plazo",
-      "description": "Las declaraciones de hoy (límite de marzo de 2027 de Corallo, objetivo de 2T-2027 de Strategy) acercan el debate poscuántico a fechas accionables por primera vez. Sin una fecha de activación acordada por los desarrolladores, conviene tratar estos plazos como estimaciones de partes interesadas, no como calendario oficial, al evaluar exposición de mediano plazo.",
+      "title": "Seguir tratando los plazos de la migración poscuántica como estimaciones de partes interesadas, no como calendario oficial",
+      "description": "Sin novedades desde ayer: los plazos de Corallo (marzo de 2027) y Strategy (2T-2027) siguen siendo posturas individuales dentro de un debate donde los desarrolladores de Bitcoin Core solo se comprometieron a publicar las BIPs -no a una fecha de activación- antes de fin de enero de 2027.",
       "risk_level": "medio"
     }
   ],
@@ -101,6 +93,10 @@
       "url": "https://alternative.me/crypto/fear-and-greed-index/"
     },
     {
+      "title": "The Block - Bitcoin long liquidations near $10 billion in Q4, second-highest on record (10-dic-2026)",
+      "url": "https://theblock.co/news/markets/2026-12-10-bitcoin-long-liquidations-near-10-billion-q4-second-highest-on-record-454274"
+    },
+    {
       "title": "The Block - The Daily: Bitcoin long liquidations near $10 billion in Q4, dormant BTC whale moves $28 million after 15 years, and more (11-dic-2026)",
       "url": "https://theblock.co/newsletters/the-daily/2026-12-11-bitcoin-long-liquidations-near-10-billion-in-q4-dormant-btc-whale-moves-28-million-after-15-years-and-more-454665"
     },
@@ -111,16 +107,16 @@
   ],
   "crypto_extras": {
     "fear_greed": {
-      "value": 7,
+      "value": 6,
       "classification": "Extreme Fear",
       "color": "#d03b3b",
-      "timestamp": "2026-12-13T00:00:00+00:00"
+      "timestamp": "2026-12-14T00:00:00+00:00"
     },
     "btc_rainbow": {
       "image": ".tmp/bitcoin-btc-rainbow.png",
       "source": "BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)",
       "source_url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/",
-      "captured_at": "2026-12-13"
+      "captured_at": "2026-12-14"
     }
   }
 }
