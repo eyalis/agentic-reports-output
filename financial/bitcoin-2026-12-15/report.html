@@ -1,0 +1,680 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitcoin (BTC-USD) — Reporte Yirafa Labs</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+  @font-face {
+    font-family: 'Bricolage Grotesque';
+    font-style: normal;
+    font-weight: 300 800;
+    src: url('assets/fonts/BricolageGrotesque-latin.woff2') format('woff2');
+  }
+
+  :root {
+    --bg: #F7F7FB;
+    --surface: #FFFFFF;
+    --surface-muted: #F0F0F8;
+    --ink: #0F0F1E;
+    --ink-muted: #68687F;
+    --ink-soft: #ABABBE;
+    --accent: #C87E28;
+    --accent-hover: #A86820;
+    --accent-soft: #F6ECD8;
+    --border: #DCDCE8;
+    --border-strong: #C4C4D8;
+    --font-display: 'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-body: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+    --max-w: 760px;
+    --radius: 14px;
+
+    --series-1: #C87E28;
+    --series-2: #2a78d6;
+    --series-3: #1baf7a;
+    --series-4: #8f5cd1;
+    --series-5: #c0392b;
+
+    --good: #0ca30c;
+    --warning: #fab219;
+    --serious: #ec835a;
+    --critical: #d03b3b;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page { max-width: var(--max-w); margin: 0 auto; padding: 0 1.5rem 4rem; }
+
+  header.masthead {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 2rem 1.5rem; max-width: var(--max-w); margin: 0 auto;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand { display: flex; align-items: center; gap: 0.6rem; font-family: var(--font-display); }
+  .brand-icon {
+    width: 28px; height: 28px; border-radius: 8px; background: var(--accent);
+    color: var(--ink); font-weight: 800; font-size: 0.95rem;
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .brand-word { font-weight: 700; letter-spacing: -0.01em; font-size: 0.95rem; }
+  .report-date { color: var(--ink-muted); font-size: 0.82rem; font-family: var(--font-display); text-align: right; }
+  .report-updated { font-size: 0.72rem; color: var(--ink-soft); margin-top: 0.15rem; }
+
+  .live-tag {
+    display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.7rem; font-weight: 700;
+    color: var(--good); background: #e8f7e8; padding: 0.1rem 0.5rem; border-radius: 999px; margin-top: 0.35rem;
+  }
+  .live-tag::before {
+    content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--good); flex-shrink: 0;
+  }
+
+  .hero { padding: 2.5rem 0 0.5rem; }
+  .eyebrow {
+    font-family: var(--font-display);
+    text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.7rem;
+    font-weight: 700; color: var(--accent-hover); margin: 0 0 0.6rem;
+  }
+  h1.title {
+    font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 1.9rem);
+    font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; margin: 0 0 0.9rem;
+  }
+  .summary-lead { font-size: 1.05rem; line-height: 1.6; color: var(--ink-muted); max-width: 62ch; }
+
+  section { margin-top: 2.5rem; }
+  h2.section-title {
+    font-family: var(--font-display);
+    font-size: 1.05rem; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 1.1rem;
+    display: flex; align-items: center; gap: 0.55rem;
+  }
+  h2.section-title::before {
+    content: ''; width: 7px; height: 7px; border-radius: 2px; background: var(--accent); flex-shrink: 0;
+  }
+
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 1.5rem;
+  }
+  .card + .card { margin-top: 1rem; }
+
+  .toc { margin-top: 1.75rem; padding: 1.25rem 1.5rem; }
+  .toc-title {
+    font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--ink-muted); margin-bottom: 0.75rem;
+  }
+  .toc-list { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 1.5rem; }
+  .toc-list li { break-inside: avoid; margin-bottom: 0.55rem; }
+  .toc-list a {
+    display: flex; align-items: baseline; gap: 0.5rem; color: var(--ink); font-size: 0.9rem;
+    font-weight: 600; text-decoration: none;
+  }
+  .toc-list a:hover { color: var(--accent-hover); }
+  .toc-num { color: var(--accent-hover); font-weight: 700; flex-shrink: 0; }
+  @media (max-width: 480px) { .toc-list { columns: 1; } }
+
+  .context-grid { display: grid; gap: 1rem; }
+  .context-card h3 { margin: 0 0 0.4rem; font-size: 1rem; font-weight: 700; }
+  .context-card p { margin: 0; color: var(--ink-muted); }
+
+  .indicator-card { margin-bottom: 1.25rem; }
+  .indicator-head {
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+  .indicator-name { font-weight: 700; font-size: 1.05rem; }
+  .indicator-desc { color: var(--ink-muted); font-size: 0.92rem; margin-top: 0.25rem; max-width: 52ch; }
+  .indicator-value { text-align: right; }
+  .indicator-current { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.02em; }
+  .indicator-unit { font-size: 0.8rem; color: var(--ink-muted); }
+  .change-pill {
+    display: inline-block; margin-top: 0.25rem; padding: 0.15rem 0.55rem; border-radius: 999px;
+    font-size: 0.78rem; font-weight: 700;
+  }
+  .change-pill.up { background: #e8f7e8; color: var(--good); }
+  .change-pill.down { background: #fdeceb; color: var(--critical); }
+  .change-pill.flat { background: var(--surface-muted); color: var(--ink-muted); }
+
+  .chart-wrap { position: relative; height: 220px; margin-top: 1.25rem; }
+  .gauge-wrap { position: relative; height: 180px; margin-top: 1.25rem; display: flex; align-items: center; justify-content: center; }
+  .gauge-center { position: absolute; text-align: center; top: 58%; transform: translateY(-50%); }
+  .gauge-center .val { font-size: 1.6rem; font-weight: 800; }
+  .gauge-center .unit { font-size: 0.78rem; color: var(--ink-muted); }
+
+  details.disclosure { margin-top: 0.9rem; border-top: 1px dashed var(--border); padding-top: 0.75rem; }
+  details.disclosure summary {
+    cursor: pointer; font-size: 0.85rem; font-weight: 700; color: var(--accent-hover);
+    list-style: none; display: flex; align-items: center; gap: 0.35rem; user-select: none;
+  }
+  details.disclosure summary::-webkit-details-marker { display: none; }
+  details.disclosure summary::marker { content: ''; display: none; }
+  details.disclosure summary::before { content: '▸'; font-size: 0.7rem; transition: transform 0.15s var(--ease, ease); }
+  details.disclosure[open] summary::before { transform: rotate(90deg); }
+  details.disclosure .disclosure-body { padding-top: 0.6rem; }
+
+  table.data-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  table.data-table th, table.data-table td {
+    text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--border);
+  }
+  table.data-table th { color: var(--ink-muted); font-weight: 600; }
+
+  .expert-card summary { display: block; }
+  .expert-card summary::before { display: none; }
+  .expert-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  .expert-id { font-weight: 700; }
+  .expert-affil { color: var(--ink-muted); font-size: 0.85rem; }
+  .stance-pill {
+    padding: 0.15rem 0.6rem; border-radius: 999px; font-size: 0.75rem; font-weight: 700; white-space: nowrap;
+  }
+  .stance-pill.bullish { background: #e8f7e8; color: var(--good); }
+  .stance-pill.bearish { background: #fdeceb; color: var(--critical); }
+  .stance-pill.neutral { background: var(--surface-muted); color: var(--ink-muted); }
+  blockquote.quote {
+    margin: 0.75rem 0 0; padding-left: 1rem; border-left: 3px solid var(--accent-soft);
+    color: var(--ink); font-style: italic;
+  }
+  .source-link { font-size: 0.82rem; margin-top: 0.5rem; display: inline-block; }
+  .source-link a { color: var(--accent-hover); }
+
+  .outlook-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+  .outlook-card h3 {
+    margin: 0 0 0.5rem; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--accent-hover); font-weight: 700;
+  }
+  .outlook-card p { margin: 0; color: var(--ink); font-size: 0.94rem; }
+
+  .rec-card { display: flex; gap: 1rem; align-items: flex-start; }
+  .risk-pill { padding: 0.15rem 0.6rem; border-radius: 999px; font-size: 0.72rem; font-weight: 700; flex-shrink: 0; }
+  .risk-pill.bajo { background: #e8f7e8; color: var(--good); }
+  .risk-pill.medio { background: #fff4e0; color: #9a6a00; }
+  .risk-pill.alto { background: #fdeceb; color: var(--critical); }
+  .rec-title { font-weight: 700; margin-bottom: 0.2rem; }
+  .rec-desc { color: var(--ink-muted); font-size: 0.92rem; margin: 0; }
+
+  .sources-list { list-style: none; padding: 0; margin: 0; }
+  .sources-list li { padding: 0.5rem 0; border-bottom: 1px solid var(--border); font-size: 0.88rem; }
+  .sources-list a { color: var(--accent-hover); }
+
+  footer.brand-footer {
+    margin-top: 4rem; padding: 2rem 0; border-top: 1px solid var(--border);
+    color: var(--ink-soft); font-size: 0.8rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;
+  }
+
+  a { color: var(--accent-hover); }
+
+  /* UI chrome, labels and figures stay in the brand display font;
+     everything else (running prose) uses --font-body for readability. */
+  .context-card h3,
+  .indicator-name,
+  .indicator-current,
+  .indicator-unit,
+  .change-pill,
+  .gauge-center,
+  .expert-id,
+  .stance-pill,
+  .outlook-card h3,
+  .rec-title,
+  .risk-pill,
+  table.data-table th,
+  table.data-table td,
+  details.disclosure summary,
+  .toc-title,
+  .toc-list,
+  footer.brand-footer {
+    font-family: var(--font-display);
+  }
+
+  @media (max-width: 640px) {
+    .outlook-grid { grid-template-columns: 1fr; }
+  }
+
+  @media print {
+    body { background: #fff; }
+    .page, header.masthead { max-width: 100%; }
+    section { margin-top: 2rem; break-inside: avoid-page; }
+    .card, .indicator-card, .expert-card { break-inside: avoid-page; }
+    details.disclosure:not([open]) > .disclosure-body { display: block !important; }
+    details.disclosure summary::before { display: none; }
+    details.disclosure summary { cursor: default; color: var(--ink); }
+    a { color: var(--ink); text-decoration: underline; }
+  }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">
+    <div class="brand-icon">Y</div>
+    <div class="brand-word">Yirafa Labs</div>
+  </div>
+  <div class="report-date">
+    2026-12-15
+    <div class="report-updated">Datos actualizados: 15 de diciembre de 2026, 07:12 UTC</div>
+  </div>
+</header>
+
+<div class="page">
+  <div class="hero">
+    <p class="eyebrow">Reporte financiero</p>
+    <h1 class="title">Bitcoin (BTC-USD)</h1>
+    <p class="summary-lead">La pausa de ayer se convierte hoy en una caída fuerte: BTC cotiza en vivo a USD 44.183,01 (07:12 UTC), -3,31% frente al cierre previo y -6,98% frente al precio en vivo de ayer a esta misma hora (USD 47.500,00). El rebote acumulado desde el mínimo de dos años del 5 de diciembre (USD 43.018,34) se desploma de +10,4% ayer a apenas +2,7% hoy, borrando casi toda la recuperación de la última semana. El Fear & Greed Index sigue bajando (de 6 a 5, Extreme Fear), su tercer día consecutivo a la baja. Lo nuevo desde el reporte de ayer: dos catalizadores macro llegaron juntos -el Dollar Index superó 106 por primera vez desde marzo de 2025 y datos de China más débiles de lo esperado (producción industrial, ventas minoristas e inversión en activos fijos)-, mientras el rendimiento del Tesoro de EE.UU. se mantiene cerca de 5% y el bono chino a 10 años cae a un mínimo récord (~1,5%). Las acciones estadounidenses acompañaron la baja (Nasdaq y S&P 500 -1,2%, Dow -1%), con el S&P 500 y el Dow entrando en territorio de corrección (-10% desde sus máximos). La caída llega horas después de que Markus Thielen (10x Research) publicara el 14 de diciembre que 'la venta forzada de inicios de diciembre ya terminó' y que los ETFs volvían a comprar -una tesis que la sesión de hoy pone a prueba directamente-. Además, se identificaron compras corporativas de la semana pasada (30-nov a 6-dic) no capturadas en reportes anteriores: Strategy sumó 500 BTC (~USD 23,8M) y Strive (antes ASST) sumó 99 BTC (~USD 5M); también se confirmó que Trump Media (DJT, 15.649 BTC) recibió margin calls sobre deuda garantizada con BTC durante la caída a USD 40.000 de principios de mes. Fuera de estos ejes, no se encontró novedad verificable en el debate de migración poscuántica ni en liquidaciones agregadas del día (no hay cifra de Coinglass u otra fuente confirmable para el 15-dic al momento de escribir este reporte).</p>
+  </div>
+
+  
+  <nav class="card toc" aria-label="Índice del reporte">
+    <div class="toc-title">Índice</div>
+    <ol class="toc-list">
+      
+        <li><a href="#contexto"><span class="toc-num">1</span>Qué ha pasado en las últimas semanas</a></li>
+      
+        <li><a href="#indicadores"><span class="toc-num">2</span>Indicadores clave</a></li>
+      
+        <li><a href="#cripto-sentimiento"><span class="toc-num">3</span>Indicadores de sentimiento cripto</a></li>
+      
+        <li><a href="#expertos"><span class="toc-num">4</span>Opiniones de expertos</a></li>
+      
+        <li><a href="#previsiones"><span class="toc-num">5</span>Previsiones</a></li>
+      
+        <li><a href="#recomendaciones"><span class="toc-num">6</span>Recomendaciones y estrategias</a></li>
+      
+        <li><a href="#fuentes"><span class="toc-num">7</span>Fuentes</a></li>
+      
+    </ol>
+  </nav>
+
+  
+  <section id="contexto">
+    <h2 class="section-title">Qué ha pasado en las últimas semanas</h2>
+    <div class="context-grid">
+      
+      <div class="card context-card">
+        <h3>Nuevo: la pausa de ayer se convierte en caída fuerte -BTC a USD 44.183,01 en vivo, -6,98% vs. el precio en vivo de ayer- y el rebote de diciembre casi se borra (+2,7% vs. +10,4% ayer)</h3>
+        <p>Después de la pausa reportada ayer (-0,17% frente al cierre previo), el precio en vivo cae hoy con fuerza a USD 44.183,01, un -3,31% frente al cierre previo y un -6,98% por debajo del nivel que marcaba el precio en vivo ayer a esta misma hora (USD 47.500,00). El rebote acumulado desde el mínimo de dos años del 5 de diciembre (USD 43.018,34) se reduce de +10,4% ayer a apenas +2,7% hoy -la recuperación de la última semana queda prácticamente anulada en una sola sesión.</p>
+      </div>
+      
+      <div class="card context-card">
+        <h3>Nuevo: dos catalizadores macro llegaron juntos -dólar fuerte y datos débiles de China-, con las bolsas de EE.UU. entrando en corrección</h3>
+        <p>El Dollar Index superó 106 por primera vez desde marzo de 2025 (ganancia trimestral de 4,43%, la mejor desde el cuarto trimestre de 2024), lo que encarece la deuda en dólares a nivel global. En paralelo, los datos de noviembre de China decepcionaron: producción industrial +4,6% interanual (esperado +5,0%), ventas minoristas +0,5% (esperado +0,7%) e inversión en activos fijos -8,9% acumulado anual (esperado -8,3%), con inversión inmobiliaria -22,1% en el acumulado enero-noviembre. El bono chino a 10 años cayó a un mínimo récord de ~1,5%, mientras el Tesoro de EE.UU. a 10 años se mantiene cerca de 5%. Las acciones estadounidenses acompañaron la baja: Nasdaq y S&P 500 cayeron 1,2% y el Dow 1%, con el S&P 500 y el Dow entrando en territorio de corrección (-10% desde sus máximos).</p>
+      </div>
+      
+      <div class="card context-card">
+        <h3>Nuevo: la tesis de 'la venta forzada ya terminó' (Thielen, 10x Research, 14-dic) se pone a prueba con la caída de hoy</h3>
+        <p>Horas antes de esta caída, Markus Thielen (10x Research) había escrito en una nota a clientes que 'la venta forzada que golpeó a bitcoin a inicios de diciembre parece haber terminado' y que 'los inversores de ETFs volvieron a comprar', citando entradas netas de USD 570,89M en la semana que cortaron una racha de seis semanas de salidas (más de USD 6.000M retirados). Thielen había fijado la invalidación de su tesis en un cierre por debajo del mínimo del 5-dic (USD 40.864 según su propia referencia de on-chain, distinta de los USD 43.018,34 que marca Yahoo Finance, la fuente usada en este reporte) -ese nivel no se tocó hoy, pero la caída de -6,98% intradía vuelve a poner la tesis bajo presión apenas un día después de publicada.</p>
+      </div>
+      
+      <div class="card context-card">
+        <h3>Nuevo (hallazgo retrospectivo): compras corporativas de la semana pasada no capturadas en reportes anteriores, y primer dato de margin calls en un tenedor corporativo</h3>
+        <p>Se confirmó que Strategy compró 500 BTC (~USD 23,8M, a USD 47.590 promedio) entre el 30 de noviembre y el 6 de diciembre, llevando sus tenencias a 853.500 BTC (ligero ajuste sobre los 853.000 BTC reportados antes) -esta compra no había sido capturada en los reportes de los días previos-. Strive (antes ASST) sumó 99 BTC (~USD 5M) hasta 44.310 BTC. Además, se confirmó que Trump Media (DJT), con 15.649 BTC en tesorería, recibió margin calls sobre deuda garantizada con BTC durante la caída a USD 40.000 de principios de mes -el primer caso documentado en estos reportes de un tenedor corporativo bajo presión de margen por el colateral en BTC.</p>
+      </div>
+      
+      <div class="card context-card">
+        <h3>Sin cambios: debate poscuántico sin novedades verificables desde ayer</h3>
+        <p>No se encontró información nueva desde el reporte de ayer. Siguen vigentes el límite de marzo de 2027 de Matt Corallo y el objetivo de 2T-2027 de Strategy (vía Phong Le), dentro del compromiso de los desarrolladores de Bitcoin Core (3 de diciembre) de publicar las BIPs de firmas poscuánticas antes de fin de enero de 2027, sin mecanismo de activación acordado.</p>
+      </div>
+      
+    </div>
+  </section>
+  
+
+  
+  <section id="indicadores">
+    <h2 class="section-title">Indicadores clave</h2>
+    
+    <div class="card indicator-card">
+      <div class="indicator-head">
+        <div>
+          <div class="indicator-name">Precio BTC-USD (última semana)</div>
+          <div class="indicator-desc">Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo.</div>
+          <div class="live-tag">En vivo · 07:12 UTC</div>
+        </div>
+        
+        <div class="indicator-value">
+          <div class="indicator-current">USD 44.183,01 <span class="indicator-unit">USD</span></div>
+          
+          <span class="change-pill down">-3.31</span>
+          
+        </div>
+        
+      </div>
+
+      
+        
+        <div class="chart-wrap">
+          <canvas id="chart-0"></canvas>
+        </div>
+        
+        <details class="disclosure">
+          <summary>Ver datos en tabla</summary>
+          <div class="disclosure-body">
+            <table class="data-table">
+              <thead><tr><th>Periodo</th><th>Valor</th></tr></thead>
+              <tbody>
+                
+                <tr><td>9-dic</td><td>50420.13</td></tr>
+                
+                <tr><td>10-dic</td><td>46876.63</td></tr>
+                
+                <tr><td>11-dic</td><td>46930.45</td></tr>
+                
+                <tr><td>12-dic</td><td>47602.06</td></tr>
+                
+                <tr><td>13-dic</td><td>47585.77</td></tr>
+                
+                <tr><td>14-dic</td><td>47585.77</td></tr>
+                
+                <tr><td>15-dic</td><td>44183.01</td></tr>
+                
+              </tbody>
+            </table>
+          </div>
+        </details>
+      
+    </div>
+    
+    <div class="card indicator-card">
+      <div class="indicator-head">
+        <div>
+          <div class="indicator-name">Fear & Greed Index</div>
+          <div class="indicator-desc">Índice de sentimiento del mercado cripto (alternative.me), 0 = miedo extremo, 100 = codicia extrema.</div>
+          <div class="live-tag">En vivo · 07:12 UTC</div>
+        </div>
+        
+        <div class="indicator-value">
+          <div class="indicator-current">5 (Extreme Fear) <span class="indicator-unit">puntos</span></div>
+          
+          <span class="change-pill down">-1</span>
+          
+        </div>
+        
+      </div>
+
+      
+        
+        <div class="gauge-wrap">
+          <canvas id="chart-1" width="320" height="180"></canvas>
+          <div class="gauge-center">
+            <div class="val">5 (Extreme Fear)</div>
+            <div class="unit">puntos</div>
+          </div>
+        </div>
+        
+        <details class="disclosure">
+          <summary>Ver datos en tabla</summary>
+          <div class="disclosure-body">
+            <table class="data-table">
+              <thead><tr><th>Periodo</th><th>Valor</th></tr></thead>
+              <tbody>
+                
+                <tr><td>Fear & Greed</td><td>5</td></tr>
+                
+              </tbody>
+            </table>
+          </div>
+        </details>
+      
+    </div>
+    
+  </section>
+  
+
+  
+  <section id="cripto-sentimiento">
+    <h2 class="section-title">Indicadores de sentimiento cripto</h2>
+    <div class="context-grid">
+      
+      <div class="card indicator-card">
+        <div class="indicator-head">
+          <div>
+            <div class="indicator-name">Fear &amp; Greed Index</div>
+            <div class="indicator-desc">Índice de sentimiento de mercado cripto (0 = miedo extremo, 100 = codicia extrema). Fuente: alternative.me</div>
+          </div>
+          <div class="indicator-value">
+            <div class="indicator-current">5</div>
+          </div>
+        </div>
+        <div class="gauge-wrap">
+          <canvas id="chart-feargreed" width="320" height="180"></canvas>
+          <div class="gauge-center">
+            <div class="val">5</div>
+            <div class="unit">Extreme Fear</div>
+          </div>
+        </div>
+      </div>
+      
+
+      
+      <div class="card indicator-card">
+        <div class="indicator-name">Bitcoin Rainbow Chart</div>
+        <div class="indicator-desc">Bandas de regresión logarítmica sobre el precio histórico de BTC — la referencia más citada de este tipo de gráfico.</div>
+        <img src="assets/btc-rainbow.png" alt="Bitcoin Rainbow Chart" style="width:100%; border-radius:10px; margin-top:1.25rem; border:1px solid var(--border); display:block;">
+        <div class="source-link">Fuente: <a href="https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/" target="_blank" rel="noopener">BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)</a> — capturado el 2026-12-15</div>
+      </div>
+      
+    </div>
+  </section>
+  
+
+  
+  <section id="expertos">
+    <h2 class="section-title">Opiniones de expertos</h2>
+    
+    <details class="card expert-card disclosure" open>
+      <summary>
+        <div class="expert-head">
+          <div>
+            <div class="expert-id">Markus Thielen</div>
+            <div class="expert-affil">Fundador, 10x Research</div>
+          </div>
+          <span class="stance-pill bullish">bullish</span>
+        </div>
+      </summary>
+      <div class="disclosure-body">
+        <blockquote class="quote">“The heavy selling that hit bitcoin in early December appears to be over. ETF investors have since started buying again.”</blockquote>
+        
+        <div class="source-link"><a href="https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000" target="_blank" rel="noopener">Ver fuente</a></div>
+        
+      </div>
+    </details>
+    
+    <details class="card expert-card disclosure" open>
+      <summary>
+        <div class="expert-head">
+          <div>
+            <div class="expert-id">Neel Kashkari</div>
+            <div class="expert-affil">Presidente, Reserva Federal de Minneapolis</div>
+          </div>
+          <span class="stance-pill bearish">bearish</span>
+        </div>
+      </summary>
+      <div class="disclosure-body">
+        <blockquote class="quote">“If there's a bubble, it's crypto. There is no actual use case for it.”</blockquote>
+        
+        <div class="source-link"><a href="https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak" target="_blank" rel="noopener">Ver fuente</a></div>
+        
+      </div>
+    </details>
+    
+  </section>
+  
+
+  
+  <section id="previsiones">
+    <h2 class="section-title">Previsiones</h2>
+    <div class="outlook-grid">
+      <div class="card outlook-card"><h3>Corto plazo</h3><p>La caída de hoy (-6,98% vs. el precio en vivo de ayer) borra casi todo el rebote desde el mínimo del 5-dic (de +10,4% a +2,7%) y pone a prueba, apenas un día después de publicada, la tesis de Markus Thielen de que la venta forzada ya había terminado. El nivel a vigilar es el mínimo del 5-dic (USD 43.018,34 según Yahoo Finance, USD 40.864 según la referencia on-chain de 10x Research): un cierre por debajo invalidaría esa tesis bullish. El apalancamiento sin purgar (interés abierto +9% tras el derrumbe de fines de noviembre, sin cambios reportados) sigue siendo el riesgo de cola.</p></div>
+      <div class="card outlook-card"><h3>Mediano plazo</h3><p>Sin cambios desde ayer en el eje poscuántico: el límite de marzo de 2027 de Matt Corallo (Bitcoin Core) y el objetivo de 2T-2027 de Phong Le (Strategy) siguen vigentes, dentro del compromiso de publicar las BIPs de firmas poscuánticas antes de fin de enero de 2027. En el plano macro, la Fed subió tasas el 9 de diciembre a un rango de 4%-4,25% y señaló más subas hacia 2027 (el mercado ya precia ~85% de probabilidad de otra alza en enero, según CME FedWatch) -un trasfondo hawkish que, combinado con el dólar fuerte de hoy, puede seguir presionando a los activos de riesgo en las próximas semanas.</p></div>
+      <div class="card outlook-card"><h3>Largo plazo</h3><p>Sin cambios desde los últimos reportes: Standard Chartered mantiene su proyección de USD 250.000 para fines de 2030 (recortada desde USD 500.000), y en el plano regulatorio Maxine Waters (Cámara) y Elizabeth Warren (Comisión Bancaria del Senado) mantienen roles de supervisión más estrecha sobre la agenda cripto, sin eventos nuevos reportados hoy.</p></div>
+    </div>
+  </section>
+  
+
+  
+  <section id="recomendaciones">
+    <h2 class="section-title">Recomendaciones y estrategias</h2>
+    
+    <div class="card rec-card">
+      <span class="risk-pill medio">riesgo medio</span>
+      <div>
+        <div class="rec-title">El nivel del mínimo del 5-dic es la línea a vigilar para la tesis bullish de corto plazo</div>
+        <p class="rec-desc">Thielen fijó la invalidación de su llamado de 'venta forzada terminada' en un cierre por debajo del mínimo del 5-dic. La caída de hoy no lo tocó, pero se acercó considerablemente -confirmar en los próximos días si el soporte se sostiene o si se rompe, lo que anularía la lectura bullish de esta semana.</p>
+      </div>
+    </div>
+    
+    <div class="card rec-card">
+      <span class="risk-pill alto">riesgo alto</span>
+      <div>
+        <div class="rec-title">Tres catalizadores bajistas llegaron juntos hoy -evitar agregar exposición apalancada hasta que se aclare el cuadro</div>
+        <p class="rec-desc">Dólar fuerte (DXY sobre 106), datos débiles de China y una corrección en las bolsas de EE.UU. (S&P 500 y Dow -10% desde sus máximos) se combinaron en la misma sesión. El interés abierto sin purgar desde fines de noviembre sigue latente, por lo que una nueva pierna bajista podría gatillar liquidaciones adicionales.</p>
+      </div>
+    </div>
+    
+    <div class="card rec-card">
+      <span class="risk-pill medio">riesgo medio</span>
+      <div>
+        <div class="rec-title">Los margin calls de Trump Media son el primer caso documentado de presión de margen sobre un tenedor corporativo -señal de riesgo del apalancamiento con BTC como colateral</div>
+        <p class="rec-desc">A diferencia de Strategy o Strive, que siguieron comprando, Trump Media (15.649 BTC) recibió margin calls sobre deuda garantizada con BTC durante la caída a USD 40.000 de principios de mes. Vale la pena seguir si otros tenedores corporativos con deuda colateralizada en BTC enfrentan presión similar si el precio vuelve a probar ese nivel.</p>
+      </div>
+    </div>
+    
+  </section>
+  
+
+  
+  <section id="fuentes">
+    <h2 class="section-title">Fuentes</h2>
+    <ul class="sources-list">
+      
+      <li><a href="https://finance.yahoo.com/quote/BTC-USD/" target="_blank" rel="noopener">Yahoo Finance - BTC-USD (precio en vivo e histórico)</a></li>
+      
+      <li><a href="https://alternative.me/crypto/fear-and-greed-index/" target="_blank" rel="noopener">alternative.me - Crypto Fear & Greed Index</a></li>
+      
+      <li><a href="https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news" target="_blank" rel="noopener">CoinDesk - BTC, XRP slide as Dollar Index nears 106, China's economy disappoints (15-dic-2026)</a></li>
+      
+      <li><a href="https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak" target="_blank" rel="noopener">CoinDesk - Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly (14-dic-2026)</a></li>
+      
+      <li><a href="https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000" target="_blank" rel="noopener">CoinDesk - BTC's forced selling is over, says analyst who called the crash from $126,000 (14-dic-2026)</a></li>
+      
+      <li><a href="https://federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" target="_blank" rel="noopener">Federal Reserve - FOMC statement (9-dic-2026)</a></li>
+      
+    </ul>
+  </section>
+  
+
+  <footer class="brand-footer">
+    <span>Yirafa Labs — reporte generado el 2026-12-15</span>
+    <span>Uso informativo, no constituye asesoría financiera</span>
+  </footer>
+</div>
+
+<script src="assets/vendor/chart.umd.min.js"></script>
+<script>
+  const INDICATORS = [{"as_of": "07:12 UTC", "change": "-3.31", "chart_type": "line", "current_value": "USD 44.183,01", "data": {"labels": ["9-dic", "10-dic", "11-dic", "12-dic", "13-dic", "14-dic", "15-dic"], "values": [50420.13, 46876.63, 46930.45, 47602.06, 47585.77, 47585.77, 44183.01]}, "description": "Cotizaci\u00f3n diaria de los \u00faltimos 7 d\u00edas, con el punto de hoy actualizado al precio en vivo.", "name": "Precio BTC-USD (\u00faltima semana)", "unit": "USD"}, {"as_of": "07:12 UTC", "change": "-1", "chart_type": "gauge", "current_value": "5 (Extreme Fear)", "data": {"labels": ["Fear \u0026 Greed"], "values": [5]}, "description": "\u00cdndice de sentimiento del mercado cripto (alternative.me), 0 = miedo extremo, 100 = codicia extrema.", "name": "Fear \u0026 Greed Index", "unit": "puntos"}];
+  const PALETTE = ['#C87E28', '#2a78d6', '#1baf7a', '#8f5cd1', '#c0392b'];
+
+  Chart.defaults.font.family = "'Bricolage Grotesque', system-ui, sans-serif";
+  Chart.defaults.color = '#68687F';
+
+  INDICATORS.forEach((ind, i) => {
+    if (!ind.data || !ind.data.labels || !ind.data.values) return;
+    const canvas = document.getElementById('chart-' + i);
+    if (!canvas) return;
+    const color = PALETTE[i % PALETTE.length];
+
+    if (ind.chart_type === 'gauge') {
+      const max = Math.max(...ind.data.values, 100);
+      const value = ind.data.values[ind.data.values.length - 1];
+      new Chart(canvas, {
+        type: 'doughnut',
+        data: {
+          labels: [ind.name, 'resto'],
+          datasets: [{
+            data: [value, Math.max(max - value, 0)],
+            backgroundColor: [color, '#DCDCE8'],
+            borderWidth: 0,
+          }],
+        },
+        options: {
+          rotation: -90,
+          circumference: 180,
+          cutout: '75%',
+          plugins: { legend: { display: false }, tooltip: { enabled: true } },
+        },
+      });
+      return;
+    }
+
+    new Chart(canvas, {
+      type: ind.chart_type === 'bar' ? 'bar' : 'line',
+      data: {
+        labels: ind.data.labels,
+        datasets: [{
+          label: ind.name,
+          data: ind.data.values,
+          borderColor: color,
+          backgroundColor: ind.chart_type === 'bar' ? color : color + '33',
+          borderRadius: 4,
+          fill: ind.chart_type !== 'bar',
+          tension: 0.35,
+          pointRadius: 3,
+          pointHoverRadius: 5,
+          borderWidth: 2,
+        }],
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            backgroundColor: '#0F0F1E',
+            titleFont: { weight: '700' },
+            padding: 10,
+            cornerRadius: 8,
+            callbacks: {
+              label: (ctx) => ` ${ctx.formattedValue} ${ind.unit || ''}`.trim(),
+            },
+          },
+        },
+        scales: {
+          x: { grid: { display: false }, border: { color: '#DCDCE8' } },
+          y: { grid: { color: '#F0F0F8' }, border: { display: false } },
+        },
+      },
+    });
+  });
+
+  const FEAR_GREED = {"classification": "Extreme Fear", "color": "#d03b3b", "timestamp": "2026-12-15T00:00:00+00:00", "value": 5};
+  const fgCanvas = document.getElementById('chart-feargreed');
+  if (FEAR_GREED && fgCanvas) {
+    new Chart(fgCanvas, {
+      type: 'doughnut',
+      data: {
+        labels: [FEAR_GREED.classification, 'resto'],
+        datasets: [{
+          data: [FEAR_GREED.value, 100 - FEAR_GREED.value],
+          backgroundColor: [FEAR_GREED.color, '#DCDCE8'],
+          borderWidth: 0,
+        }],
+      },
+      options: {
+        rotation: -90,
+        circumference: 180,
+        cutout: '75%',
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: { label: () => ` ${FEAR_GREED.classification}: ${FEAR_GREED.value}/100` },
+          },
+        },
+      },
+    });
+  }
+</script>
+</body>
+</html>
