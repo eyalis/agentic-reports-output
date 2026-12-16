@@ -1,28 +1,32 @@
 {
   "topic": "Bitcoin (BTC-USD)",
-  "date": "2026-12-15",
-  "generated_at": "15 de diciembre de 2026, 07:12 UTC",
-  "executive_summary": "La pausa de ayer se convierte hoy en una caída fuerte: BTC cotiza en vivo a USD 44.183,01 (07:12 UTC), -3,31% frente al cierre previo y -6,98% frente al precio en vivo de ayer a esta misma hora (USD 47.500,00). El rebote acumulado desde el mínimo de dos años del 5 de diciembre (USD 43.018,34) se desploma de +10,4% ayer a apenas +2,7% hoy, borrando casi toda la recuperación de la última semana. El Fear & Greed Index sigue bajando (de 6 a 5, Extreme Fear), su tercer día consecutivo a la baja. Lo nuevo desde el reporte de ayer: dos catalizadores macro llegaron juntos -el Dollar Index superó 106 por primera vez desde marzo de 2025 y datos de China más débiles de lo esperado (producción industrial, ventas minoristas e inversión en activos fijos)-, mientras el rendimiento del Tesoro de EE.UU. se mantiene cerca de 5% y el bono chino a 10 años cae a un mínimo récord (~1,5%). Las acciones estadounidenses acompañaron la baja (Nasdaq y S&P 500 -1,2%, Dow -1%), con el S&P 500 y el Dow entrando en territorio de corrección (-10% desde sus máximos). La caída llega horas después de que Markus Thielen (10x Research) publicara el 14 de diciembre que 'la venta forzada de inicios de diciembre ya terminó' y que los ETFs volvían a comprar -una tesis que la sesión de hoy pone a prueba directamente-. Además, se identificaron compras corporativas de la semana pasada (30-nov a 6-dic) no capturadas en reportes anteriores: Strategy sumó 500 BTC (~USD 23,8M) y Strive (antes ASST) sumó 99 BTC (~USD 5M); también se confirmó que Trump Media (DJT, 15.649 BTC) recibió margin calls sobre deuda garantizada con BTC durante la caída a USD 40.000 de principios de mes. Fuera de estos ejes, no se encontró novedad verificable en el debate de migración poscuántica ni en liquidaciones agregadas del día (no hay cifra de Coinglass u otra fuente confirmable para el 15-dic al momento de escribir este reporte).",
+  "date": "2026-12-16",
+  "generated_at": "16 de diciembre de 2026, 07:14 UTC",
+  "executive_summary": "BTC extiende la caída por tercer día consecutivo: cotiza en vivo a USD 43.974,77 (07:14 UTC), -0,60% frente al cierre previo y -0,47% frente al precio en vivo de ayer a esta misma hora (USD 44.183,01). El rebote acumulado desde el mínimo de dos años del 5 de diciembre (USD 43.018,34) vuelve a comprimirse, de +2,7% ayer a apenas +2,2% hoy, y el precio sigue por debajo de sus medias móviles de 20/50/200 días. Lo más importante desde el reporte de ayer: la tesis bullish de Markus Thielen ('la venta forzada ya terminó, los ETFs volvieron a comprar') queda directamente contradicha por datos de flujo -los ETF spot de bitcoin en EE.UU. pasaron de USD 809M en entradas netas (7 al 9 de diciembre) a USD 531M en salidas netas entre el 10 y el 14 de diciembre (SoSoValue), con los activos netos del sector cayendo 23% (de USD 70.680M a USD 54.260M) en ese lapso. En paralelo, aparecieron señales nuevas de presión vendedora: Metaplanet movió 9.875 BTC en una ventana de 18 horas (8.410 BTC, ~USD 379M, a Coinbase Prime), en línea con su aviso del 4 de diciembre de que podría vender hasta 15% de sus tenencias (~6.600 BTC); una ballena no identificada envió 6.245 BTC (~USD 281,6M) a Binance; y Trump Media sumó otros 150 BTC transferidos a un exchange (acumula 750 BTC movidos), después de los margin calls reportados ayer. Galaxy Research identificó además 23.100 BTC inactivos por 15+ años en movimiento durante los últimos 30 días -cerca de 10 veces el récord anterior-, sin destino confirmado. El Fear & Greed Index subió apenas de 5 a 6 (Extreme Fear) pese a la caída, y el RSI diario está en zona de sobreventa (27,5) sin confirmar un piso. Sin cambios verificables desde ayer en el debate poscuántico ni en cifras de liquidaciones agregadas (sigue sin haber una cifra confiable para los últimos días).",
   "recent_context": [
     {
-      "heading": "Nuevo: la pausa de ayer se convierte en caída fuerte -BTC a USD 44.183,01 en vivo, -6,98% vs. el precio en vivo de ayer- y el rebote de diciembre casi se borra (+2,7% vs. +10,4% ayer)",
-      "body": "Después de la pausa reportada ayer (-0,17% frente al cierre previo), el precio en vivo cae hoy con fuerza a USD 44.183,01, un -3,31% frente al cierre previo y un -6,98% por debajo del nivel que marcaba el precio en vivo ayer a esta misma hora (USD 47.500,00). El rebote acumulado desde el mínimo de dos años del 5 de diciembre (USD 43.018,34) se reduce de +10,4% ayer a apenas +2,7% hoy -la recuperación de la última semana queda prácticamente anulada en una sola sesión."
+      "heading": "Nuevo: la tesis de Thielen ('la venta forzada ya terminó') queda contradicha por datos de flujo -los ETF pasaron de USD 809M en entradas a USD 531M en salidas netas en cuestión de días",
+      "body": "El reporte de ayer destacó que Markus Thielen (10x Research) había publicado el 14 de diciembre que la venta forzada de inicios de mes había terminado y que los ETFs volvían a comprar, citando USD 570,89M de entradas netas en la semana previa. Los datos de SoSoValue muestran que esa lectura ya se había revertido: salidas de USD 41,05M (10-dic), USD 197,19M (11-dic) y USD 293,10M (14-dic), unos USD 531M en total, frente a los ~USD 809M de entradas que habían llegado entre el 7 y el 9 de diciembre. Los activos netos de los ETF spot de bitcoin en EE.UU. cayeron 23% entre el 2 y el 14 de diciembre (de USD 70.680M a USD 54.260M) -la caída de precio explica buena parte de esa baja, pero los datos no permiten separarla de los reembolsos netos."
     },
     {
-      "heading": "Nuevo: dos catalizadores macro llegaron juntos -dólar fuerte y datos débiles de China-, con las bolsas de EE.UU. entrando en corrección",
-      "body": "El Dollar Index superó 106 por primera vez desde marzo de 2025 (ganancia trimestral de 4,43%, la mejor desde el cuarto trimestre de 2024), lo que encarece la deuda en dólares a nivel global. En paralelo, los datos de noviembre de China decepcionaron: producción industrial +4,6% interanual (esperado +5,0%), ventas minoristas +0,5% (esperado +0,7%) e inversión en activos fijos -8,9% acumulado anual (esperado -8,3%), con inversión inmobiliaria -22,1% en el acumulado enero-noviembre. El bono chino a 10 años cayó a un mínimo récord de ~1,5%, mientras el Tesoro de EE.UU. a 10 años se mantiene cerca de 5%. Las acciones estadounidenses acompañaron la baja: Nasdaq y S&P 500 cayeron 1,2% y el Dow 1%, con el S&P 500 y el Dow entrando en territorio de corrección (-10% desde sus máximos)."
+      "heading": "Nuevo: aparecen señales de presión vendedora en holders grandes -Metaplanet mueve 9.875 BTC a exchanges, una ballena transfiere USD 281,6M, y Trump Media suma transferencias tras los margin calls de ayer",
+      "body": "Onchain Lens reportó que Metaplanet movió 9.875 BTC en una ventana de 18 horas, incluyendo 8.410 BTC (~USD 379M) enviados a Coinbase Prime -en línea con su cambio de política del 4 de diciembre, que abrió la puerta a vender hasta 15% de sus tenencias (~6.600 BTC sobre una base de 44.000 BTC a fines de septiembre) y abandonó su objetivo de 100.000 BTC para fin de 2026. Por separado, Mr Whale reportó que una ballena no identificada envió 6.245 BTC (~USD 281,6M) a Binance, y que Trump Media (DJT) transfirió 150 BTC adicionales a un exchange, acumulando 750 BTC movidos -esto se suma a los margin calls sobre deuda garantizada con BTC que reportamos ayer para ese mismo holder. Ninguna de estas transferencias confirma una venta efectiva -mover BTC a un exchange no es lo mismo que liquidarlo-, pero es la primera señal concreta de este tipo desde que el precio empezó a caer esta semana."
     },
     {
-      "heading": "Nuevo: la tesis de 'la venta forzada ya terminó' (Thielen, 10x Research, 14-dic) se pone a prueba con la caída de hoy",
-      "body": "Horas antes de esta caída, Markus Thielen (10x Research) había escrito en una nota a clientes que 'la venta forzada que golpeó a bitcoin a inicios de diciembre parece haber terminado' y que 'los inversores de ETFs volvieron a comprar', citando entradas netas de USD 570,89M en la semana que cortaron una racha de seis semanas de salidas (más de USD 6.000M retirados). Thielen había fijado la invalidación de su tesis en un cierre por debajo del mínimo del 5-dic (USD 40.864 según su propia referencia de on-chain, distinta de los USD 43.018,34 que marca Yahoo Finance, la fuente usada en este reporte) -ese nivel no se tocó hoy, pero la caída de -6,98% intradía vuelve a poner la tesis bajo presión apenas un día después de publicada."
+      "heading": "Nuevo: 23.100 BTC inactivos por 15 años o más se movieron en 30 días -cerca de 10 veces el récord anterior, sin destino confirmado",
+      "body": "Galaxy Research reportó que 23.100 BTC que llevaban al menos 15 años sin moverse cambiaron de dirección en los 30 días hasta el 14 de diciembre, aproximadamente 10 veces el récord anterior de movimiento de monedas tan antiguas. No se identificó el destino de esas monedas ni si corresponden a un solo tenedor o varios -es un dato on-chain inusual que amerita seguimiento en los próximos reportes, no una conclusión en sí mismo."
     },
     {
-      "heading": "Nuevo (hallazgo retrospectivo): compras corporativas de la semana pasada no capturadas en reportes anteriores, y primer dato de margin calls en un tenedor corporativo",
-      "body": "Se confirmó que Strategy compró 500 BTC (~USD 23,8M, a USD 47.590 promedio) entre el 30 de noviembre y el 6 de diciembre, llevando sus tenencias a 853.500 BTC (ligero ajuste sobre los 853.000 BTC reportados antes) -esta compra no había sido capturada en los reportes de los días previos-. Strive (antes ASST) sumó 99 BTC (~USD 5M) hasta 44.310 BTC. Además, se confirmó que Trump Media (DJT), con 15.649 BTC en tesorería, recibió margin calls sobre deuda garantizada con BTC durante la caída a USD 40.000 de principios de mes -el primer caso documentado en estos reportes de un tenedor corporativo bajo presión de margen por el colateral en BTC."
+      "heading": "Contexto técnico: RSI en sobreventa (27,5) sin confirmar piso, precio por debajo de las tres medias móviles principales, y niveles clave a vigilar hoy",
+      "body": "Según datos de Binance citados por The Cryptonomist, el precio opera por debajo de sus medias móviles de 20 (USD 51.191,88), 50 (USD 60.082,68) y 200 días (USD 69.194,96), con RSI diario en 27,5 -zona de sobreventa que permite un rebote técnico pero no confirma que el piso ya se formó-. Los niveles horarios a vigilar: un cierre por encima de USD 44.903,51 señalaría un rebote de corto plazo, mientras que un cierre por debajo de USD 44.577,01 confirmaría la continuidad de la baja. El nivel estructural de fondo sigue siendo el mínimo del 5 de diciembre (USD 43.018,34 según Yahoo Finance): el rebote acumulado desde ese piso se redujo de +2,7% ayer a +2,2% hoy."
     },
     {
-      "heading": "Sin cambios: debate poscuántico sin novedades verificables desde ayer",
-      "body": "No se encontró información nueva desde el reporte de ayer. Siguen vigentes el límite de marzo de 2027 de Matt Corallo y el objetivo de 2T-2027 de Strategy (vía Phong Le), dentro del compromiso de los desarrolladores de Bitcoin Core (3 de diciembre) de publicar las BIPs de firmas poscuánticas antes de fin de enero de 2027, sin mecanismo de activación acordado."
+      "heading": "Contexto macro (con cautela -una sola fuente, no corroborada en otras búsquedas): datos de PPI de noviembre más calientes de lo esperado y venta en acciones tecnológicas se suman a los catalizadores ya reportados",
+      "body": "Según el reporte diario de KuCoin del 16 de diciembre, el PPI subyacente de noviembre en EE.UU. subió 0,4% mensual (por encima de lo esperado), empujando el rendimiento del Tesoro a 10 años a un nuevo máximo intradía -esto se suma al contexto de dólar fuerte y datos débiles de China ya reportado ayer-. El mismo reporte menciona una venta en acciones de semiconductores (NVIDIA cerca de 50% debajo de su máximo de octubre, según esa fuente) y tensión geopolítica en Medio Oriente como factores de presión adicional sobre activos de riesgo. Esta información no pudo corroborarse de forma independiente en otras fuentes al momento de escribir este reporte, por lo que se presenta con esa salvedad."
+    },
+    {
+      "heading": "Sin cambios: debate poscuántico y cifras de liquidaciones agregadas",
+      "body": "No se encontró información nueva desde el reporte de ayer sobre el debate poscuántico: siguen vigentes el límite de marzo de 2027 de Matt Corallo y el objetivo de 2T-2027 de Strategy, dentro del compromiso de publicar las BIPs de firmas poscuánticas antes de fin de enero de 2027. Tampoco se encontró una cifra confiable de liquidaciones agregadas para los últimos días (Coinglass no mostró datos verificables al momento de la consulta) -mismo problema reportado ayer."
     }
   ],
   "indicators": [
@@ -31,13 +35,13 @@
       "description": "Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo.",
       "chart_type": "line",
       "data": {
-        "labels": ["9-dic", "10-dic", "11-dic", "12-dic", "13-dic", "14-dic", "15-dic"],
-        "values": [50420.13, 46876.63, 46930.45, 47602.06, 47585.77, 47585.77, 44183.01]
+        "labels": ["10-dic", "11-dic", "12-dic", "13-dic", "14-dic", "15-dic", "16-dic"],
+        "values": [46876.63, 46930.45, 47602.06, 47585.77, 45696.64, 44234.39, 43974.77]
       },
       "unit": "USD",
-      "current_value": "USD 44.183,01",
-      "change": "-3.31",
-      "as_of": "07:12 UTC"
+      "current_value": "USD 43.974,77",
+      "change": "-0.60",
+      "as_of": "07:14 UTC"
     },
     {
       "name": "Fear & Greed Index",
@@ -45,49 +49,49 @@
       "chart_type": "gauge",
       "data": {
         "labels": ["Fear & Greed"],
-        "values": [5]
+        "values": [6]
       },
       "unit": "puntos",
-      "current_value": "5 (Extreme Fear)",
-      "change": "-1",
-      "as_of": "07:12 UTC"
+      "current_value": "6 (Extreme Fear)",
+      "change": "+1",
+      "as_of": "07:14 UTC"
     }
   ],
   "expert_opinions": [
     {
-      "expert": "Markus Thielen",
-      "affiliation": "Fundador, 10x Research",
-      "quote": "The heavy selling that hit bitcoin in early December appears to be over. ETF investors have since started buying again.",
-      "source_url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000",
-      "stance": "bullish"
+      "expert": "Prateek Gupta",
+      "affiliation": "Head of Business, Mudrex",
+      "quote": "Bitcoin necesita un cierre semanal por encima de USD 49.300 para girar a un sesgo alcista; USD 41.000 es el soporte mayor a vigilar.",
+      "source_url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-slips-below-us45000-as-market-cap-falls-to-us169t",
+      "stance": "bearish"
     },
     {
-      "expert": "Neel Kashkari",
-      "affiliation": "Presidente, Reserva Federal de Minneapolis",
-      "quote": "If there's a bubble, it's crypto. There is no actual use case for it.",
-      "source_url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak",
-      "stance": "bearish"
+      "expert": "Purvang Mashru",
+      "affiliation": "Lead Analyst, BitDelta India",
+      "quote": "La venta forzada todavía supera a la compra forzada en las liquidaciones de bitcoin, aunque el desbalance se ha reducido.",
+      "source_url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-slips-below-us45000-as-market-cap-falls-to-us169t",
+      "stance": "neutral"
     }
   ],
   "outlook": {
-    "short_term": "La caída de hoy (-6,98% vs. el precio en vivo de ayer) borra casi todo el rebote desde el mínimo del 5-dic (de +10,4% a +2,7%) y pone a prueba, apenas un día después de publicada, la tesis de Markus Thielen de que la venta forzada ya había terminado. El nivel a vigilar es el mínimo del 5-dic (USD 43.018,34 según Yahoo Finance, USD 40.864 según la referencia on-chain de 10x Research): un cierre por debajo invalidaría esa tesis bullish. El apalancamiento sin purgar (interés abierto +9% tras el derrumbe de fines de noviembre, sin cambios reportados) sigue siendo el riesgo de cola.",
-    "medium_term": "Sin cambios desde ayer en el eje poscuántico: el límite de marzo de 2027 de Matt Corallo (Bitcoin Core) y el objetivo de 2T-2027 de Phong Le (Strategy) siguen vigentes, dentro del compromiso de publicar las BIPs de firmas poscuánticas antes de fin de enero de 2027. En el plano macro, la Fed subió tasas el 9 de diciembre a un rango de 4%-4,25% y señaló más subas hacia 2027 (el mercado ya precia ~85% de probabilidad de otra alza en enero, según CME FedWatch) -un trasfondo hawkish que, combinado con el dólar fuerte de hoy, puede seguir presionando a los activos de riesgo en las próximas semanas.",
-    "long_term": "Sin cambios desde los últimos reportes: Standard Chartered mantiene su proyección de USD 250.000 para fines de 2030 (recortada desde USD 500.000), y en el plano regulatorio Maxine Waters (Cámara) y Elizabeth Warren (Comisión Bancaria del Senado) mantienen roles de supervisión más estrecha sobre la agenda cripto, sin eventos nuevos reportados hoy."
+    "short_term": "La tesis bullish de Thielen de ayer queda bajo presión directa: los ETFs volvieron a mostrar salidas netas (USD 531M, 10-14 dic) justo después de las entradas que motivaron su llamado, y aparecen las primeras transferencias grandes a exchanges desde holders bajo estrés (Metaplanet, una ballena no identificada, Trump Media). El rebote desde el mínimo del 5-dic se redujo a +2,2% (desde +2,7% ayer), y los niveles técnicos a vigilar hoy son USD 44.903,51 (señal de rebote) y USD 44.577,01 (confirmación de baja), con el mínimo del 5-dic (USD 43.018,34) como soporte estructural. El RSI en sobreventa (27,5) deja espacio para un rebote técnico, pero no lo garantiza.",
+    "medium_term": "Sin cambios desde ayer en el eje poscuántico (BIPs antes de fin de enero de 2027, límite de marzo de 2027 de Corallo, objetivo de 2T-2027 de Strategy). El trasfondo hawkish de la Fed (hike del 9-dic a 4,00%-4,25%, con proyección a 4,6% para fines de 2027) se mantiene, y datos de PPI más calientes de lo esperado (fuente única, no corroborada) sugerirían presión adicional sobre los rendimientos del Tesoro en las próximas semanas si se confirman.",
+    "long_term": "Sin cambios desde los últimos reportes: Standard Chartered mantiene su proyección de USD 250.000 para fines de 2030, y el plano regulatorio en EE.UU. (supervisión de Maxine Waters y Elizabeth Warren) sigue sin eventos nuevos reportados hoy."
   },
   "recommendations": [
     {
-      "title": "El nivel del mínimo del 5-dic es la línea a vigilar para la tesis bullish de corto plazo",
-      "description": "Thielen fijó la invalidación de su llamado de 'venta forzada terminada' en un cierre por debajo del mínimo del 5-dic. La caída de hoy no lo tocó, pero se acercó considerablemente -confirmar en los próximos días si el soporte se sostiene o si se rompe, lo que anularía la lectura bullish de esta semana.",
+      "title": "Vigilar los dos niveles horarios clave de hoy (USD 44.903,51 vs. USD 44.577,01) y el soporte estructural del mínimo del 5-dic (USD 43.018,34)",
+      "description": "Un cierre por debajo de USD 44.577,01 confirmaría la continuidad de la baja; uno por encima de USD 44.903,51 sería la primera señal técnica de rebote de corto plazo. El quiebre del mínimo del 5-dic invalidaría la lectura bullish que se venía sosteniendo desde esa fecha.",
       "risk_level": "medio"
     },
     {
-      "title": "Tres catalizadores bajistas llegaron juntos hoy -evitar agregar exposición apalancada hasta que se aclare el cuadro",
-      "description": "Dólar fuerte (DXY sobre 106), datos débiles de China y una corrección en las bolsas de EE.UU. (S&P 500 y Dow -10% desde sus máximos) se combinaron en la misma sesión. El interés abierto sin purgar desde fines de noviembre sigue latente, por lo que una nueva pierna bajista podría gatillar liquidaciones adicionales.",
+      "title": "La reversión de los flujos de ETF (de +USD 809M a -USD 531M en días) contradice la tesis de 'venta forzada terminada' -mantener cautela con exposición apalancada",
+      "description": "Los datos de SoSoValue muestran que las entradas que motivaron el llamado bullish de Thielen ya se revirtieron a salidas netas, con los activos del sector cayendo 23% en dos semanas. Hasta que los flujos no se estabilicen en positivo de forma sostenida, agregar exposición apalancada es un riesgo elevado.",
       "risk_level": "alto"
     },
     {
-      "title": "Los margin calls de Trump Media son el primer caso documentado de presión de margen sobre un tenedor corporativo -señal de riesgo del apalancamiento con BTC como colateral",
-      "description": "A diferencia de Strategy o Strive, que siguieron comprando, Trump Media (15.649 BTC) recibió margin calls sobre deuda garantizada con BTC durante la caída a USD 40.000 de principios de mes. Vale la pena seguir si otros tenedores corporativos con deuda colateralizada en BTC enfrentan presión similar si el precio vuelve a probar ese nivel.",
+      "title": "Seguir de cerca si Metaplanet, la ballena no identificada o Trump Media confirman ventas efectivas -las transferencias a exchanges de hoy son la primera señal concreta de estrés vendedor en holders grandes",
+      "description": "Ninguna de las transferencias reportadas hoy confirma una venta -mover BTC a un exchange no equivale a liquidarlo-, pero la combinación de tres holders distintos moviendo montos grandes el mismo día, sumada al aviso de Metaplanet de posibles ventas por hasta 15% de sus tenencias, es una señal a confirmar en los próximos reportes.",
       "risk_level": "medio"
     }
   ],
@@ -101,15 +105,27 @@
       "url": "https://alternative.me/crypto/fear-and-greed-index/"
     },
     {
-      "title": "CoinDesk - BTC, XRP slide as Dollar Index nears 106, China's economy disappoints (15-dic-2026)",
-      "url": "https://www.coindesk.com/markets/2026/12/15/bitcoin-slips-below-usd45-000-as-the-dollar-wrecking-ball-rally-continues-china-adds-to-bad-news"
+      "title": "CoinGabbar - Crypto News Dec 16: Big Money Is on the Move, But Who Is Selling? (flujos de ETF, movimientos de Metaplanet/ballena/Trump Media, Galaxy Research)",
+      "url": "https://www.coingabbar.com/en/crypto-news-dec-16-market-update-big-money-moves-today"
     },
     {
-      "title": "CoinDesk - Live updates: Bitcoin slips to $46,000 as promising session for stocks turns ugly (14-dic-2026)",
-      "url": "https://www.coindesk.com/tech/2026/12/14/bitcoin-slips-below-usd47-000-after-snapping-a-nine-week-losing-streak"
+      "title": "Analytics Insight - Crypto Prices Today: Bitcoin Slips Below US$45,000 (citas de Prateek Gupta y Purvang Mashru)",
+      "url": "https://www.analyticsinsight.net/price-analysis/crypto-prices-today-bitcoin-slips-below-us45000-as-market-cap-falls-to-us169t"
     },
     {
-      "title": "CoinDesk - BTC's forced selling is over, says analyst who called the crash from $126,000 (14-dic-2026)",
+      "title": "The Cryptonomist - Bitcoin supply held at a loss hits 11-year high (16-dic-2026, RSI y niveles técnicos)",
+      "url": "https://en.cryptonomist.ch/2026/12/16/bitcoin-price-supply-held-loss-hits-year-december-16-2026/"
+    },
+    {
+      "title": "KuCoin - Crypto Daily Market Report (16-dic-2026, contexto macro PPI/acciones, no corroborado en otras fuentes)",
+      "url": "https://www.kucoin.com/news/articles/crypto-daily-market-report-december-16-2026"
+    },
+    {
+      "title": "The Block - Metaplanet opens door to sell 15% of bitcoin holdings (4-dic-2026)",
+      "url": "https://theblock.co/news/markets/2026-12-04-metaplanet-to-sell-15-of-bitcoin-450130"
+    },
+    {
+      "title": "CoinDesk - BTC's forced selling is over, says analyst who called the crash from $126,000 (14-dic-2026, tesis de Thielen bajo prueba)",
       "url": "https://www.coindesk.com/markets/2026/12/14/bitcoin-s-forced-selling-is-over-says-analyst-who-called-the-crash-from-usd126-000"
     },
     {
@@ -119,16 +135,16 @@
   ],
   "crypto_extras": {
     "fear_greed": {
-      "value": 5,
+      "value": 6,
       "classification": "Extreme Fear",
       "color": "#d03b3b",
-      "timestamp": "2026-12-15T00:00:00+00:00"
+      "timestamp": "2026-12-16T00:00:00+00:00"
     },
     "btc_rainbow": {
       "image": ".tmp/bitcoin-btc-rainbow.png",
       "source": "BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)",
       "source_url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/",
-      "captured_at": "2026-12-15"
+      "captured_at": "2026-12-16"
     }
   }
 }
