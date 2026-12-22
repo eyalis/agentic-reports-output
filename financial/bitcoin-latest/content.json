@@ -1,28 +1,28 @@
 {
   "topic": "Bitcoin (BTC-USD)",
-  "date": "2026-12-21",
-  "generated_at": "21 de diciembre de 2026, 07:07 UTC",
-  "executive_summary": "BTC cotiza en vivo a USD 45.813,62 (07:07 UTC), -1,28% frente al cierre previo, extendiendo el retroceso que ya se veía ayer domingo tras el repunte del viernes (USD 47.067,00). Hoy lunes 21-dic es, hasta el momento, una jornada genuinamente sin novedades sustanciales en ninguno de los ejes narrativos que viene siguiendo este reporte: no hay aclaración de Strategy sobre los 26.967 BTC movidos el 16-dic -el 8-K semanal que podría traerla corresponde a hoy, pero todavía no aparece publicado a esta hora-; no hay dato nuevo del tracker de Farside Investors sobre flujos de ETF para el 20-dic (el sábado 19-dic no tuvo sesión); el equipo vinculado a Justin Drake sigue sin publicar ningún detalle técnico del ataque de curva elíptica 'más devastador', y Binance no ha confirmado oficialmente el supuesto 'modo búnker' reportado por The Block; y no se encontró actividad nueva en la demanda de Nueva York por las 39.069 direcciones 'abandonadas'. El Fear & Greed Index subió apenas un punto, a 14 (Extreme Fear), desde 13 ayer. En ausencia de catalizadores nuevos, lo más razonable es leer el retroceso de precio como continuidad de la debilidad de fin de semana más que como una señal nueva.",
+  "date": "2026-12-22",
+  "generated_at": "22 de diciembre de 2026, 07:08 UTC",
+  "executive_summary": "BTC cotiza en vivo a USD 44.749,86 (07:08 UTC), -0,52% frente al cierre previo, pero -2,3% frente al precio en vivo de ayer (USD 45.813,62) -la caída se acelera por segundo día consecutivo sin un catalizador identificado. El Fear & Greed Index bajó de 14 a 12 (Extreme Fear). En los cinco ejes narrativos que viene siguiendo este reporte, hoy es otra jornada sin resolución: el 8-K semanal de Strategy que se esperaba para ayer lunes 21-dic no apareció -ni ayer ni hoy- y los 26.967 BTC movidos el 16-dic siguen sin explicación oficial; Farside Investors tampoco publicó todavía datos de flujos de ETF para el 19, 20 o 21 de diciembre (el próximo dato relevante debería llegar con el cierre de hoy); no hay detalles técnicos nuevos del ataque de curva elíptica de Justin Drake ni confirmación directa de Binance sobre el 'bunker mode'; y la demanda de Nueva York sobre las 39.069 direcciones 'abandonadas' sigue sin movimiento. Lo único genuinamente nuevo hoy es de contexto, no de hechos: se confirma que 'bunker mode' es un concepto acuñado por el propio Drake desde octubre (rotar fondos a direcciones nunca antes usadas en una transacción), no una medida que Binance haya anunciado con ese nombre, y que la migración de cold storage que Binance sí confirmó oficialmente (5-dic, vía Cointelegraph) es anterior a la advertencia de 'ataque devastador' del 3-dic -además de una crítica pública de Haseeb Qureshi (Dragonfly) calificando el enfoque de Drake de 'cryptographic doomerism'.",
   "recent_context": [
     {
-      "heading": "Jornada sin catalizadores nuevos -el precio retrocede 1,28% en continuidad con la debilidad del fin de semana",
-      "body": "BTC bajó de USD 46.437,03 (precio en vivo de ayer) a USD 45.813,62 hoy, -1,28% frente al cierre previo (USD 46.405,54). No se identificó ningún catalizador específico para el movimiento; la búsqueda de noticias fechadas 20/21-dic no arrojó historias nuevas relevantes más allá de lo ya cubierto en reportes anteriores. Tratar el movimiento como continuidad de la baja liquidez de fin de semana."
+      "heading": "La caída se extiende a un segundo día -ahora -2,3% frente al precio en vivo de ayer, sin catalizador identificado",
+      "body": "BTC pasó de USD 45.813,62 (precio en vivo de ayer) a USD 44.749,86 hoy, -2,3% en el intervalo entre ambas lecturas en vivo (-0,52% frente al cierre previo de Yahoo). No se encontró ninguna noticia fechada 21/22-dic que explique el movimiento; la búsqueda de esta mañana no arrojó catalizadores nuevos. El Fear & Greed Index bajó de 14 a 12, profundizando en zona de 'Extreme Fear'."
     },
     {
-      "heading": "Sin aclaración todavía sobre los 26.967 BTC movidos por Strategy -el 8-K semanal que podría responder la duda corresponde a hoy lunes",
-      "body": "Sigue sin confirmarse si el traspaso on-chain del 16-dic (~USD 1.180M al momento, con BTC entre USD 43.000 y 43.700) correspondió a una venta, un reacomodo de custodia u otra operación -no se identificó depósito a ningún exchange. La expectativa, ya mencionada en el reporte de ayer, es que el próximo filing 8-K semanal de la compañía -que normalmente cae los lunes- podría traer la aclaración. A esta hora de la mañana (07:07 UTC) ese filing aún no aparece en las búsquedas; el único 8-K reciente confirmado sigue siendo el del 14-dic (compra rutinaria de 500 BTC, holdings en 853.500 BTC)."
+      "heading": "Sin aclaración sobre los 26.967 BTC de Strategy -el 8-K semanal esperado para ayer lunes tampoco apareció hoy",
+      "body": "El filing 8-K que se esperaba para el lunes 21-dic (y que podría aclarar si el traspaso on-chain del 16-dic fue venta, reacomodo de custodia u otra operación) no se encontró ni ayer ni en las búsquedas de esta mañana. El último 8-K confirmado contra fuente primaria sigue siendo el del 7-dic (compra rutinaria de 500 BTC). Sin depósito a exchange identificado y sin filing nuevo, la duda sobre los 26.967 BTC sigue completamente abierta -van ya seis días sin resolución desde el movimiento del 16-dic."
     },
     {
-      "heading": "Sin dato nuevo de flujos de ETF -el próximo reporte relevante de Farside llega con el cierre de hoy lunes",
-      "body": "No se encontró una cifra de Farside Investors para el 20-dic en las búsquedas de esta mañana; dado que el 19-dic fue sábado (sin sesión), el último dato confirmado sigue siendo la entrada neta de +USD 12,6M del 18-dic reportada ayer. El primer dato nuevo de la semana debería llegar recién con el cierre de la sesión de hoy."
+      "heading": "Sin dato nuevo de flujos de ETF -Farside no publicó cifras para 19, 20 ni 21 de diciembre",
+      "body": "El 19 y 20 de diciembre fueron fin de semana (sin sesión). Para el lunes 21-dic tampoco se encontró una cifra de Farside Investors en las búsquedas de esta mañana; el dato de ese día normalmente se publica después del cierre, por lo que podría aparecer recién más tarde hoy. El último dato confirmado sigue siendo la entrada neta de +USD 12,6M del 18-dic, que cerró una racha de seis sesiones de salidas (-USD 1.150M). La semana cerrada el 18-dic terminó en -USD 902,4M neto, y el acumulado de diciembre hasta esa fecha ronda los -USD 1.706,6M en catorce sesiones."
     },
     {
-      "heading": "Ataque de curva elíptica sigue sin detalles técnicos -sin confirmación oficial de Binance sobre el supuesto 'modo búnker'",
-      "body": "El equipo de investigadores vinculado a Justin Drake continúa sin publicar los detalles técnicos del ataque clásico calificado como 'mucho más devastador' que el reportado el 3-dic sobre secp256k1. El dato de que Binance habría entrado en 'modo búnker' -mencionado ayer como contexto adicional vía The Block- sigue sin confirmación directa de la propia Binance. Se mantiene como advertencia preventiva, no como vulnerabilidad confirmada."
+      "heading": "'Bunker mode': se aclara el origen del término y aparece la primera crítica pública de peso -sin novedad en el ataque mismo",
+      "body": "Una revisión más profunda de la cobertura muestra que 'bunker mode' es un término acuñado por el propio Justin Drake desde una propuesta del 7-oct-2026 (rotar activos a direcciones nunca antes usadas en una transacción), presentada como medida preventiva -no como un anuncio de Binance con ese nombre. La migración de cold storage que Binance sí confirmó oficialmente (5-dic, vía Cointelegraph, cifras en disputa entre ~340.525 BTC y ~USD 15.000M) es distinta y anterior a la advertencia de 'ataque mucho más devastador' que Drake hizo el 3-dic sobre secp256k1 (su estimación: la seguridad de la curva podría caer de 128 a ~85 bits, cifra no confirmada de forma independiente). Lo nuevo de hoy es la crítica pública de Haseeb Qureshi (Dragonfly), que calificó el enfoque de 'cryptographic doomerism' y argumentó que mover fondos a direcciones nuevas no protege nada si la IA efectivamente logra romper ECDSA. Sin detalles técnicos del ataque ni confirmación directa de Binance sobre su propia postura -se mantiene como advertencia preventiva en disputa, no como vulnerabilidad confirmada."
     },
     {
       "heading": "Sin novedades: demanda de Nueva York, JPMorgan, 'Waystone', K33 y Standard Chartered",
-      "body": "No se encontró actividad nueva en la demanda de Nueva York sobre las 39.069 direcciones 'abandonadas' (el antecedente procesal más reciente localizado en esta investigación data de mediados de 2026, sin movimientos desde entonces). Tampoco hay novedades sobre el informe 'extremely bearish' de JPMorgan (17-dic), la propuesta 'Waystone' poscuántica (17-dic), el dato de K33 sobre el 60,7% del supply en pérdida (16-dic), ni sobre los objetivos de precio de Standard Chartered (4-dic). Todo sigue vigente sin cambios, detallado en reportes anteriores."
+      "body": "No se encontró actividad nueva en la demanda de Nueva York sobre las 39.069 direcciones 'abandonadas'. Tampoco hay novedades sobre el informe 'extremely bearish' de JPMorgan, la propuesta 'Waystone' poscuántica, el dato de K33 sobre el 60,7% del supply en pérdida, ni sobre los objetivos de precio de Standard Chartered -todo sigue vigente sin cambios, ya detallado en reportes anteriores."
     }
   ],
   "indicators": [
@@ -31,13 +31,13 @@
       "description": "Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo.",
       "chart_type": "line",
       "data": {
-        "labels": ["15-dic", "16-dic", "17-dic", "18-dic", "19-dic", "20-dic", "21-dic"],
-        "values": [44234.39, 43988.54, 44772.54, 45702.83, 47046.84, 46406.33, 45813.62]
+        "labels": ["16-dic", "17-dic", "18-dic", "19-dic", "20-dic", "21-dic", "22-dic"],
+        "values": [43988.54, 44772.54, 45702.83, 47046.84, 46406.33, 44984.32, 44749.86]
       },
       "unit": "USD",
-      "current_value": "USD 45.813,62",
-      "change": "-1.28",
-      "as_of": "07:07 UTC"
+      "current_value": "USD 44.749,86",
+      "change": "-0.52",
+      "as_of": "07:08 UTC"
     },
     {
       "name": "Fear & Greed Index",
@@ -45,15 +45,22 @@
       "chart_type": "gauge",
       "data": {
         "labels": ["Fear & Greed"],
-        "values": [14]
+        "values": [12]
       },
       "unit": "puntos",
-      "current_value": "14 (Extreme Fear)",
-      "change": "+1",
-      "as_of": "07:07 UTC"
+      "current_value": "12 (Extreme Fear)",
+      "change": "-2",
+      "as_of": "07:08 UTC"
     }
   ],
   "expert_opinions": [
+    {
+      "expert": "Haseeb Qureshi",
+      "affiliation": "General Partner, Dragonfly",
+      "quote": "Cryptographic doomerism",
+      "source_url": "https://forklog.com/en/news/experts-criticize-justin-drakes-call-to-move-bitcoin-to-new-addresses-over-ai-risk",
+      "stance": "neutral"
+    },
     {
       "expert": "Justin Drake",
       "affiliation": "Investigador, Ethereum Foundation",
@@ -70,37 +77,39 @@
     }
   ],
   "outlook": {
-    "short_term": "El precio retrocedió 1,28% hasta USD 45.813,62, continuando la debilidad del fin de semana sin un catalizador identificable. Sin cambios respecto a ayer: el nivel de USD 51.000 que Joel Kruger marca como 'neckline' técnico para un posible doble suelo sigue siendo el gatillo a vigilar, y el Fear & Greed Index apenas se movió a 14 (Extreme Fear). El dato más próximo a vigilar es el posible 8-K de Strategy y el cierre de ETF de hoy lunes.",
-    "medium_term": "Sin novedades desde ayer: la semana cerrada el 18-dic terminó en -USD 902,4M neto de ETF y el acumulado de diciembre hasta el 17-dic ronda los -USD 1.710M, con el único respiro siendo la entrada de +USD 12,6M del propio 18-dic. No hay todavía dato de Farside para el 20-dic. Sobre los 26.967 BTC de Strategy, se mantiene la hipótesis no confirmada de reacomodo de custodia por riesgo cuántico, a la espera del 8-K semanal que normalmente se publica los lunes.",
+    "short_term": "El precio acumula dos días de retroceso (-2,3% entre las lecturas en vivo de ayer y hoy) sin catalizador identificado, y el Fear & Greed Index profundizó a 12 (Extreme Fear) desde 14. El nivel de USD 51.000 que Joel Kruger marca como 'neckline' técnico para un posible doble suelo sigue siendo el gatillo a vigilar. El dato más próximo son los flujos de ETF del lunes 21-dic (pendientes de publicación) y un eventual 8-K de Strategy, que ya lleva un día de retraso frente a lo esperado.",
+    "medium_term": "Sin novedades de fondo desde ayer: la semana cerrada el 18-dic terminó en -USD 902,4M neto de ETF y el acumulado de diciembre hasta esa fecha ronda los -USD 1.706,6M en catorce sesiones. Sobre los 26.967 BTC de Strategy, la hipótesis de reacomodo de custodia por riesgo cuántico sigue sin confirmar ni descartar -ya van seis días sin el filing que podría aclararlo.",
     "long_term": "Sin cambios: Standard Chartered mantiene su proyección de USD 250.000 para fines de 2030. Glassnode se mantiene 'cautiously bullish' a seis meses tras detectar compras institucionales en la zona de USD 38.000-41.000; Bitfinex, en cambio, ve un posible piso de ciclo recién cerca de USD 39.000 (sin descartar USD 36.000) y no espera un nuevo máximo histórico antes de 2028 -visiones encontradas que conviene seguir sin promediar."
   },
   "recommendations": [
     {
-      "title": "No sobrerreaccionar al retroceso de hoy -jornada sin catalizador identificado, en continuidad con la debilidad de fin de semana",
-      "description": "Sin una noticia o evento que explique la caída, tratar el movimiento de hoy como ruido de baja liquidez más que como una señal direccional nueva. El primer dato duro de la semana (flujo de ETF del lunes, y eventualmente el 8-K de Strategy) debería llegar en las próximas horas.",
+      "title": "Tratar la caída de dos días como continuidad sin catalizador, no como señal nueva -pero notar que el Fear & Greed sigue profundizándose",
+      "description": "Sin una noticia que explique el retroceso acumulado de -2,3% entre ayer y hoy, conviene no sobrerreaccionar, aunque la baja sostenida del Fear & Greed Index (14 a 12) sí merece seguimiento si continúa en los próximos días.",
       "risk_level": "bajo"
     },
     {
-      "title": "Vigilar el 8-K semanal de Strategy de hoy -es la primera oportunidad real de aclarar los 26.967 BTC movidos el 16-dic",
-      "description": "Mientras no se confirme si el movimiento del 16-dic fue venta, reacomodo de custodia u otra operación, evitar sacar conclusiones sobre la postura de la compañía. El filing semanal de hoy lunes es el próximo punto de control concreto.",
+      "title": "Vigilar el 8-K de Strategy, ya con un día de retraso frente a lo esperado",
+      "description": "El filing semanal que se esperaba para el lunes 21-dic no apareció ni ayer ni hoy. Mientras no se publique, evitar sacar conclusiones sobre si los 26.967 BTC movidos el 16-dic fueron una venta o un reacomodo de custodia.",
       "risk_level": "medio"
     },
     {
-      "title": "Seguir tratando el hallazgo de curva elíptica de Drake como advertencia preventiva, no como vulnerabilidad confirmada",
-      "description": "Sin detalles técnicos publicados ni confirmación oficial de Binance sobre el supuesto 'modo búnker', no hay base para evaluar la severidad real del hallazgo. Mantener la cautela sin sobredimensionar el riesgo hasta que haya información verificable.",
+      "title": "Separar el 'bunker mode' de Drake (propuesta propia desde octubre) de la migración de cold storage que Binance sí confirmó -y ponderar la crítica de Qureshi",
+      "description": "La crítica pública de Haseeb Qureshi (Dragonfly) introduce una voz escéptica de peso sobre si rotar direcciones realmente mitiga el riesgo que plantea Drake. Sin detalles técnicos del ataque ni postura oficial de Binance, mantener el hallazgo como advertencia preventiva en disputa, no como vulnerabilidad confirmada.",
       "risk_level": "medio"
     }
   ],
   "sources": [
-    {"title": "Ethereum Foundation researchers found a 'much more devastating' attack on elliptic curve cryptography, Justin Drake says (The Block, 17-dic)", "url": "https://theblock.co/news/ecosystems/2026-12-17-ethereum-foundation-researchers-found-a-much-more-devastating-attack-on-elliptic-curve-cryptography-justin-drake-says-455926"},
-    {"title": "Justin Drake says AI found an attack on Bitcoin's curve, tells Binance to migrate ASAP (Unchained)", "url": "https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-Bitcoins-curve-tells-binance-to-migrate-asap/"},
+    {"title": "Experts criticize Justin Drake's call to move Bitcoin to new addresses over AI risk (ForkLog)", "url": "https://forklog.com/en/news/experts-criticize-justin-drakes-call-to-move-bitcoin-to-new-addresses-over-ai-risk"},
+    {"title": "This Researcher Has a Warning About Bitcoin Security: It's Time to Plan for 'Bunker Mode' (Inc.)", "url": "https://www.inc.com/chris-morris/this-researcher-has-a-warning-about-bitcoin-security-its-time-to-plan-for-bunker-mode/91417591"},
+    {"title": "Strategy files SEC current report, shares rise near 52-week low (Unusual Whales, 14-dic)", "url": "https://unusualwhales.com/news/strategy-files-sec-current-report-shares-rise-near-52-week-low-2026-12-14"},
+    {"title": "Strategy buys 500 more Bitcoin, bringing total holdings to 853,000 (Crypto Briefing)", "url": "https://cryptobriefing.com/strategy-buys-500-bitcoin-853500-total/"},
+    {"title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow (The Block, 12-dic)", "url": "https://theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"},
     {"title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million (The Block, 17-dic)", "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966"},
-    {"title": "Strategy moves 26,967 Bitcoin amid sale speculation (KuCoin flash, 16-dic)", "url": "https://www.kucoin.com/news/flash/strategy-moves-26-967-btc-amid-sale-speculation"},
-    {"title": "Strategy moves $2.6B in Bitcoin amid steep loss (BeInCrypto)", "url": "https://beincrypto.com/strategy-moves-bitcoin-26-billion-loss/"},
-    {"title": "Digital Chamber files NY lawsuit over 39,069 Bitcoin wallets (Cointelegraph)", "url": "https://cointelegraph.com/news/digital-chamber-files-ny-lawsuit-39069-bitcoin-wallets"}
+    {"title": "Justin Drake says AI found an attack on Bitcoin's curve, tells Binance to migrate ASAP (Unchained)", "url": "https://unchainedcrypto.com/justin-drake-says-ai-found-an-attack-on-Bitcoins-curve-tells-binance-to-migrate-asap/"},
+    {"title": "Bitcoin ETF Flows · Live Month (TFTC)", "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"}
   ],
   "crypto_extras": {
-    "fear_greed": {"value": 14, "classification": "Extreme Fear", "color": "#d03b3b", "timestamp": "2026-12-21T00:00:00+00:00"},
-    "btc_rainbow": {"image": ".tmp/bitcoin-btc-rainbow.png", "source": "BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)", "source_url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/", "captured_at": "2026-12-21"}
+    "fear_greed": {"value": 12, "classification": "Extreme Fear", "color": "#d03b3b", "timestamp": "2026-12-22T00:00:00+00:00"},
+    "btc_rainbow": {"image": ".tmp/bitcoin-btc-rainbow.png", "source": "BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)", "source_url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/", "captured_at": "2026-12-22"}
   }
 }
