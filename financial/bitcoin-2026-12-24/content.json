@@ -1,0 +1,116 @@
+{
+  "topic": "Bitcoin (BTC-USD)",
+  "date": "2026-12-24",
+  "generated_at": "24 de diciembre de 2026, 07:08 UTC",
+  "executive_summary": "BTC cotiza en vivo a USD 47.677,92 (07:08 UTC), +1,44% frente al cierre previo de Yahoo, y +0,85% frente al precio en vivo de ayer (USD 47.276,46) -el rebote se sostiene, aunque con menor impulso que el salto de ayer. El Fear & Greed Index subió de 10 a 13 (sigue en Extreme Fear, pero esta vez acompaña al precio en la misma dirección, cerrando la divergencia inusual que se reportó ayer). La novedad más relevante del día: el 8-K de Strategy que se esperaba desde el lunes 21-dic finalmente apareció -con fecha 21-dic, cubre la semana 14-20 dic y reporta compras adicionales de 1.500 BTC (~USD 68,3M, financiadas con ventas de acciones vía ATM), llevando el total a 855.000 BTC (desde 853.500 el 13-dic). El filing no se refiere explícitamente al traspaso on-chain de 26.967 BTC del 16-dic, pero el hecho de que las tenencias totales hayan subido -no bajado- es evidencia a favor de la hipótesis de reacomodo de custodia por sobre una venta, aunque sigue sin ser una confirmación directa. En flujos de ETF, el 22-dic cerró en -USD 77,4M (Farside/TFTC), una salida menor a la de -USD 216,7M del 21-dic -la racha de salidas continúa pero se modera. El catalizador a vigilar de aquí al corto plazo es el vencimiento de opciones de Bitcoin del 25-dic (Navidad): entre USD 12.000M y 12.600M en notional, con los puts manteniendo una ventaja de USD 738M sobre los calls incluso en un escenario alcista de +9% hasta USD 49.100, lo que sugiere que el posicionamiento de opciones sigue sesgado a la baja pese al rebote de precio. Sin novedades en la demanda de Nueva York sobre las 39.069 direcciones abandonadas (última actualización conocida: junio-julio 2026) ni en la narrativa cuántica de Anthropic/Justin Drake, que se mantiene en el mismo estado de incertidumbre no confirmada descrito en el reporte de ayer.",
+  "recent_context": [
+    {
+      "heading": "El rebote se sostiene (+0,85% en vivo desde ayer) y el Fear & Greed deja de divergir del precio",
+      "body": "BTC pasó de USD 47.276,46 (precio en vivo de ayer, 23-dic 07:09 UTC) a USD 47.677,92 hoy (24-dic 07:08 UTC), +0,85% -mucho más moderado que el +5,65% de ayer, pero confirma que el nivel se sostiene en vez de revertir. El Fear & Greed Index subió de 10 a 13, todavía 'Extreme Fear' pero por primera vez en varios días se mueve en la misma dirección que el precio, cerrando el desacople inusual reportado ayer (precio subiendo mientras el sentimiento caía a su mínimo)."
+    },
+    {
+      "heading": "Aparece el 8-K de Strategy esperado desde hace una semana: +1.500 BTC comprados, holdings suben a 855.000 -no resuelve, pero sí inclina la balanza sobre el misterio del 16-dic",
+      "body": "El filing 8-K con fecha 21-dic-2026 (SEC, accession 0001193125-26-504333), que se esperaba desde el lunes y llevaba siete días de retraso según el reporte de ayer, ya está disponible. Cubre la semana del 14 al 20 de diciembre: Strategy vendió 10.933.462 acciones MSTR vía su programa ATM por USD 629,5M netos, de los cuales solo USD 68,3M se destinaron a comprar 1.500 BTC adicionales (el resto: USD 328,3M a recompra de STRC, USD 232,9M a caja en USD). Las tenencias totales suben de 853.500 BTC (13-dic) a 855.000 BTC (20-dic). El filing no menciona ni explica el traspaso on-chain de 26.967 BTC detectado el 16-dic -sigue sin un 8-K que lo aborde puntualmente-, pero el hecho de que el total haya aumentado en vez de disminuir esa misma semana es un dato objetivo a favor de la hipótesis de reacomodo de custodia (ningún 8-K reciente de Strategy reportó ventas), por sobre la hipótesis de una venta no reportada. Se trata como evidencia circunstancial, no como confirmación directa."
+    },
+    {
+      "heading": "ETF: -USD 77,4M el 22-dic, salida menor a la de -USD 216,7M del 21-dic -la racha continúa pero se modera",
+      "body": "Según Farside Investors (vía TFTC), el 22-dic registró -USD 77,4M en salidas netas de ETF de Bitcoin, frente a -USD 216,7M del 21-dic. Con este dato, la serie de la última semana queda: 17-dic -USD 89,4M, 18-dic +USD 12,6M, 21-dic -USD 216,7M, 22-dic -USD 77,4M. El dato del 23-dic todavía no está publicado en la fuente consultada. Aparte, cobertura de Bloomberg Law (21-dic) enmarca el año completo: 2026 encamina a Bitcoin a su primera racha de dos años consecutivos de pérdidas en casi dos décadas, y los ETF spot a su primer año de salidas netas desde que debutaron en enero de 2024 -la caída de diciembre habría borrado todas las ganancias de Bitcoin desde el lanzamiento de esos ETF."
+    },
+    {
+      "heading": "Próximo catalizador: vencimiento de opciones de Navidad (25-dic), con los puts manteniendo ventaja pese al rebote de precio",
+      "body": "El 25-dic a las 08:00 UTC vence un notional estimado entre USD 12.000M y 12.600M en opciones de Bitcoin (Deribit concentra ~USD 9.500-10.000M, OKX ~USD 1.250M, Binance ~USD 660M) -en Coinbase, el 41% del interés abierto está en contratos que expiran ese día. Pese al rebote de precio de los últimos dos días, los puts mantienen una ventaja de USD 738M sobre los calls incluso en un escenario alcista de +9% hasta USD 49.100 antes del vencimiento. Los puts grandes se concentran entre USD 35.000 y 45.000, los calls grandes en USD 80.000 y más -el 'max pain' estimado (USD 60.000-64.000) está muy por encima del precio spot actual, por lo que no es un buen predictor en este caso. La liquidez reducida de los días de Navidad podría amplificar cualquier movimiento."
+    },
+    {
+      "heading": "Sin novedades: demanda de Nueva York y narrativa cuántica de Anthropic/Justin Drake",
+      "body": "No se encontró actividad nueva en la demanda de Nueva York sobre las 39.069 direcciones 'abandonadas' (última actualización verificada: junio-julio 2026, con la moción de sobreseimiento de John Doe 33 y la oposición de amicus de The Digital Chamber). Tampoco hay novedades sobre la narrativa cuántica de Anthropic ni sobre la advertencia de Justin Drake del 3-dic -se mantienen en el mismo estado de incertidumbre no confirmada descrito en el reporte de ayer, sin necesidad de repetir el detalle aquí."
+    }
+  ],
+  "indicators": [
+    {
+      "name": "Precio BTC-USD (última semana)",
+      "description": "Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo. El punto del 23-dic usa el precio en vivo capturado ese día (USD 47.276,46, del reporte anterior) en vez del cierre diario de Yahoo, que para esa fecha replicaba el cierre del 22-dic por un hueco de dato conocido en activos 24/7 (ver notas del workflow).",
+      "chart_type": "line",
+      "data": {
+        "labels": ["18-dic", "19-dic", "20-dic", "21-dic", "22-dic", "23-dic", "24-dic"],
+        "values": [45702.83, 47046.84, 46406.33, 44984.32, 47983.52, 47276.46, 47677.92]
+      },
+      "unit": "USD",
+      "current_value": "USD 47.677,92",
+      "change": "+1.44",
+      "as_of": "07:08 UTC"
+    },
+    {
+      "name": "Fear & Greed Index",
+      "description": "Índice de sentimiento del mercado cripto (alternative.me), 0 = miedo extremo, 100 = codicia extrema.",
+      "chart_type": "gauge",
+      "data": {
+        "labels": ["Fear & Greed"],
+        "values": [13]
+      },
+      "unit": "puntos",
+      "current_value": "13 (Extreme Fear)",
+      "change": "+3",
+      "as_of": "07:08 UTC"
+    }
+  ],
+  "expert_opinions": [
+    {
+      "expert": "Nadim Kobeissi",
+      "affiliation": "Criptógrafo aplicado",
+      "quote": "No creo que Bitcoin o Ethereum se vean afectados tal como operan hoy.",
+      "source_url": "https://www.kucoin.com/news/flash/anthropic-s-impending-cryptanalysis-discovery-sparks-concerns-for-bitcoin-s-quantum-proof-future",
+      "stance": "neutral"
+    },
+    {
+      "expert": "Haseeb Qureshi",
+      "affiliation": "General Partner, Dragonfly",
+      "quote": "Cryptographic doomerism",
+      "source_url": "https://forklog.com/en/news/experts-criticize-justin-drakes-call-to-move-bitcoin-to-new-addresses-over-ai-risk",
+      "stance": "neutral"
+    },
+    {
+      "expert": "Joel Kruger",
+      "affiliation": "Market Strategist, LMAX Group",
+      "quote": "For now, we're still waiting for signs of more sustained demand. [A confirmed break above $51,000] could open the door for an acceleration through $60,000.",
+      "source_url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966",
+      "stance": "neutral"
+    }
+  ],
+  "outlook": {
+    "short_term": "El rebote se sostiene (+0,85% en vivo desde ayer) y el Fear & Greed mejora levemente a 13, pero el posicionamiento de opciones hacia el vencimiento del 25-dic sigue sesgado a la baja (puts con ventaja de USD 738M incluso en escenario alcista a USD 49.100), y la liquidez reducida de estos días puede amplificar movimientos en cualquier dirección. El nivel de USD 51.000 que marca Joel Kruger como gatillo técnico sigue sin probarse.",
+    "medium_term": "El 8-K de Strategy del 21-dic muestra tenencias en aumento (855.000 BTC, +1.500 en la semana) en vez de una venta, lo que inclina -sin confirmar del todo- la hipótesis de reacomodo de custodia sobre el traspaso de 26.967 BTC del 16-dic. Los flujos de ETF siguen negativos pero moderándose (-USD 77,4M el 22-dic vs. -USD 216,7M el 21-dic); el dato del 23-dic sigue pendiente. A nivel macro, cobertura de Bloomberg Law enmarca a 2026 como el año en que Bitcoin encamina su primera racha de dos pérdidas anuales consecutivas en casi dos décadas, con los ETF spot rumbo a su primer año de salidas netas desde su lanzamiento en enero de 2024.",
+    "long_term": "Sin cambios desde el reporte de ayer: Standard Chartered mantiene su proyección de USD 250.000 para fines de 2030. Glassnode se mantiene 'cautiously bullish' a seis meses tras detectar compras institucionales en la zona de USD 38.000-41.000; Bitfinex, en cambio, ve un posible piso de ciclo recién cerca de USD 39.000 (sin descartar USD 36.000) y no espera un nuevo máximo histórico antes de 2028 -visiones encontradas que conviene seguir sin promediar."
+  },
+  "recommendations": [
+    {
+      "title": "Vigilar el vencimiento de opciones del 25-dic como fuente de volatilidad de corto plazo",
+      "description": "Con USD 12.000-12.600M en notional y los puts manteniendo ventaja incluso en un escenario alcista, la liquidez reducida de los días de Navidad puede generar movimientos de precio más bruscos de lo habitual en cualquier dirección -no es una señal direccional confiable, pero sí un día a vigilar.",
+      "risk_level": "medio"
+    },
+    {
+      "title": "Tratar el 8-K de Strategy como evidencia circunstancial, no como cierre del caso de los 26.967 BTC",
+      "description": "El aumento de tenencias a 855.000 BTC es un dato a favor de que no hubo venta, pero el filing no menciona el traspaso on-chain del 16-dic directamente -seguir esperando una aclaración explícita antes de dar el tema por resuelto.",
+      "risk_level": "medio"
+    },
+    {
+      "title": "Seguir moderación de salidas de ETF antes de llamarla reversión de tendencia",
+      "description": "La salida del 22-dic (-USD 77,4M) es menor a la del 21-dic (-USD 216,7M), pero sigue siendo salida neta -esperar más de un día de dato antes de hablar de cambio de tendencia en los flujos.",
+      "risk_level": "bajo"
+    }
+  ],
+  "sources": [
+    {"title": "Strategy Inc - Form 8-K (SEC, 21-dic-2026)", "url": "https://www.sec.gov/Archives/edgar/data/0001050446/000119312526504333/mstr-20261221.htm"},
+    {"title": "Strategy's $629.5M ATM Raise: Only $68.3 Million Reached Bitcoin (BlockchainReporter)", "url": "https://blockchainreporter.net/strategy-1500-bitcoin-45551-cash-allocation/"},
+    {"title": "Bitcoin ETF Flows · Live Month, diciembre 2026 (TFTC/Farside)", "url": "https://www.tftc.io/bitcoin-etf-flows/december-2026"},
+    {"title": "Bitcoin's Wall Street Honeymoon Ends With $7 Billion ETF Exodus (Bloomberg Law, 21-dic)", "url": "https://news.bloomberglaw.com/crypto/bitcoins-wall-street-honeymoon-ends-with-7-billion-etf-exodus"},
+    {"title": "Bitcoin puts would keep a $738 million edge ahead of $12B Christmas options expiry (CryptoBriefing)", "url": "https://cryptobriefing.com/bitcoin-options-expiry-christmas-puts-advantage/"},
+    {"title": "Coinbase Markets says 41% of Bitcoin options open interest expires December 25 (CryptoBriefing)", "url": "https://cryptobriefing.com/coinbase-bitcoin-options-december-25-expiry/"},
+    {"title": "Bitcoin Price Today: BTC Fights to Hold $45,000 as ETF Outflows Return Before PCE Inflation (BBN Times, 22-dic)", "url": "https://www.bbntimes.com/financial/bitcoin-price-today-btc-45000-etf-outflows-pce"},
+    {"title": "Bitcoin rebounds back above $45,000 as 24-hour liquidations top $500 million (The Block, 17-dic)", "url": "https://www.theblock.co/news/markets/2026-12-17-bitcoin-rebounds-above-45000-24-hour-liquidations-top-500-million-455966"},
+    {"title": "John Doe 33 seeks dismissal of suit over 39,069 dormant Bitcoin addresses (ForkLog)", "url": "https://forklog.com/en/news/john-doe-33-seeks-dismissal-of-suit-over-39069-dormant-bitcoin-addresses"}
+  ],
+  "crypto_extras": {
+    "fear_greed": {"value": 13, "classification": "Extreme Fear", "color": "#d03b3b", "timestamp": "2026-12-24T00:00:00+00:00"},
+    "btc_rainbow": {"image": ".tmp/bitcoin-btc-rainbow.png", "source": "BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)", "source_url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/", "captured_at": "2026-12-24"}
+  }
+}
