@@ -1,0 +1,165 @@
+{
+  "topic": "Bitcoin (BTC-USD)",
+  "date": "2026-12-27",
+  "generated_at": "27 de diciembre de 2026, 07:08 UTC",
+  "executive_summary": "BTC cotiza en vivo a USD 49.357,36 (07:09 UTC), +0,12% frente al cierre previo de Yahoo y +0,92% frente al precio en vivo de ayer (USD 48.907,74) -el retroceso post-vencimiento de ayer se frenó y el precio se recupera levemente, aunque sigue sin reconquistar de forma sostenida el umbral de USD 50.000 (el rango del fin de semana, según The Crypto Basic, fue USD 46.800-50.500). La novedad principal de hoy es de encuadre histórico, no de precio: varios medios (Cryptobriefing, citando a The Crypto Basic) señalan que 2026 es el segundo año consecutivo con una Navidad a la baja para BTC -algo que no ocurría desde 2013-, con el precio de hoy (~USD 49.300 el día de Navidad) un 43,5% por debajo de la Navidad de 2025 (USD 87.235) y casi 50% por debajo de la de 2024 (USD 99.299); los artículos atan el patrón al ciclo de halving (abril 2024), notando que 2018 y 2022 -mismos años relativos del ciclo- también tuvieron caídas navideñas. El resultado exacto del vencimiento de opciones de Navidad en Deribit (que ayer se reportó sin confirmar) sigue sin aparecer en ningún medio consultado hoy -ningún outlet publicó todavía una nota de settlement con el precio de liquidación exacto. Sobre flujos de ETF: el mercado de ETFs en EE.UU. no operó el 25-dic (feriado) ni opera en fin de semana (26 y 27-dic son sábado y domingo), por lo que no hay un día de trading nuevo desde el 24-dic ya cubierto ayer -se encontraron notas de prensa citando cifras de 'flujos del 26 de diciembre' (una de +USD 475,2M, otra de -USD 58,94M, mutuamente contradictorias), pero como el 26-dic fue sábado y las bolsas de EE.UU. no operan ese día, esas cifras no pueden corresponder a un día de trading real y se excluyen de este reporte por no poder verificarse -el mercado reabre el 28-dic. El Fear & Greed Index subió marginalmente a 16 (Extreme Fear, vs. 15 ayer) -sin cambio relevante. Sin novedades en la narrativa cuántica (sigue sin encontrarse reacción de Justin Drake a la nota de Anthropic), en la demanda de Nueva York sobre las 39.069 direcciones abandonadas, ni en filings de Strategy -el próximo se espera el 28-dic.",
+  "recent_context": [
+    {
+      "heading": "Encuadre nuevo: 2026 es la segunda Navidad consecutiva a la baja para BTC, algo que no pasaba desde 2013 -y coincide con el mismo punto del ciclo de halving que 2018 y 2022",
+      "body": "Cryptobriefing, citando datos de The Crypto Basic, reporta que BTC cotizó cerca de USD 49.300 el día de Navidad (rango de la sesión: USD 46.800-50.500, con un short squeeze que impulsó el precio transitoriamente), un 43,5% por debajo de la Navidad de 2025 (USD 87.235) y casi 50% por debajo de la de 2024 (USD 99.299). Es la segunda Navidad consecutiva con precio más bajo que la anterior -algo que, según el artículo, no ocurría desde 2013- y describe diciembre de 2026 como uno de los meses más débiles para BTC desde entonces. El artículo ata el patrón al ciclo de halving (el último fue en abril de 2024): 2026 es el segundo año tras ese halving, y nota que 2018 y 2022 -el mismo punto relativo del ciclo en ocasiones previas- también tuvieron caídas navideñas. Los factores citados son los ya conocidos (liquidez fina de fin de año, salidas de ETF, presión macro), pero el encuadre de comparación histórica/cíclica es nuevo frente a lo cubierto en reportes anteriores."
+    },
+    {
+      "heading": "El resultado del vencimiento de opciones de Navidad sigue sin confirmarse en prensa, y las cifras de ETF del '26-dic' que circulan no pueden ser de un día de trading real",
+      "body": "Un día después del vencimiento de opciones de Navidad en Deribit (ayer se reportó un nocional de USD 9.000-9.500 millones con max pain entre USD 60.000-62.000), ningún medio consultado hoy publicó todavía una nota de settlement con el precio de liquidación exacto -la cobertura post-vencimiento sigue sin aparecer. Por separado, se encontraron dos notas de prensa (Cryptonews/CryptoSlate citando Farside, y un flash de KuCoin) que atribuyen al '26 de diciembre' cifras de flujo de ETF de Bitcoin mutuamente contradictorias (+USD 475,2M de entrada vs. -USD 58,94M de salida). Dado que el 26-dic de 2026 cae en sábado y las bolsas de EE.UU. (NYSE Arca/Nasdaq, donde listan los ETF spot) no operan fines de semana, ninguna de las dos cifras puede corresponder a un día de trading real -es probable que ambas notas mal etiquearan la fecha de un dato ya conocido (el +USD 281,7M del 24-dic, reportado ayer) o de un cálculo distinto (ej. flujo de creación/redención liquidado con rezago). Por no poder verificarse contra un día de bolsa real, se excluyen de este reporte en vez de reportarlas como dato nuevo -el último día de trading confirmado sigue siendo el 24-dic, y el mercado reabre el lunes 28-dic."
+    },
+    {
+      "heading": "Sin novedades: narrativa cuántica, demanda de Nueva York y filings de Strategy",
+      "body": "Se volvió a buscar una reacción pública de Justin Drake a la nota de Anthropic sobre Bitcoin post-cuántico (22-dic) y no se encontró ninguna declaración nueva -el único comentario localizado de Drake sobre temas cuánticos sigue siendo el de la investigación de Google (marzo 2026), no referido a la nota de Anthropic. Tampoco hay actividad nueva en la demanda de Nueva York sobre las 39.069 direcciones 'abandonadas' (última actualización verificada: julio 2026, moción de sobreseimiento de John Doe 33). Strategy (MSTR) no presentó un filing nuevo desde el del 21-dic (último conocido: ~855.000 BTC); las menciones más recientes en prensa (7-dic y 14-dic) describen holdings de ~853.000 BTC de filings anteriores a esa fecha, por lo que no contradicen el dato de ayer -simplemente no hay filing nuevo esta semana por el feriado. El próximo se espera recién el 28-dic."
+    }
+  ],
+  "indicators": [
+    {
+      "name": "Precio BTC-USD (última semana)",
+      "description": "Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo. Los cierres del 25-dic y 26-dic resultaron idénticos en la fuente (Yahoo Finance) -ver notas del workflow sobre huecos de dato en activos 24/7, que el tool ya compensa con forward-fill preservando la fecha real.",
+      "chart_type": "line",
+      "data": {
+        "labels": [
+          "21-dic",
+          "22-dic",
+          "23-dic",
+          "24-dic",
+          "25-dic",
+          "26-dic",
+          "27-dic"
+        ],
+        "values": [
+          44984.32,
+          47983.52,
+          46998.79,
+          49187.5,
+          49856.13,
+          49856.13,
+          49357.36
+        ]
+      },
+      "unit": "USD",
+      "current_value": "USD 49.357,36",
+      "change": "+0.12",
+      "as_of": "07:09 UTC"
+    },
+    {
+      "name": "Fear & Greed Index",
+      "description": "Índice de sentimiento del mercado cripto (alternative.me), 0 = miedo extremo, 100 = codicia extrema.",
+      "chart_type": "gauge",
+      "data": {
+        "labels": [
+          "Fear & Greed"
+        ],
+        "values": [
+          16
+        ]
+      },
+      "unit": "puntos",
+      "current_value": "16 (Extreme Fear)",
+      "change": "+1",
+      "as_of": "07:08 UTC"
+    }
+  ],
+  "expert_opinions": [
+    {
+      "expert": "Ryan Kirkley",
+      "affiliation": "Co-fundador y CEO, Global Settlement Network (GSN)",
+      "quote": "It would be interesting to see sustained ETF inflows alongside a recovery above $50,000 before calling a market bottom.",
+      "source_url": "https://cointelegraph.com/news/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+      "stance": "bearish"
+    },
+    {
+      "expert": "Bitfinex (analistas, nota de investigación)",
+      "affiliation": "Bitfinex",
+      "quote": "The macroeconomic backdrop offers limited support for a faster recovery.",
+      "source_url": "https://www.kitco.com/news/off-the-wire/2026-12-18/bitcoin-likely-remain-subdued-next-year-after-painful-2026",
+      "stance": "bearish"
+    },
+    {
+      "expert": "Matt Hougan",
+      "affiliation": "Chief Investment Officer, Bitwise",
+      "quote": "I think next year will be up.",
+      "source_url": "https://cointelegraph.com/news/bitcoin-returns-strong-decade-analysts-2026-bitwise-matt-hougan",
+      "stance": "bullish"
+    }
+  ],
+  "outlook": {
+    "short_term": "El precio en vivo se recupera levemente a USD 49.357,36 (+0,92% desde ayer) tras el retroceso post-vencimiento, pero sigue dentro del rango de fin de semana (USD 46.800-50.500) sin reconquistar los USD 50.000 de forma sostenida. Con el mercado de ETFs cerrado hasta el 28-dic y la liquidez de fin de año todavía reducida, el rango de corto plazo sigue acotado por el piso de USD 45.000-47.000 y la resistencia psicológica de USD 50.000.",
+    "medium_term": "Sin datos de trading nuevos desde el 24-dic (feriado + fin de semana) para confirmar si la racha de inflows de ETF de esta semana (+USD 19,8M el 23-dic, +USD 281,7M el 24-dic) se sostiene -habrá que esperar al 28-dic. El encuadre de 'segunda Navidad consecutiva a la baja' (primera vez desde 2013) refuerza la lectura de un diciembre débil, aunque no cambia por sí solo la proyección: sigue sin confirmarse el resultado del vencimiento de opciones de ayer, y no hay novedades en Strategy (~855.000 BTC) ni en la narrativa cuántica.",
+    "long_term": "Sin cambios desde el reporte de ayer en las proyecciones citadas: Standard Chartered mantiene USD 250.000 para fines de 2030; Glassnode se mantiene 'cautiously bullish' a seis meses. El nuevo dato de encuadre cíclico (2018 y 2022 -mismo punto relativo post-halving- también tuvieron caídas navideñas) es consistente con la lectura de Bitfinex y Ryan Kirkley (GSN) de que el contexto actual ofrece soporte limitado para una recuperación rápida, mientras Matt Hougan (Bitwise) mantiene una visión optimista para el año próximo pese a un 2026 flojo."
+  },
+  "recommendations": [
+    {
+      "title": "Tratar las cifras de 'flujos de ETF del 26-dic' que circulan en prensa como no verificadas",
+      "description": "El 26-dic de 2026 fue sábado y las bolsas de EE.UU. no operan ese día -ninguna de las dos cifras contradictorias encontradas (+USD 475,2M vs. -USD 58,94M) puede corresponder a un día de trading real. Esperar al dato oficial del 28-dic (cuando reabra el mercado) antes de tomar cualquiera de las dos como referencia.",
+      "risk_level": "bajo"
+    },
+    {
+      "title": "No sobre-interpretar el encuadre de 'segunda Navidad consecutiva a la baja' como señal bajista nueva",
+      "description": "El patrón 2018/2022/2026 (mismo punto del ciclo de halving) es un dato de contexto histórico, no un catalizador de precio nuevo -es consistente con la tesis bajista de mediano plazo ya cubierta (Bitfinex, Kirkley), pero no agrega información que cambie la lectura de corto plazo por sí sola.",
+      "risk_level": "bajo"
+    },
+    {
+      "title": "Seguir esperando confirmación oficial del settlement del vencimiento de opciones de Navidad",
+      "description": "Dos días después del vencimiento, ningún medio publicó todavía el precio de liquidación exacto en Deribit -cuando aparezca, contrastarlo con el max pain de USD 60.000-62.000 para confirmar o descartar la lectura de la probabilidad de 74-81% que los traders de Derive asignaban a un cierre bajo USD 50.000.",
+      "risk_level": "bajo"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bitcoin posts back-to-back Christmas declines for first time since 2013 (Cryptobriefing, 27-dic)",
+      "url": "https://cryptobriefing.com/bitcoin-back-to-back-christmas-declines-2013/"
+    },
+    {
+      "title": "Bitcoin ETFs $281M Christmas inflows reverse weekly losses (Cointelegraph, 25-dic)",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses"
+    },
+    {
+      "title": "U.S. Bitcoin ETFs Break $1.5 Billion Outflow Streak with Post-Christmas Inflows (Cryptonews) -cifra del '26-dic' no verificable, ver nota en el reporte",
+      "url": "https://cryptonews.com/news/u-s-bitcoin-etfs-break-1-5-billion-outflow-streak-with-post-christmas-inflows/"
+    },
+    {
+      "title": "Bitcoin ETFs See $58.94M Net Outflow on Dec 26 (KuCoin flash) -cifra no verificable, ver nota en el reporte",
+      "url": "https://www.kucoin.com/news/flash/bitcoin-etfs-see-58-94m-net-outflow-on-dec-26"
+    },
+    {
+      "title": "Bitcoin nears $50K as global tensions ease but Christmas rally faces risks (Cointelegraph, 24-dic)",
+      "url": "https://cointelegraph.com/news/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
+    },
+    {
+      "title": "Bitcoin trades on Christmas Day while US markets are shut, and $9bn of options expire (InvestingLive, 25-dic)",
+      "url": "https://investinglive.com/cryptocurrency/bitcoin-trades-on-christmas-day-while-us-markets-are-shut-and-9bn-of-options-expire/"
+    },
+    {
+      "title": "Strategy files SEC current report, shares rise near 52-week low (Unusual Whales, 14-dic)",
+      "url": "https://unusualwhales.com/news/strategy-files-sec-current-report-shares-rise-near-52-week-low-2026-12-14"
+    },
+    {
+      "title": "Michael Saylor's Strategy buys another 500 BTC despite $24 billion in unrealized bitcoin losses amid AI fears (The Block, 7-dic)",
+      "url": "https://theblock.co/news/business/2026-12-07-michael-saylor-strategy-buys-more-bitcoin-despite-billions-in-unrealized-losses-ai-fears-450894"
+    },
+    {
+      "title": "John Doe 33 seeks dismissal of suit over 39,069 dormant Bitcoin addresses (ForkLog)",
+      "url": "https://forklog.com/en/the-week-a-bleak-quantum-outlook-and-a-280m-drift-protocol-hack"
+    }
+  ],
+  "crypto_extras": {
+    "fear_greed": {
+      "value": 16,
+      "classification": "Extreme Fear",
+      "color": "#d03b3b",
+      "timestamp": "2026-12-27T00:00:00+00:00"
+    },
+    "btc_rainbow": {
+      "image": ".tmp/bitcoin-btc-rainbow.png",
+      "source": "BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)",
+      "source_url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/",
+      "captured_at": "2026-12-27"
+    }
+  }
+}
