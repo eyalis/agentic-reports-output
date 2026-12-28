@@ -1,0 +1,133 @@
+{
+  "topic": "Bitcoin (BTC-USD)",
+  "date": "2026-12-28",
+  "generated_at": "28 de diciembre de 2026, 07:08 UTC",
+  "executive_summary": "BTC cotiza en vivo a USD 48.328,28 (07:08 UTC), -1,85% frente al cierre previo de Yahoo y -2,08% frente al precio en vivo de ayer (USD 49.357,36) -la caída se acelera en la reapertura del mercado tras el feriado y el fin de semana, aunque el precio se mantiene dentro del rango de la última semana (no rompe el piso de USD 46.800-47.000 visto el 22-23/dic). La novedad principal de hoy es la confirmación del settlement del vencimiento de opciones de Navidad en Deribit, que ayer seguía sin aparecer en prensa: liquidó en USD 49.697,15 a las 08:00 UTC del 25-dic (promedio ponderado de 30 minutos del índice BTC de Deribit entre 07:30 y 08:00 UTC), casi 17% por debajo del max pain de USD 60.000 -todas las calls entre USD 60.000 y 120.000 expiraron sin valor. El precio subió de USD 48.339,50 en Nochebuena a USD 49.697,50 hacia las 05:30 UTC, llegó a superar los USD 50.000 con un pico de USD 50.706,50 cerca de las 10:30 UTC del 25-dic, y para el 26-dic ya había retrocedido por debajo de USD 49.000 -sin que ningún reporte vincule ese repunte transitorio directamente al settlement. Hoy lunes 28-dic es el primer día de trading de los ETFs de BTC en EE.UU. desde el 24-dic (el feriado del 25-dic y el fin de semana del 26-27 cerraron el mercado); todavía no hay datos de flujo para la sesión de hoy -se conocerán recién mañana- y las cifras contradictorias del '26-dic' que circulaban ayer (+USD 475,2M vs. -USD 58,94M) se confirman como no verificables, ya que ese día no hubo trading real. El Fear & Greed Index cayó a 13 (Extreme Fear, vs. 16 ayer), reflejando el retroceso de precio de la reapertura. Sin novedades en la narrativa cuántica (sigue sin encontrarse reacción de Justin Drake a la nota de Anthropic), en la demanda de Nueva York sobre las 39.069 direcciones abandonadas, ni en un filing nuevo de Strategy -se esperaba uno hoy por el patrón semanal de lunes, pero todavía no aparece publicado a esta hora.",
+  "recent_context": [
+    {
+      "heading": "Nuevo: se confirma el settlement del vencimiento de opciones de Navidad en Deribit -liquidó en USD 49.697,15, ~17% por debajo del max pain de USD 60.000",
+      "body": "El vencimiento de opciones de Navidad en Deribit (reportado ayer sin confirmar) ya tiene resultado oficial: el delivery price publicado por Deribit fue USD 49.697,15, fijado a las 08:00 UTC del 25-dic como promedio ponderado de 30 minutos del índice BTC de Deribit entre 07:30 y 08:00 UTC -no un precio de una sola operación. La cifra quedó casi 17% por debajo del max pain de USD 60.000, por lo que todas las calls entre USD 60.000 y 120.000 expiraron sin valor; los puts sí pagaron, aunque Deribit no publica el monto total (liquidación en efectivo, sin movimiento de BTC real). El nocional fue de unos USD 9.260 millones solo en Deribit (~195.000 contratos) y cerca de USD 12.000 millones sumando otras plazas (OKX, Binance). En cuanto a precio: BTC subió de USD 48.339,50 en Nochebuena a USD 49.697,50 hacia las 05:30 UTC del 25-dic, superó los USD 50.000 y llegó a un pico de USD 50.706,50 cerca de las 10:30 UTC, pero para el 26-dic ya había retrocedido por debajo de USD 49.000 -ningún reporte consultado vincula ese repunte transitorio directamente al settlement en sí."
+    },
+    {
+      "heading": "El mercado de ETFs reabre hoy lunes 28-dic tras el feriado y el fin de semana -todavía sin datos de flujo, y las cifras del '26-dic' quedan confirmadas como no verificables",
+      "body": "Hoy es el primer día de trading de los ETFs spot de BTC en EE.UU. desde el 24-dic (el 25-dic fue feriado de Navidad y el 26-27 cayeron en fin de semana). Como es apenas la mañana de la reapertura, todavía no hay cifra de flujo neto para la sesión de hoy -se conocerá recién mañana, con el reporte habitual de Farside/los emisores-. Esto confirma la exclusión del reporte de ayer: las dos cifras contradictorias que circulaban atribuidas al '26 de diciembre' (+USD 475,2M de entrada vs. -USD 58,94M de salida) no podían corresponder a un día de trading real porque ese sábado los mercados de EE.UU. no operan, y ningún medio ha corregido o reconciliado esa confusión desde entonces. El último dato de flujo confirmado sigue siendo el del 24-dic (+USD 281,7M)."
+    },
+    {
+      "heading": "Sin novedades: filing semanal de Strategy (esperado hoy), narrativa cuántica y demanda de Nueva York",
+      "body": "Strategy (MSTR) suele presentar su filing de compras los lunes; se esperaba uno hoy (28-dic) según lo señalado en el reporte de ayer, pero a esta hora todavía no aparece publicado -el último filing conocido sigue siendo el del 21-dic (~855.000 BTC). Tampoco se encontró una reacción pública nueva de Justin Drake a la nota de Anthropic sobre Bitcoin post-cuántico (22-dic); el único comentario localizado de Drake sobre temas cuánticos sigue siendo el de la investigación de Google (marzo 2026). Sin actividad nueva en la demanda de Nueva York sobre las 39.069 direcciones 'abandonadas' (última actualización verificada: julio 2026)."
+    }
+  ],
+  "indicators": [
+    {
+      "name": "Precio BTC-USD (última semana)",
+      "description": "Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo. Los cierres del 26-dic y 27-dic resultaron idénticos en la fuente (Yahoo Finance) -ver notas del workflow sobre huecos de dato en activos 24/7, que el tool ya compensa con forward-fill preservando la fecha real.",
+      "chart_type": "line",
+      "data": {
+        "labels": ["22-dic", "23-dic", "24-dic", "25-dic", "26-dic", "27-dic", "28-dic"],
+        "values": [47983.52, 46998.79, 49187.5, 49856.13, 49297.64, 49297.64, 48328.28]
+      },
+      "unit": "USD",
+      "current_value": "USD 48.328,28",
+      "change": "-1.85",
+      "as_of": "07:08 UTC"
+    },
+    {
+      "name": "Fear & Greed Index",
+      "description": "Índice de sentimiento del mercado cripto (alternative.me), 0 = miedo extremo, 100 = codicia extrema.",
+      "chart_type": "gauge",
+      "data": {
+        "labels": ["Fear & Greed"],
+        "values": [13]
+      },
+      "unit": "puntos",
+      "current_value": "13 (Extreme Fear)",
+      "change": "-3",
+      "as_of": "07:08 UTC"
+    }
+  ],
+  "expert_opinions": [
+    {
+      "expert": "Ryan Kirkley",
+      "affiliation": "Co-fundador y CEO, Global Settlement Network (GSN)",
+      "quote": "It would be interesting to see sustained ETF inflows alongside a recovery above $50,000 before calling a market bottom.",
+      "source_url": "https://cointelegraph.com/news/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+      "stance": "bearish"
+    },
+    {
+      "expert": "Bitfinex (analistas, nota de investigación)",
+      "affiliation": "Bitfinex",
+      "quote": "The macroeconomic backdrop offers limited support for a faster recovery.",
+      "source_url": "https://www.kitco.com/news/off-the-wire/2026-12-18/bitcoin-likely-remain-subdued-next-year-after-painful-2026",
+      "stance": "bearish"
+    },
+    {
+      "expert": "Matt Hougan",
+      "affiliation": "Chief Investment Officer, Bitwise",
+      "quote": "I think next year will be up.",
+      "source_url": "https://cointelegraph.com/news/bitcoin-returns-strong-decade-analysts-2026-bitwise-matt-hougan",
+      "stance": "bullish"
+    }
+  ],
+  "outlook": {
+    "short_term": "El precio en vivo retrocede a USD 48.328,28 (-2,08% desde ayer) en la reapertura del mercado tras el feriado, acelerando la caída que ya se insinuaba el fin de semana, aunque todavía dentro del rango de la última semana sin romper el piso de USD 46.800-47.000 visto el 22-23/dic. El Fear & Greed Index bajó a 13 (Extreme Fear), consistente con el retroceso. Sin datos de flujo de ETF para hoy todavía, el rango de corto plazo sigue acotado por ese piso y la resistencia psicológica de USD 50.000.",
+    "medium_term": "Hoy es la primera sesión de trading real desde el 24-dic -clave para ver si la racha de inflows de esa semana (+USD 19,8M el 23-dic, +USD 281,7M el 24-dic) se sostiene o si la reapertura trae salidas, dado el retroceso de precio. El settlement confirmado del vencimiento de opciones (USD 49.697,15, muy por debajo del max pain de USD 60.000) ya quedó atrás en términos de precio -el mercado se movió por debajo de ese nivel desde el 26-dic- y no cambia la lectura de mediano plazo por sí solo. Sigue sin aparecer el filing semanal de Strategy esperado para hoy.",
+    "long_term": "Sin cambios desde el reporte de ayer en las proyecciones citadas: Standard Chartered mantiene USD 250.000 para fines de 2030; Glassnode se mantiene 'cautiously bullish' a seis meses. El retroceso de hoy y la caída del Fear & Greed a 13 refuerzan, por ahora, la lectura de Bitfinex y Ryan Kirkley (GSN) de que el contexto ofrece soporte limitado para una recuperación rápida, mientras Matt Hougan (Bitwise) mantiene una visión optimista para el año próximo pese a un 2026 flojo."
+  },
+  "recommendations": [
+    {
+      "title": "Esperar los datos de flujo de ETF de hoy (28-dic), que recién se conocerán mañana",
+      "description": "Al ser la primera sesión de trading desde el 24-dic, todavía no hay cifra de flujo neto para hoy -se publicará con el reporte habitual de Farside/los emisores, normalmente al día siguiente. No usar ninguna cifra atribuida a '28-dic' que circule antes de ese reporte oficial.",
+      "risk_level": "bajo"
+    },
+    {
+      "title": "Tratar el settlement confirmado de Deribit (USD 49.697,15) como dato histórico, no como señal direccional",
+      "description": "El precio ya se movió por debajo de ese nivel de liquidación desde el 26-dic, y hoy retrocede aún más -el settlement en sí no predice el movimiento posterior. Sirve para cerrar la lectura de ese evento, no para proyectar el próximo.",
+      "risk_level": "bajo"
+    },
+    {
+      "title": "Monitorear si Strategy (MSTR) publica su filing semanal más tarde hoy",
+      "description": "El patrón habitual es un filing los lunes; el de hoy todavía no aparecía publicado a la hora de este reporte. Si se publica más tarde, confirmar si mantiene o modifica el tenedor de ~855.000 BTC del filing del 21-dic.",
+      "risk_level": "bajo"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Bitcoin Options Expiry: What Settled on Christmas Day at $49,697 (FinanceFeeds)",
+      "url": "https://financefeeds.com/bitcoin-christmas-options-expiry-settlement/"
+    },
+    {
+      "title": "Bitcoin posts back-to-back Christmas declines for first time since 2013 (Cryptobriefing, 27-dic)",
+      "url": "https://cryptobriefing.com/bitcoin-back-to-back-christmas-declines-2013/"
+    },
+    {
+      "title": "Bitcoin ETFs $281M Christmas inflows reverse weekly losses (Cointelegraph, 25-dic)",
+      "url": "https://cointelegraph.com/news/bitcoin-etfs-281m-christmas-reverse-weekly-losses"
+    },
+    {
+      "title": "Bitcoin nears $50K as global tensions ease but Christmas rally faces risks (Cointelegraph, 24-dic)",
+      "url": "https://cointelegraph.com/news/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks"
+    },
+    {
+      "title": "Strategy files SEC current report, shares rise near 52-week low (Unusual Whales, 14-dic)",
+      "url": "https://unusualwhales.com/news/strategy-files-sec-current-report-shares-rise-near-52-week-low-2026-12-14"
+    },
+    {
+      "title": "John Doe 33 seeks dismissal of suit over 39,069 dormant Bitcoin addresses (ForkLog)",
+      "url": "https://forklog.com/en/the-week-a-bleak-quantum-outlook-and-a-280m-drift-protocol-hack"
+    }
+  ],
+  "crypto_extras": {
+    "fear_greed": {
+      "value": 13,
+      "classification": "Extreme Fear",
+      "color": "#d03b3b",
+      "timestamp": "2026-12-28T00:00:00+00:00"
+    },
+    "btc_rainbow": {
+      "image": ".tmp/bitcoin-btc-rainbow.png",
+      "source": "BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)",
+      "source_url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/",
+      "captured_at": "2026-12-28"
+    }
+  }
+}
