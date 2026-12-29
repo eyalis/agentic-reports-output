@@ -1,0 +1,141 @@
+{
+  "topic": "Bitcoin (BTC-USD)",
+  "date": "2026-12-29",
+  "generated_at": "29 de diciembre de 2026, 07:07 UTC",
+  "executive_summary": "BTC cotiza en vivo a USD 48.880,29 (07:07 UTC), -0,17% frente al cierre previo de Yahoo pero +1,14% frente al precio en vivo de ayer (USD 48.328,28) -el precio se estabiliza tras el retroceso de la reapertura de ayer, sin recuperar los USD 50.000 pero tampoco perdiendo el piso de USD 46.800-47.000 de la semana pasada. La novedad principal de hoy es que los ETFs spot de BTC en EE.UU. encadenaron su tercera sesión consecutiva de entradas netas en la reapertura del 28-dic: +USD 147,8M (IBIT de BlackRock +USD 78,1M, FBTC de Fidelity +USD 67,6M, el Bitcoin Mini Trust de Grayscale +USD 2,1M; solo 3 de los 12 fondos captaron capital fresco), que se suman a los +USD 281,7M de Nochebuena para un total de USD 449,3M en las últimas tres sesiones -la cifra de ayer sigue sin cierre definitivo (la tabla propia de Farside mostraba en el momento de la consulta un parcial de USD 69,7M sin incluir a IBIT, así que puede revisarse al alza o baja). Pese al repunte de flujos, 2026 va camino a ser el primer año de salidas netas de los ETFs de BTC desde su lanzamiento (-USD 7.100-7.800M en el año a mediados de diciembre, tras dos años consecutivos de entradas récord), lo que contextualiza esta racha de tres días como una recuperación parcial, no un cambio de tendencia anual. En la narrativa cuántica, por fin apareció la reacción directa de Justin Drake (Ethereum Foundation) a la investigación de Anthropic: la calificó de 'avance criptoanalítico humillante' contra retículos estructurados y dijo que respalda el enfoque conservador basado en hashes que ya eligieron Bitcoin y Ethereum para post-cuántica -pero aclaró que el ataque está lejos de ser práctico (más de 2^1000 operaciones cuánticas para los parámetros estándar más chicos). Se descarta además la historia de la compra de 1.229 BTC por USD 109M atribuida a 'Strategy esta semana' que aparecía en los resultados de búsqueda: corresponde al 29-dic-2025, no a este año -Strategy sigue sin publicar el filing semanal esperado para hoy lunes, y el último conocido sigue siendo el del 21-dic (~855.000 BTC). El Fear & Greed Index bajó un punto más a 12 (Extreme Fear, vs. 13 ayer). Sin novedades en la demanda de Nueva York sobre las 39.069 direcciones abandonadas (sigue sin resolverse la audiencia del 14 de julio sobre la moción de desestimación).",
+  "recent_context": [
+    {
+      "heading": "Nuevo: tercera sesión consecutiva de entradas netas en los ETFs de BTC tras la reapertura -USD 147,8M el 28-dic, USD 449,3M en tres sesiones, pero 2026 va camino a ser el primer año de salidas netas",
+      "body": "Con el mercado reabierto el lunes 28-dic tras el feriado y el fin de semana, los ETFs spot de BTC en EE.UU. sumaron su tercera sesión seguida de entradas netas: +USD 147,8M, liderados por IBIT (BlackRock, +USD 78,1M) y FBTC (Fidelity, +USD 67,6M), con el Bitcoin Mini Trust de Grayscale aportando +USD 2,1M -solo 3 de los 12 fondos captaron capital fresco ese día. Sumado a los +USD 281,7M de Nochebuena (24-dic), el total de las últimas tres sesiones de trading llega a USD 449,3M. Ojo: la propia tabla en vivo de Farside todavía mostraba al momento de la consulta un parcial de USD 69,7M para el 28-dic (sin el dato de IBIT), por lo que la cifra de prensa (USD 147,8M) podría no ser definitiva. Puesto en contexto anual: pese a esta racha, 2026 acumula salidas netas de entre USD 7.100M y 7.800M a mediados de diciembre, camino a ser el primer año de salidas netas de los ETFs de BTC desde su lanzamiento -tras dos años seguidos de entradas récord-, lo que sugiere que esta racha de tres días es una recuperación parcial dentro de un año débil, no una reversión de tendencia."
+    },
+    {
+      "heading": "Nuevo: Justin Drake (Ethereum Foundation) reacciona a la investigación cuántica de Anthropic -respalda el enfoque conservador de Bitcoin, pero aclara que el ataque no es práctico hoy",
+      "body": "Tras varios días sin encontrarse una reacción pública de Drake (mencionado en reportes anteriores), apareció su comentario directo sobre el trabajo de criptoanálisis de Anthropic (el mismo que generó las notas sobre la propuesta post-cuántica de Bitcoin citadas el 22-dic): lo calificó de 'avance criptoanalítico humillante' (humbling cryptanalytic breakthrough) contra retículos estructurados, y dijo en el podcast Bankless que 'definitivamente no es un falso positivo' -incluso sugirió que si este ataque hubiera aparecido durante el proceso de selección post-cuántica del NIST, esos esquemas 'no se habrían estandarizado'. Drake sostiene que el resultado respalda el camino más conservador que Bitcoin y Ethereum ya eligieron (criptografía basada en hashes, no en retículos estructurados), y que los ataques de 'harvest-now-decrypt-later' contra ML-KEM solo serán prácticos si las constantes del algoritmo mejoran mucho -algo que la historia no sugiere que vaya a pasar. En términos de practicidad actual: el ataque requiere más de 2^1000 operaciones cuánticas para los parámetros estándar más chicos, muy lejos de ser viable. También criticó el proceso de revisión externa previo a la publicación del paper por no haber sido suficientemente cuidadoso."
+    },
+    {
+      "heading": "Descartada: la 'compra de 1.229 BTC por USD 109M' que circulaba no es de esta semana -es del 29-dic-2025",
+      "body": "Una búsqueda sobre el filing semanal esperado de Strategy devolvió varias notas (The Block, Bitcoin Magazine, Yahoo Finance) sobre una compra de 1.229 BTC por ~USD 108,8M a un precio promedio de USD 88.568 -una cifra que no es compatible con el rango actual de precio (~USD 48.000-50.000). Verificando la URL de la fuente original (theblock.co/news/business/2025-12-29-...), se confirma que esa nota es del 29 de diciembre de **2025**, no de este año -una coincidencia de fecha que casi genera una lectura errónea. Strategy sigue sin publicar el filing semanal esperado para hoy lunes 28-dic; el último filing confirmado de este año sigue siendo el del 21-dic (~855.000 BTC)."
+    },
+    {
+      "heading": "Sin novedades: demanda de Nueva York sobre las 39.069 direcciones abandonadas",
+      "body": "Sigue sin resolverse el estado procesal reportado en julio: el caso (NY County Supreme Court, Index No. 153119/2026) está en pausa desde junio, con una moción de desestimación del demandado pseudónimo y un amicus brief de Digital Chamber pendientes desde la audiencia del 14 de julio -no se encontró cobertura de un fallo posterior a esa fecha."
+    }
+  ],
+  "indicators": [
+    {
+      "name": "Precio BTC-USD (última semana)",
+      "description": "Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo. Los cierres del 27-dic y 28-dic resultaron idénticos en la fuente (Yahoo Finance) -ver notas del workflow sobre huecos de dato en activos 24/7, que el tool ya compensa con forward-fill preservando la fecha real.",
+      "chart_type": "line",
+      "data": {
+        "labels": ["23-dic", "24-dic", "25-dic", "26-dic", "27-dic", "28-dic", "29-dic"],
+        "values": [46998.79, 49187.5, 49856.13, 49297.64, 49236.99, 49236.99, 48880.29]
+      },
+      "unit": "USD",
+      "current_value": "USD 48.880,29",
+      "change": "-0.17",
+      "as_of": "07:07 UTC"
+    },
+    {
+      "name": "Fear & Greed Index",
+      "description": "Índice de sentimiento del mercado cripto (alternative.me), 0 = miedo extremo, 100 = codicia extrema.",
+      "chart_type": "gauge",
+      "data": {
+        "labels": ["Fear & Greed"],
+        "values": [12]
+      },
+      "unit": "puntos",
+      "current_value": "12 (Extreme Fear)",
+      "change": "-1",
+      "as_of": "07:07 UTC"
+    }
+  ],
+  "expert_opinions": [
+    {
+      "expert": "Ryan Kirkley",
+      "affiliation": "Co-fundador y CEO, Global Settlement Network (GSN)",
+      "quote": "It would be interesting to see sustained ETF inflows alongside a recovery above $50,000 before calling a market bottom.",
+      "source_url": "https://cointelegraph.com/news/bitcoin-nears-50k-as-global-tensions-ease-but-christmas-rally-faces-risks",
+      "stance": "bearish"
+    },
+    {
+      "expert": "Justin Drake",
+      "affiliation": "Investigador, Ethereum Foundation",
+      "quote": "This is definitely not a false positive.",
+      "source_url": "https://cryptobriefing.com/justin-drake-anthropic-lattice-cryptography-hndl/",
+      "stance": "neutral"
+    },
+    {
+      "expert": "Matt Hougan",
+      "affiliation": "Chief Investment Officer, Bitwise",
+      "quote": "I think next year will be up.",
+      "source_url": "https://cointelegraph.com/news/bitcoin-returns-strong-decade-analysts-2026-bitwise-matt-hougan",
+      "stance": "bullish"
+    }
+  ],
+  "outlook": {
+    "short_term": "El precio en vivo se estabiliza en USD 48.880,29 (+1,14% vs. el precio en vivo de ayer), sin recuperar el nivel psicológico de USD 50.000 pero conteniendo el retroceso de la reapertura dentro del rango semanal, sin romper el piso de USD 46.800-47.000 visto la semana pasada. El Fear & Greed Index siguió bajando a 12 (Extreme Fear, desde 13), en tensión con la tercera sesión seguida de entradas netas en los ETFs -el sentimiento de los traders de opciones/futuros no está convalidando todavía el apetito mostrado por los flujos de ETF.",
+    "medium_term": "La racha de tres sesiones de entradas netas en los ETFs (USD 449,3M desde Nochebuena) es la señal más constructiva de los últimos días, pero debe leerse contra el telón de fondo de que 2026 va camino a cerrar como el primer año de salidas netas de los ETFs de BTC desde su lanzamiento -una racha corta no revierte por sí sola ese balance anual. Sigue pendiente el filing semanal de Strategy (no publicado aún para esta semana) y la cifra definitiva de flujo del 28-dic, que la propia Farside todavía no consolidaba al momento de este reporte.",
+    "long_term": "Sin cambios en las proyecciones de largo plazo citadas en reportes anteriores: Standard Chartered mantiene USD 250.000 para fines de 2030; Glassnode se mantiene 'cautiously bullish' a seis meses. La reacción de Justin Drake a la investigación cuántica de Anthropic -que respalda el camino conservador basado en hashes de Bitcoin y Ethereum, pero aclara que el ataque está lejos de ser práctico (>2^1000 operaciones cuánticas)- reduce algo la urgencia de la narrativa de riesgo cuántico en el corto/mediano plazo, sin eliminarla del horizonte de largo plazo."
+  },
+  "recommendations": [
+    {
+      "title": "Tratar la cifra de flujo de ETF del 28-dic (USD 147,8M) como preliminar",
+      "description": "La tabla en vivo de Farside todavía mostraba un parcial distinto (USD 69,7M, sin el dato de IBIT) al momento de este reporte -confirmar la cifra final en el reporte del día siguiente antes de usarla como referencia definitiva.",
+      "risk_level": "bajo"
+    },
+    {
+      "title": "No anclar expectativas de precio en la 'compra de 1.229 BTC' que circula en buscadores -es de diciembre de 2025",
+      "description": "Varias notas que aparecen en búsquedas recientes sobre compras de Strategy corresponden a la nota del 29-dic-2025 (precio promedio USD 88.568, incompatible con el rango actual), no a esta semana. Verificar siempre la fecha de publicación real de la fuente, no solo la recencia aparente en el resultado de búsqueda.",
+      "risk_level": "bajo"
+    },
+    {
+      "title": "Monitorear si Strategy (MSTR) publica su filing semanal más tarde hoy",
+      "description": "El patrón habitual es un filing los lunes; el de esta semana todavía no aparecía publicado a la hora de este reporte. El último filing confirmado sigue siendo el del 21-dic (~855.000 BTC).",
+      "risk_level": "bajo"
+    }
+  ],
+  "sources": [
+    {
+      "title": "US Spot Bitcoin ETFs See Third Straight Day of Inflows ($147.8M), Dec. 28",
+      "url": "https://en.bloomingbit.io/feed/news/127569"
+    },
+    {
+      "title": "Bitcoin ETF Flow - All Data (US$m) - Farside Investors",
+      "url": "https://farside.co.uk/bitcoin-etf-flow-all-data/"
+    },
+    {
+      "title": "Justin Drake says Anthropic's lattice attack is real, but harvest-now-decrypt-later still needs better constants",
+      "url": "https://cryptobriefing.com/justin-drake-anthropic-lattice-cryptography-hndl/"
+    },
+    {
+      "title": "Anthropic delayed its lattice papers twice as rumors grew, Ethereum's Justin Drake says",
+      "url": "https://unchainedcrypto.com/anthropic-delayed-its-lattice-papers-twice-as-rumors-grew-ethereums-justin-drake-says/"
+    },
+    {
+      "title": "'Back to Orange': Strategy buys another 1,229 bitcoin for about $109 million after brief pause (nota del 29-dic-2025, no de esta semana)",
+      "url": "https://www.theblock.co/news/business/2025-12-29-strategy-buys-1229-bitcoin-109-million-383849"
+    },
+    {
+      "title": "NY judge stays lawsuit seeking ownership of nearly 40,000 bitcoin wallets, sets July hearing on proposed amicus brief",
+      "url": "https://www.theblock.co/news/regulation/2026-06-07-ny-judge-stays-lawsuit-seeking-ownership-of-nearly-40000-bitcoin-wallets-sets-july-hearing-on-proposed-amicus-brief-403910"
+    },
+    {
+      "title": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+      "url": "https://theblock.co/news/markets/2026-12-12-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses-455042"
+    }
+  ],
+  "crypto_extras": {
+    "fear_greed": {
+      "value": 12,
+      "classification": "Extreme Fear",
+      "color": "#d03b3b",
+      "timestamp": "2026-12-29T00:00:00+00:00"
+    },
+    "btc_rainbow": {
+      "image": ".tmp/bitcoin-btc-rainbow.png",
+      "source": "BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)",
+      "source_url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/",
+      "captured_at": "2026-12-29"
+    }
+  }
+}
