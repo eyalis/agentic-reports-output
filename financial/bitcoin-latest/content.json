@@ -1,45 +1,56 @@
 {
   "topic": "Bitcoin (BTC-USD)",
-  "date": "2026-12-31",
-  "generated_at": "31 de diciembre de 2026, 07:09 UTC",
-  "executive_summary": "BTC rompió al alza la consolidación de los últimos días: cotiza en vivo a USD 50.802,12 (07:09 UTC), +1,72% frente al cierre previo de Yahoo, y +4,6% frente al precio en vivo de ayer (USD 48.568,73) -el repunte llevó al precio a tocar hasta USD 51.577 durante la sesión asiática de hoy, el nivel más alto en varios días, aunque Glassnode señala USD 50.000-52.000 como una zona de resistencia pesada en order books. La novedad es clara: el desarrollador de Bitcoin Matt Corallo anunció el miércoles 30-dic (15:41 ET) revisiones a 'Waystone', una de las dos propuestas rivales de actualización de seguridad cuántica para Bitcoin (la otra es 'Hashstone') -el cambio clave es que las firmas secp256k1 estándar de hoy seguirían siendo utilizables dentro del nuevo tipo de output, reduciendo la brecha entre ambas propuestas; sin fecha de activación, los desarrolladores apuntan a fin de enero de 2027 para redactar BIPs de firmas resistentes a cuántica. El rally comenzó ~30 minutos después del anuncio y coincidió con una ola de liquidaciones de posiciones cortas (~USD 32,3M liquidados el miércoles, y ~USD 343M en las 24h hasta hoy, el 83% del total de liquidaciones según CoinGlass) -Bitcoin Magazine es explícito en que la causalidad no está probada ('no hay evidencia directa de que la noticia de los desarrolladores haya iniciado la compra'). El rally ocurrió pese a que la Fed publicó minutas hawkish el mismo miércoles (tasa en 4-4,25%, el mercado espera otro recorte de 25pb en enero). El Fear & Greed Index saltó de 10 a 19 (de 'Extreme Fear' a 'Extreme Fear' todavía, pero el salto más grande en varios días) -consistente con un rally de corto cubierto más que con un cambio de convicción compradora de fondo. Sobre los flujos de ETF (que ayer quedaron sin poder verificarse por contradicciones y error 403 en farside.co.uk): hoy farside.co.uk y sosovalue.com siguen devolviendo 403 en acceso directo, pero una fuente secundaria (crypto.news, citando datos de Farside) reporta para el 30-dic un neto de +USD 53,2M en entradas (Fidelity FBTC +USD 56,7M, BlackRock IBIT -USD 8,7M) -una cifra internamente consistente con el rango de precio actual (sin señales de contaminación de fecha como las de ayer), pero que no pudo corroborarse con una segunda fuente independiente ni se encontró cifra del 29-dic en ninguna fuente, por lo que se trata con cautela como dato de fuente única. No hay filing semanal nuevo de Strategy (sigue el del 21-dic, ~855.000 BTC). Sin desarrollos nuevos en la narrativa cuántica/Anthropic desde la reacción de Justin Drake. En la demanda de Nueva York sobre direcciones abandonadas hay una actualización menor: el 7 de julio los demandantes desistieron voluntariamente contra 44 demandados que movieron fondos, reduciendo el total de direcciones en disputa de 39.069 a 39.025 -sin fallo posterior a la audiencia del 14 de julio.",
+  "date": "2027-01-01",
+  "generated_at": "1 de enero de 2027, 07:10 UTC",
+  "executive_summary": "BTC cotiza en vivo a USD 49.321,05 (07:10 UTC), prácticamente plano (-0,00%) frente al cierre previo de Yahoo -el precio completó un viaje de ida y vuelta: el rally de ayer (impulsado por revisiones a la propuesta cuántica 'Waystone' y liquidaciones de cortos) llegó a tocar USD 51.000-51.692 durante la noche del 30-31 dic, pero se revirtió por completo antes de la apertura estadounidense del 31-dic, cerrando la jornada en USD 49.213,78 según Motley Fool/Nasdaq -confirmando que la zona de USD 50.000-52.000 que Glassnode marcó como resistencia pesada el 30-dic efectivamente contuvo el rally, no lo validó. Motley Fool atribuye la reversión a factores macro: reportes de posibles ataques militares de EE.UU. a Irán que empujaron al petróleo al alza (presión inflacionaria) y rendimientos de bonos del Tesoro en ascenso tras las minutas hawkish de la Fed del 30-dic. Dos correcciones importantes al contraste con el reporte de ayer: primero, la decisión de la Fed del 9 de diciembre fue una **subida** de tasas de 25pb a 4-4,25% (confirmado directamente en la fuente primaria, federalreserve.gov), no el recorte que el reporte de ayer describió de forma imprecisa -el dot plot, según el resumen de Schwab, apunta a al menos dos subidas adicionales en 2027 (mediana 4,6%). Segundo, Strategy sí presentó un Form 8-K el 28 de diciembre (no detectado en el reporte de ayer, que afirmó erróneamente que no había filing nuevo desde el 21-dic): la semana del 21 al 27 de diciembre no hubo compras de BTC -corta la racha de 8 semanas consecutivas de compras-, con las tenencias sin cambios en 855.000 BTC (corroborado por dos fuentes independientes, Benzinga y Forklog). Sobre flujos de ETF: farside.co.uk y sosovalue.com siguen devolviendo error 403 en acceso directo por tercer día consecutivo; una cifra de '-USD 348,1M el 31-dic' que circula en cobertura secundaria (Blockonomi, citada también por CryptoSlate) resultó, al verificar la fuente, corresponder al 31 de diciembre de **2025** (el AUM total y el % de market cap reportados no son compatibles con el precio actual de BTC) -un caso concreto del riesgo de contaminación de fecha que el workflow ya documentaba, y que se descarta explícitamente en vez de citarlo como dato de hoy. El Fear & Greed Index se mantiene sin cambios en 19 ('Extreme Fear') por segundo día consecutivo. Sin desarrollos nuevos en la propuesta cuántica 'Waystone' desde las revisiones del 30-dic de Matt Corallo -los desarrolladores siguen apuntando a fin de enero de 2027 para BIPs concretos. Como novedad de cara adelante: se identificó un calendario de catalizadores para enero 2027 (empleo EE.UU. 8-ene, IPC 13-ene, BoJ 22-ene, decisión de la Fed 27-ene, PIB/PCE 28-ene, vencimiento de opciones de BTC 29-ene) útil para el seguimiento de los próximos reportes.",
   "recent_context": [
     {
-      "heading": "Nuevo: el precio rompe la consolidación semanal tras el anuncio de la propuesta de actualización cuántica 'Waystone' y una ola de liquidaciones de cortos",
-      "body": "El miércoles 30-dic a las 15:41 ET, el desarrollador de Bitcoin Matt Corallo anunció revisiones a 'Waystone', una de las dos propuestas rivales (junto a 'Hashstone') para una futura actualización de seguridad cuántica de Bitcoin. El cambio clave: las firmas secp256k1 estándar de hoy seguirían siendo utilizables dentro del nuevo tipo de output propuesto, acercando a Waystone al diseño de Hashstone. Corallo declaró que 'un cambio de consenso necesita un acuerdo amplio'; los desarrolladores apuntan a fines de enero de 2027 para empezar a redactar BIPs concretos, sin fecha de activación definida. El precio comenzó a subir ~30 minutos después del anuncio, acompañado de una ola de liquidaciones de posiciones cortas (~USD 32,3M el miércoles; ~USD 343M en las 24h hasta hoy, 83% del total de liquidaciones de USD 413M según CoinGlass). Bitcoin Magazine es explícito en que la relación causal entre el anuncio y el rally no está probada ('la causa del salto no fue inmediatamente clara... no hay evidencia directa de que la noticia de los desarrolladores haya iniciado la compra'). El rally ocurrió a pesar de que la Fed publicó minutas hawkish ese mismo día (tasa en 4-4,25%, expectativa de mercado de un recorte adicional de 25pb en enero), lo que refuerza la lectura de que fue impulsado por cobertura de cortos y no por un cambio de narrativa macro. En la madrugada asiática de hoy (31-dic) el precio llegó a subir hasta 5,8-7% intradía, tocando un máximo de USD 51.577-51.635, con un rango de USD 47.900-51.577 y +8,42% en la semana. Glassnode señala a USD 51.000 como resistencia relevante (órdenes de venta pesadas entre USD 50.000-52.000), atribuye el impulso inicial a futuros perpetuos y la posterior absorción del retroceso a compradores spot en Coinbase; el analista Alex Marzell marca USD 57.000/81.000/87.000 como próximos niveles al alza, con el RSI diario subiendo de 46,19 a 54,21.",
-      "sources": ["https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000", "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/"]
+      "heading": "Nuevo: el rally de ayer se revirtió por completo -la resistencia de USD 50.000-52.000 se confirma como tal",
+      "body": "El repunte impulsado por el anuncio de revisiones a 'Waystone' (ver reporte de ayer) llevó el precio hasta un máximo de USD 51.000-51.692 durante la madrugada del 30 al 31 de diciembre. Sin embargo, las ganancias se desvanecieron antes de la apertura del mercado estadounidense del 31-dic: según Motley Fool/Nasdaq, BTC cerró la tarde del 31-dic en USD 49.213,78 (-1,46% en el día), de vuelta por debajo de USD 50.000. El mismo artículo atribuye la reversión a dos factores macro que se impusieron sobre el optimismo cuántico: (1) reportes de posibles ataques militares de EE.UU. a Irán, que presionaron al alza el precio del petróleo y con ello las expectativas de inflación, y (2) un ascenso en los rendimientos de bonos del Tesoro tras las minutas hawkish de la Fed publicadas el mismo 30-dic. Los ETFs spot cerraron la jornada en verde pese a la caída del activo subyacente (IBIT +2,05%, FBTC +1,98%), una divergencia que el artículo no explica en detalle. El precio en vivo de hoy (USD 49.321,05, 07:10 UTC) se ubica prácticamente en el mismo nivel del cierre revertido de ayer -no hay continuación de la caída ni recuperación del rally, solo estabilización tras el round-trip.",
+      "sources": ["https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/"]
     },
     {
-      "heading": "Nuevo (parcial, fuente única): primer dato de flujo de ETF de BTC internamente consistente desde el episodio de contaminación de fecha reportado ayer -pero sin corroborar",
-      "body": "Siguiendo la recomendación del reporte de ayer de no citar cifras de flujo de ETF sin verificarlas, hoy se reintentó el acceso directo a farside.co.uk y sosovalue.com: ambos siguen devolviendo error HTTP 403. Sin embargo, crypto.news (citando datos de Farside) reporta para el 30-dic un flujo neto de +USD 53,2M en entradas a ETFs spot de BTC, con Fidelity FBTC aportando +USD 56,7M y BlackRock IBIT con -USD 8,7M. A diferencia de las cifras de ayer, esta no muestra señales de contaminación de fecha (no menciona precios de BTC incompatibles con el nivel actual). Aun así, no se encontró una segunda fuente independiente que la corrobore, ni tampoco una cifra para el 29-dic en ninguna fuente -se trata como dato de fuente única y se recomienda seguir sin darlo por confirmado hasta poder acceder a Farside o SoSoValue directamente.",
-      "sources": ["https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/"]
+      "heading": "Corrección: la Fed subió tasas el 9-dic (no las recortó) -el reporte de ayer lo describió de forma imprecisa",
+      "body": "Verificado directamente en la fuente primaria (federalreserve.gov): el FOMC decidió el 9 de diciembre de 2026 subir la tasa de referencia en 1/4 de punto porcentual, a un rango de 4 a 4,25% ('The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent'), con voto 12-0. El comunicado oficial no da guía explícita sobre el camino futuro de tasas, pero el resumen de Schwab sobre el 'dot plot' de la misma reunión señala que el Comité espera al menos dos subidas adicionales en 2027, con una mediana proyectada de 4,6%. El reporte de ayer citó la tasa correctamente (4-4,25%) pero describió erróneamente la expectativa de mercado como un 'recorte adicional de 25pb en enero' -la evidencia primaria apunta en la dirección contraria (sesgo hawkish, más subidas, no recortes). Esto es relevante para contextualizar por qué el rally de ayer se revirtió: las minutas hawkish del 30-dic (que refuerzan esta misma postura) fueron uno de los dos factores macro que el análisis de Motley Fool señala como causa de la reversión del precio.",
+      "sources": ["https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm", "https://www.schwab.com/learn/story/fomc-meeting"]
     },
     {
-      "heading": "Sin cambios: Strategy no publicó un filing semanal nuevo",
-      "body": "No se encontró ningún Form 8-K nuevo de Strategy (MSTR) fechado entre el 28 y el 31 de diciembre de 2026. Una fuente especula que 'se esperaría' un filing del 28-dic (cubriendo la semana del 21 al 27) si se mantiene el calendario habitual de publicación de los lunes, pero nada confirma que exista. El último filing confirmado sigue siendo el del 21-dic (~1.500 BTC comprados esa semana a USD 45.551 promedio, total acumulado ~855.000 BTC)."
+      "heading": "Corrección: Strategy sí presentó un 8-K el 28-dic -no detectado en el reporte de ayer- y cortó su racha de compras de 8 semanas",
+      "body": "El reporte de ayer afirmó que no se encontró ningún Form 8-K nuevo de Strategy entre el 28 y 31 de diciembre. Una investigación más profunda de hoy encontró que sí existe: presentado el 28 de diciembre de 2026, cubre la semana del 21 al 27 de diciembre, y muestra que Strategy **no compró BTC** esa semana -corta una racha de 8 semanas consecutivas de compras-, con tenencias totales sin cambios en 855.000 BTC. El dato está corroborado por dos fuentes independientes (Benzinga y Forklog, con cifras idénticas). En la misma semana, la compañía recaudó USD 300M en ventas de acciones, gastó USD 242,6M en recompra de su acción preferente STRC, y sumó el remanente (USD 57,4M) a sus reservas de caja (USD 1,14B en cuenta de efectivo en USD + USD 3,64B reservados para pago de dividendos e intereses de deuda al 27-dic). Ninguna de las dos fuentes reporta una razón explícita de la pausa ni declaraciones de Michael Saylor al respecto -se trata como una pausa táctica no confirmada hasta que se vea el próximo filing semanal.",
+      "sources": ["https://forklog.com/en/strategy-halts-bitcoin-purchases-after-eight-weeks-of-accumulation/"]
     },
     {
-      "heading": "Sin cambios: sin desarrollos nuevos en la narrativa de criptografía cuántica/Anthropic desde la reacción de Justin Drake",
-      "body": "No se encontraron declaraciones nuevas de Justin Drake, Vitalik Buterin u otros investigadores fechadas después del 29-30 de diciembre sobre el paper de criptoanálisis de Anthropic contra retículos estructurados. Se confirmaron con más detalle los hechos ya reportados: Anthropic publicó 4 papers el 30 de noviembre de 2026 (compartidos antes con criptógrafos y el gobierno de EE.UU. el 16 de noviembre); el ataque sigue siendo teórico, requiriendo más de 2^1000 operaciones cuánticas para los parámetros más pequeños -'galáctico' según varios expertos. Drake también coescribió, junto a Babbush, Gidney, Bergamaschi y Boneh (Google Quantum AI), un paper separado con estimaciones de recursos para un ataque cuántico a ECC. Se encontraron afirmaciones contradictorias y sin verificar sobre una supuesta 'revisión de Anthropic a la propuesta de actualización post-cuántica de Bitcoin' -se descartan por no ser confiables."
+      "heading": "Caso de contaminación de fecha detectado y descartado: la cifra de '-USD 348,1M el 31-dic' de flujos de ETF corresponde a 2025, no a 2026",
+      "body": "Siguiendo la recomendación del reporte de ayer de tratar con cautela cualquier cifra de flujo de ETF no verificada en la fuente primaria, hoy se reintentó el acceso directo a farside.co.uk y sosovalue.com: ambos siguen devolviendo error HTTP 403 por tercer día consecutivo. Varias fuentes secundarias (incluyendo un resumen de CryptoSlate) citan una cifra de '-USD 348,1M' para ETFs de BTC el 31 de diciembre. Al rastrear la fuente original de esa cifra (Blockonomi, citando a SoSoValue, con desglose completo por fondo: IBIT -USD 99,05M, ARKB -USD 76,53M, GBTC -USD 69,09M, FBTC -USD 66,58M, etc.), el artículo está fechado el 1 de enero de **2026** y describe el 31 de diciembre de **2025** -no 2026. La pista reveladora: el AUM total reportado (USD 113,29B, 6,47% del market cap de BTC) es incompatible con el precio actual de BTC (~USD 49.300); a ese precio, un AUM de esa magnitud implicaría un market cap total de BTC muy superior al real. Se descarta explícitamente esta cifra como dato de hoy -es el mismo patrón de contaminación de fecha en cobertura agregada de IA que el workflow ya documentaba como riesgo, ahora confirmado en un caso concreto.",
+      "sources": ["https://blockonomi.com/bitcoin-etfs-close-the-year-with-348m-outflow-ibit-and-arkb-dominate-exits/"]
     },
     {
-      "heading": "Actualización menor: demanda de Nueva York sobre direcciones abandonadas -de 39.069 a 39.025 direcciones en disputa",
-      "body": "El 7 de julio los demandantes desistieron voluntariamente la demanda contra 44 demandados que habían movido fondos de sus direcciones, reduciendo el total de direcciones en disputa de 39.069 a 39.025. Un demandado distinto presentó un escrito de comparecencia y una moción de desestimación, alegando control sobre una de las direcciones nombradas. No se encontró cobertura de un fallo posterior a la audiencia del 14 de julio sobre el amicus brief de Digital Chamber -el caso parece genuinamente estancado, no es un vacío de búsqueda."
+      "heading": "Sin cambios: propuesta cuántica 'Waystone' sin desarrollos nuevos desde las revisiones del 30-dic",
+      "body": "No se encontraron anuncios nuevos de Matt Corallo, Pieter Wuille u otros desarrolladores de Bitcoin fechados después del 30-31 de diciembre sobre 'Waystone' o su rival 'Hashstone'. Los desarrolladores siguen apuntando a fines de enero de 2027 para empezar a redactar BIPs concretos de firmas resistentes a cuántica, sin fecha de activación definida -mismo horizonte reportado ayer."
+    },
+    {
+      "heading": "Sin cambios: Fear & Greed Index se mantiene en 19 ('Extreme Fear') por segundo día consecutivo",
+      "body": "Tras el salto de 10 a 19 reportado el 31-dic (el mayor salto de la semana en ese momento), el índice no mostró más movimiento hoy pese al round-trip de precio de ayer -el mercado sigue leyendo el episodio como cobertura de cortos puntual, no como un cambio de convicción compradora de fondo."
+    },
+    {
+      "heading": "Nuevo (de cara adelante): calendario de catalizadores macro/cripto para enero de 2027",
+      "body": "Un análisis publicado el 25-dic por Admiral Markets identifica seis fechas clave para enero de 2027: informe de empleo de EE.UU. (8-ene), IPC de EE.UU. (13-ene), decisión del Banco de Japón (22-ene), decisión de tasas de la Fed (27-ene, 19:00 GMT), PIB del 4T y PCE de diciembre (28-ene) y vencimiento mensual de opciones de BTC (29-ene, 08:00 GMT). El mismo análisis ubica niveles de referencia técnica: resistencia en USD 51.023 (máximo del 9-dic), ~USD 57.100 (media móvil de 50 días) y USD 61.417 (máximo del 1-dic); soporte en ~USD 46.500 (media móvil de 20 días), USD 44.472 (mínimo del 21-dic) y USD 42.478 (mínimo del 16-dic). El propio artículo advierte que estos niveles tienen un margen de error alto.",
+      "sources": ["https://admiralmarkets.com/analytics/traders-blog/bitcoin-january-2027"]
     }
   ],
   "indicators": [
     {
       "name": "Precio BTC-USD (última semana)",
-      "description": "Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo. Los cierres del 29-dic y 30-dic resultaron idénticos en la fuente (Yahoo Finance) -mismo patrón de hueco de dato en activos 24/7 ya documentado en el workflow, que el tool compensa con forward-fill preservando la fecha real. El salto del último punto refleja el rally impulsado por el anuncio de la propuesta 'Waystone' y liquidaciones de cortos (ver resumen ejecutivo).",
+      "description": "Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo. Los cierres del 30-dic y 31-dic resultaron idénticos en la fuente (Yahoo Finance) -el mismo patrón de hueco de dato en activos 24/7 ya documentado en el workflow, que el tool compensa con forward-fill preservando la fecha real. El precio de hoy está prácticamente plano frente al cierre (revertido) de ayer, tras el round-trip del rally de 'Waystone'.",
       "chart_type": "line",
       "data": {
-        "labels": ["25-dic", "26-dic", "27-dic", "28-dic", "29-dic", "30-dic", "31-dic"],
-        "values": [49856.13, 49297.64, 49236.99, 48965.03, 48033.08, 48033.08, 50802.12]
+        "labels": ["26-dic", "27-dic", "28-dic", "29-dic", "30-dic", "31-dic", "01-ene"],
+        "values": [49297.64, 49236.99, 48965.03, 48033.08, 49938.20, 49938.20, 49321.05]
       },
       "unit": "USD",
-      "current_value": "USD 50.802,12",
-      "change": "+1.72",
-      "as_of": "07:09 UTC"
+      "current_value": "USD 49.321,05",
+      "change": "-0.00",
+      "as_of": "07:10 UTC"
     },
     {
       "name": "Fear & Greed Index",
@@ -51,87 +62,76 @@
       },
       "unit": "puntos",
       "current_value": "19 (Extreme Fear)",
-      "change": "+9",
-      "as_of": "07:09 UTC"
+      "change": "+0",
+      "as_of": "07:10 UTC"
     }
   ],
   "expert_opinions": [
     {
-      "expert": "Matt Corallo",
-      "affiliation": "Desarrollador de Bitcoin Core, autor de la propuesta 'Waystone'",
-      "quote": "A consensus change needs broad agreement.",
-      "source_url": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/",
-      "stance": "neutral"
+      "expert": "Darius Dale",
+      "affiliation": "Fundador y CEO de 42 Macro",
+      "quote": "We think that surprising and dramatic easing in 2027 and beyond is still on the table.",
+      "source_url": "https://longbridge.com/news/306324685",
+      "stance": "bullish"
     },
     {
-      "expert": "Glassnode",
-      "affiliation": "Firma de análisis on-chain",
-      "quote": "El impulso inicial del rally navideño fue liderado por futuros perpetuos, mientras los compradores spot en Coinbase absorbieron el retroceso posterior; USD 50.000-52.000 concentra órdenes de venta pesadas y actúa como resistencia relevante.",
-      "source_url": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/",
-      "stance": "neutral"
-    },
-    {
-      "expert": "Justin Drake",
-      "affiliation": "Investigador, Ethereum Foundation",
-      "quote": "Humbling cryptanalytic breakthrough (sobre el paper de Anthropic contra retículos estructurados) -pero los ataques HNDL contra ML-KEM solo se vuelven prácticos si mejoran ciertas constantes, y la historia da motivos para dudar de eso.",
-      "source_url": "https://cryptobriefing.com/justin-drake-anthropic-lattice-cryptography-hndl/",
-      "stance": "neutral"
+      "expert": "Reserva Federal de EE.UU. (FOMC)",
+      "affiliation": "Comunicado oficial de política monetaria, 9 de diciembre de 2026",
+      "quote": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent.",
+      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
+      "stance": "bearish"
     }
   ],
   "outlook": {
-    "short_term": "El precio en vivo se ubica en USD 50.802,12, +4,6% frente al precio en vivo de ayer, tras un rally impulsado por el anuncio de la propuesta de actualización cuántica 'Waystone' y una ola de liquidaciones de cortos (~USD 343M en 24h). Glassnode marca USD 50.000-52.000 como resistencia pesada -el nivel a vigilar en los próximos días es si el precio logra sostenerse por encima de USD 51.000-52.000 (validando el rally) o retrocede hacia el rango de consolidación previo (USD 48.000-49.000). El Fear & Greed Index saltó de 10 a 19 (sigue en 'Extreme Fear', pero el salto más grande de la semana), consistente con una cobertura de cortos más que con un cambio de convicción compradora de fondo.",
-    "medium_term": "Los flujos de ETF siguen sin poder verificarse en la fuente primaria (farside.co.uk y sosovalue.com devuelven 403), aunque por primera vez en varios días apareció una cifra internamente consistente (+USD 53,2M neto el 30-dic, vía crypto.news citando a Farside) sin señales de contaminación de fecha -se trata con cautela por ser de fuente única. El filing semanal de Strategy sigue sin actualizarse desde el 21-dic. Un relevamiento de 6 pronósticos para 2027 (al 27-dic) muestra una dispersión muy amplia: rango USD 25.000-104.000, mediana USD 80.000, promedio ~USD 77.340 -TD Cowen es el más alto (USD 104.038, 11-dic). CoinShares (Outlook 2027, 2-dic) sigue proyectando un 'corredor' de USD 60.000-90.000 durante 2027 hasta que la inflación ceda con claridad.",
-    "long_term": "Standard Chartered recortó su pronóstico a la mitad el 4-dic, de USD 200.000 a un nuevo objetivo de USD 100.000 para fines de 2027 -un horizonte distinto al de USD 250.000 para fines de 2030 citado en reportes anteriores por el mismo banco (ambos pronósticos coexisten, con horizontes diferentes, no necesariamente contradictorios entre sí). Bernstein mantiene un caso base de USD 150.000 para mediados de 2027 (hasta USD 200.000 en un escenario de devaluación monetaria). Galaxy Research proyecta hasta USD 250.000 para fines de 2027 como escenario alto. El camino de 21Shares hacia USD 130.000 a mediados de 2027 (condicionado a que el piso de junio de ~USD 59.000 se sostuviera) ya quedó invalidado -BTC cotizó hasta USD 10.000 por debajo de ese piso el 24-dic. Sin desarrollos nuevos en la narrativa cuántica/Anthropic desde la reacción de Justin Drake, que sigue moderando la urgencia del riesgo cuántico en el corto/mediano plazo."
+    "short_term": "El precio en vivo (USD 49.321,05) está prácticamente plano tras el round-trip completo del rally de ayer: subió hasta USD 51.000-51.692 por la noche y se revirtió a USD 49.213,78 antes de la tarde del 31-dic. Esto confirma, por ahora, que USD 50.000-52.000 sigue siendo resistencia (no la rompió de forma sostenida) y que el piso de consolidación de los últimos días (~USD 48.000-49.900) se mantiene vigente. El Fear & Greed Index sigue en 19 ('Extreme Fear') por segundo día -sin señales de cambio de convicción. Niveles a vigilar en el muy corto plazo (vía Admiral Markets): soporte en ~USD 46.500 (media móvil de 20 días) y USD 44.472 (mínimo del 21-dic); resistencia en USD 51.023 y ~USD 57.100.",
+    "medium_term": "Enero de 2027 trae un calendario macro cargado -empleo de EE.UU. (8-ene), IPC (13-ene), decisión de la Fed (27-ene) y vencimiento de opciones de BTC (29-ene)- tras la subida de tasas del 9-dic a 4-4,25% y minutas hawkish del 30-dic que apuntan a más subidas en 2027 (mediana del dot plot: 4,6%, según Schwab). Esto es un contexto más restrictivo del que el reporte de ayer había descrito. En paralelo, la pausa de Strategy tras 8 semanas de compras consecutivas (855.000 BTC sin cambios desde el 21-dic) es una señal nueva y aún no confirmada como táctica o estructural -el próximo filing semanal (esperado para la semana del 4 de enero) será la primera oportunidad de contrastarla. Los flujos de ETF siguen sin poder verificarse en fuente primaria (farside.co.uk y sosovalue.com, 403 por tercer día); la cifra de '-USD 348,1M el 31-dic' que circula en varias fuentes secundarias se descarta por corresponder a datos de 2025, no de 2026. CoinShares mantiene su proyección de un rango USD 60.000-90.000 para 2027 hasta que la inflación ceda con claridad -sin cambios desde reportes anteriores.",
+    "long_term": "Sin cambios desde el reporte de ayer: Standard Chartered proyecta USD 100.000 para fines de 2027 (recortado desde USD 200.000 el 4-dic); Bernstein mantiene un caso base de USD 150.000 para mediados de 2027; Galaxy Research proyecta hasta USD 250.000 para fines de 2027 como escenario alto. No se encontraron actualizaciones de ninguna de estas tres firmas desde los reportes anteriores. Darius Dale (42 Macro) ofrece una lectura cualitativa bullish adicional: espera que 2027 sea 'un gran año' para Bitcoin, con un piso de mercado formándose en los próximos meses y una eventual flexibilización monetaria 'sorprendente y dramática' -una tesis en tensión directa con la postura hawkish que la propia Fed confirmó el 9-dic. Sin desarrollos nuevos en la narrativa cuántica/Anthropic ni en la propuesta 'Waystone' desde el 30-dic."
   },
   "recommendations": [
     {
-      "title": "Tratar la cifra de +USD 53,2M de entradas netas a ETFs del 30-dic como dato de fuente única, no confirmada",
-      "description": "Aunque es internamente consistente (sin señales de contaminación de fecha como las de ayer), proviene de una sola fuente secundaria (crypto.news citando a Farside) y no pudo corroborarse con SoSoValue ni con acceso directo a farside.co.uk (sigue devolviendo 403). Reintentar el acceso directo en el próximo reporte.",
+      "title": "No citar la cifra de '-USD 348,1M de flujo de ETF el 31-dic' que circula en cobertura secundaria -corresponde a 2025",
+      "description": "Rastreada hasta su fuente original (Blockonomi/SoSoValue), la cifra describe el 31 de diciembre de 2025, no de 2026 (el AUM total reportado es incompatible con el precio actual de BTC). Validar cualquier cifra de flujo de ETF citada por agregadores contra el año exacto de publicación antes de usarla, no solo contra la fecha del día que menciona.",
       "risk_level": "bajo"
     },
     {
-      "title": "Monitorear si el rally post-anuncio de 'Waystone' se sostiene sobre la resistencia de USD 50.000-52.000 o revierte",
-      "description": "Bitcoin Magazine es explícito en que la relación causal entre el anuncio de la propuesta de actualización cuántica y el rally de precio no está probada -el movimiento coincide con una ola de liquidaciones de cortos (~USD 343M en 24h) más que con evidencia directa de compra fundamentada en la noticia. Glassnode ubica USD 50.000-52.000 como zona de resistencia pesada.",
+      "title": "Monitorear el próximo filing semanal de Strategy (esperado la semana del 4 de enero) para ver si la pausa de compras se mantiene",
+      "description": "La pausa reportada hoy (semana del 21-27 dic, 855.000 BTC sin cambios) corta una racha de 8 semanas consecutivas de compras, pero ninguna de las dos fuentes que la corroboran da una razón explícita. Sin el próximo dato, no se puede distinguir entre una pausa táctica (ej. periodo de blackout por una colocación de acciones, un patrón visto en pausas anteriores de la compañía) y un cambio de apetito.",
       "risk_level": "medio"
     },
     {
-      "title": "Evitar citar un único pronóstico de precio para 2027 sin mencionar la dispersión",
-      "description": "Un relevamiento reciente de 6 pronósticos de analistas e instituciones para 2027 muestra un rango de USD 25.000 a USD 104.000 (mediana USD 80.000) -citar un solo número (ej. el de Standard Chartered o TD Cowen) sin ese contexto puede dar una falsa sensación de consenso donde no lo hay.",
-      "risk_level": "alto"
+      "title": "Distinguir la subida de tasas del 9-dic (confirmada en fuente primaria) de cualquier expectativa de recorte futuro",
+      "description": "El reporte de ayer describió de forma imprecisa la postura de la Fed como una expectativa de recorte. La fuente primaria (federalreserve.gov) confirma una subida de 25pb a 4-4,25% el 9-dic, con guía (vía resumen de Schwab del dot plot) hacia más subidas en 2027, no recortes -salvo que se trate de una tesis de analista específica (ej. Darius Dale), que debe presentarse como tal y no como consenso.",
+      "risk_level": "bajo"
     }
   ],
   "sources": [
     {
-      "title": "Bitcoin Price Roars Toward $50,000 (anuncio de Waystone, liquidaciones de cortos, 30-31 dic)",
-      "url": "https://bitcoinmagazine.com/markets/bitcoin-price-roars-toward-50000"
+      "title": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000 (Motley Fool/Nasdaq)",
+      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/"
     },
     {
-      "title": "Bitcoin price rally: quantum upgrade proposal and short liquidations (detalle de Waystone, Glassnode, flujo de ETF del 30-dic)",
-      "url": "https://crypto.news/bitcoin-price-rally-quantum-upgrade-short-liquidations/"
+      "title": "Federal Reserve press release, December 9, 2026 (subida de tasas a 4-4,25%)",
+      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
     },
     {
-      "title": "Justin Drake on Anthropic's lattice cryptography breakthrough and HNDL risk",
-      "url": "https://cryptobriefing.com/justin-drake-anthropic-lattice-cryptography-hndl/"
+      "title": "FOMC Meeting summary and dot plot reading (Schwab)",
+      "url": "https://www.schwab.com/learn/story/fomc-meeting"
     },
     {
-      "title": "Bitcoin forecasts for 2027 diverge, with median year-end target at $80,000",
-      "url": "https://news.ssbcrack.com/bitcoin-forecasts-for-2027-diverge-with-median-year-end-target-at-80000/"
+      "title": "Strategy Halts Bitcoin Purchases After Eight Weeks of Accumulation (Forklog, filing del 28-dic)",
+      "url": "https://forklog.com/en/strategy-halts-bitcoin-purchases-after-eight-weeks-of-accumulation/"
     },
     {
-      "title": "Standard Chartered halves bitcoin price targets through 2030 on AI and quantum risks",
-      "url": "https://theblock.co/news/markets/2026-12-04-standard-chartered-bitcoin-price-targets-revised-ai-quantum-risks-450663"
+      "title": "Bitcoin ETFs Close the Year With $348M Outflow (Blockonomi/SoSoValue) -identificado como dato del 31-dic-2025, no 2026",
+      "url": "https://blockonomi.com/bitcoin-etfs-close-the-year-with-348m-outflow-ibit-and-arkb-dominate-exits/"
     },
     {
-      "title": "Bitcoin could trade between $60,000 and $90,000 in 2027, CoinShares says, as analysts flag recovery hurdles",
-      "url": "https://theblock.co/news/markets/2026-12-02-bitcoin-could-trade-between-60000-and-90000-in-2027-coinshares-says-as-analysts-flag-recovery-hurdles-449016"
+      "title": "Bitcoin in January 2027: 6 Dates That Could Shake BTC (Admiral Markets)",
+      "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-january-2027"
     },
     {
-      "title": "NY judge stays lawsuit seeking ownership of nearly 40,000 bitcoin wallets, sets July hearing on proposed amicus brief",
-      "url": "https://www.theblock.co/news/regulation/2026-06-07-ny-judge-stays-lawsuit-seeking-ownership-of-nearly-40000-bitcoin-wallets-sets-july-hearing-on-proposed-amicus-brief-403910"
-    },
-    {
-      "title": "Strategy buys 1,500 BTC for $68.3 million at $45,551 average (filing del 21-dic-2026, último confirmado)",
-      "url": "https://cryptobriefing.com/strategy-buys-1500-btc-68-million/"
+      "title": "Bitcoin Poised For 'Great' 2027 as Fed Eyes Aggressive Rate Cuts, Expert Says (Darius Dale, 42 Macro, vía Longbridge/Benzinga)",
+      "url": "https://longbridge.com/news/306324685"
     }
   ],
   "crypto_extras": {
@@ -139,13 +139,13 @@
       "value": 19,
       "classification": "Extreme Fear",
       "color": "#d03b3b",
-      "timestamp": "2026-12-31T00:00:00+00:00"
+      "timestamp": "2027-01-01T00:00:00+00:00"
     },
     "btc_rainbow": {
       "image": ".tmp/bitcoin-btc-rainbow.png",
       "source": "BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)",
       "source_url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/",
-      "captured_at": "2026-12-31"
+      "captured_at": "2027-01-01"
     }
   }
 }

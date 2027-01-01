@@ -1,0 +1,692 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bitcoin (BTC-USD) — Reporte Yirafa Labs</title>
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<style>
+  @font-face {
+    font-family: 'Bricolage Grotesque';
+    font-style: normal;
+    font-weight: 300 800;
+    src: url('assets/fonts/BricolageGrotesque-latin.woff2') format('woff2');
+  }
+
+  :root {
+    --bg: #F7F7FB;
+    --surface: #FFFFFF;
+    --surface-muted: #F0F0F8;
+    --ink: #0F0F1E;
+    --ink-muted: #68687F;
+    --ink-soft: #ABABBE;
+    --accent: #C87E28;
+    --accent-hover: #A86820;
+    --accent-soft: #F6ECD8;
+    --border: #DCDCE8;
+    --border-strong: #C4C4D8;
+    --font-display: 'Bricolage Grotesque', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --font-body: Georgia, 'Iowan Old Style', 'Times New Roman', serif;
+    --max-w: 760px;
+    --radius: 14px;
+
+    --series-1: #C87E28;
+    --series-2: #2a78d6;
+    --series-3: #1baf7a;
+    --series-4: #8f5cd1;
+    --series-5: #c0392b;
+
+    --good: #0ca30c;
+    --warning: #fab219;
+    --serious: #ec835a;
+    --critical: #d03b3b;
+  }
+
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--ink);
+    font-family: var(--font-body);
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  .page { max-width: var(--max-w); margin: 0 auto; padding: 0 1.5rem 4rem; }
+
+  header.masthead {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 2rem 1.5rem; max-width: var(--max-w); margin: 0 auto;
+    border-bottom: 1px solid var(--border);
+  }
+  .brand { display: flex; align-items: center; gap: 0.6rem; font-family: var(--font-display); }
+  .brand-icon {
+    width: 28px; height: 28px; border-radius: 8px; background: var(--accent);
+    color: var(--ink); font-weight: 800; font-size: 0.95rem;
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .brand-word { font-weight: 700; letter-spacing: -0.01em; font-size: 0.95rem; }
+  .report-date { color: var(--ink-muted); font-size: 0.82rem; font-family: var(--font-display); text-align: right; }
+  .report-updated { font-size: 0.72rem; color: var(--ink-soft); margin-top: 0.15rem; }
+
+  .live-tag {
+    display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.7rem; font-weight: 700;
+    color: var(--good); background: #e8f7e8; padding: 0.1rem 0.5rem; border-radius: 999px; margin-top: 0.35rem;
+  }
+  .live-tag::before {
+    content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--good); flex-shrink: 0;
+  }
+
+  .hero { padding: 2.5rem 0 0.5rem; }
+  .eyebrow {
+    font-family: var(--font-display);
+    text-transform: uppercase; letter-spacing: 0.06em; font-size: 0.7rem;
+    font-weight: 700; color: var(--accent-hover); margin: 0 0 0.6rem;
+  }
+  h1.title {
+    font-family: var(--font-display); font-size: clamp(1.5rem, 3vw, 1.9rem);
+    font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; margin: 0 0 0.9rem;
+  }
+  .summary-lead { font-size: 1.05rem; line-height: 1.6; color: var(--ink-muted); max-width: 62ch; }
+
+  section { margin-top: 2.5rem; }
+  h2.section-title {
+    font-family: var(--font-display);
+    font-size: 1.05rem; font-weight: 700; letter-spacing: -0.01em; margin: 0 0 1.1rem;
+    display: flex; align-items: center; gap: 0.55rem;
+  }
+  h2.section-title::before {
+    content: ''; width: 7px; height: 7px; border-radius: 2px; background: var(--accent); flex-shrink: 0;
+  }
+
+  .card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 1.5rem;
+  }
+  .card + .card { margin-top: 1rem; }
+
+  .toc { margin-top: 1.75rem; padding: 1.25rem 1.5rem; }
+  .toc-title {
+    font-size: 0.7rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--ink-muted); margin-bottom: 0.75rem;
+  }
+  .toc-list { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 1.5rem; }
+  .toc-list li { break-inside: avoid; margin-bottom: 0.55rem; }
+  .toc-list a {
+    display: flex; align-items: baseline; gap: 0.5rem; color: var(--ink); font-size: 0.9rem;
+    font-weight: 600; text-decoration: none;
+  }
+  .toc-list a:hover { color: var(--accent-hover); }
+  .toc-num { color: var(--accent-hover); font-weight: 700; flex-shrink: 0; }
+  @media (max-width: 480px) { .toc-list { columns: 1; } }
+
+  .context-grid { display: grid; gap: 1rem; }
+  .context-card h3 { margin: 0 0 0.4rem; font-size: 1rem; font-weight: 700; }
+  .context-card p { margin: 0; color: var(--ink-muted); }
+
+  .indicator-card { margin-bottom: 1.25rem; }
+  .indicator-head {
+    display: flex; align-items: flex-start; justify-content: space-between; gap: 1rem; flex-wrap: wrap;
+  }
+  .indicator-name { font-weight: 700; font-size: 1.05rem; }
+  .indicator-desc { color: var(--ink-muted); font-size: 0.92rem; margin-top: 0.25rem; max-width: 52ch; }
+  .indicator-value { text-align: right; }
+  .indicator-current { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.02em; }
+  .indicator-unit { font-size: 0.8rem; color: var(--ink-muted); }
+  .change-pill {
+    display: inline-block; margin-top: 0.25rem; padding: 0.15rem 0.55rem; border-radius: 999px;
+    font-size: 0.78rem; font-weight: 700;
+  }
+  .change-pill.up { background: #e8f7e8; color: var(--good); }
+  .change-pill.down { background: #fdeceb; color: var(--critical); }
+  .change-pill.flat { background: var(--surface-muted); color: var(--ink-muted); }
+
+  .chart-wrap { position: relative; height: 220px; margin-top: 1.25rem; }
+  .gauge-wrap { position: relative; height: 180px; margin-top: 1.25rem; display: flex; align-items: center; justify-content: center; }
+  .gauge-center { position: absolute; text-align: center; top: 58%; transform: translateY(-50%); }
+  .gauge-center .val { font-size: 1.6rem; font-weight: 800; }
+  .gauge-center .unit { font-size: 0.78rem; color: var(--ink-muted); }
+
+  details.disclosure { margin-top: 0.9rem; border-top: 1px dashed var(--border); padding-top: 0.75rem; }
+  details.disclosure summary {
+    cursor: pointer; font-size: 0.85rem; font-weight: 700; color: var(--accent-hover);
+    list-style: none; display: flex; align-items: center; gap: 0.35rem; user-select: none;
+  }
+  details.disclosure summary::-webkit-details-marker { display: none; }
+  details.disclosure summary::marker { content: ''; display: none; }
+  details.disclosure summary::before { content: '▸'; font-size: 0.7rem; transition: transform 0.15s var(--ease, ease); }
+  details.disclosure[open] summary::before { transform: rotate(90deg); }
+  details.disclosure .disclosure-body { padding-top: 0.6rem; }
+
+  table.data-table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  table.data-table th, table.data-table td {
+    text-align: left; padding: 0.4rem 0.6rem; border-bottom: 1px solid var(--border);
+  }
+  table.data-table th { color: var(--ink-muted); font-weight: 600; }
+
+  .expert-card summary { display: block; }
+  .expert-card summary::before { display: none; }
+  .expert-head { display: flex; align-items: center; justify-content: space-between; gap: 1rem; flex-wrap: wrap; }
+  .expert-id { font-weight: 700; }
+  .expert-affil { color: var(--ink-muted); font-size: 0.85rem; }
+  .stance-pill {
+    padding: 0.15rem 0.6rem; border-radius: 999px; font-size: 0.75rem; font-weight: 700; white-space: nowrap;
+  }
+  .stance-pill.bullish { background: #e8f7e8; color: var(--good); }
+  .stance-pill.bearish { background: #fdeceb; color: var(--critical); }
+  .stance-pill.neutral { background: var(--surface-muted); color: var(--ink-muted); }
+  blockquote.quote {
+    margin: 0.75rem 0 0; padding-left: 1rem; border-left: 3px solid var(--accent-soft);
+    color: var(--ink); font-style: italic;
+  }
+  .source-link { font-size: 0.82rem; margin-top: 0.5rem; display: inline-block; }
+  .source-link a { color: var(--accent-hover); }
+
+  .outlook-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; }
+  .outlook-card h3 {
+    margin: 0 0 0.5rem; font-size: 0.78rem; text-transform: uppercase; letter-spacing: 0.06em;
+    color: var(--accent-hover); font-weight: 700;
+  }
+  .outlook-card p { margin: 0; color: var(--ink); font-size: 0.94rem; }
+
+  .rec-card { display: flex; gap: 1rem; align-items: flex-start; }
+  .risk-pill { padding: 0.15rem 0.6rem; border-radius: 999px; font-size: 0.72rem; font-weight: 700; flex-shrink: 0; }
+  .risk-pill.bajo { background: #e8f7e8; color: var(--good); }
+  .risk-pill.medio { background: #fff4e0; color: #9a6a00; }
+  .risk-pill.alto { background: #fdeceb; color: var(--critical); }
+  .rec-title { font-weight: 700; margin-bottom: 0.2rem; }
+  .rec-desc { color: var(--ink-muted); font-size: 0.92rem; margin: 0; }
+
+  .sources-list { list-style: none; padding: 0; margin: 0; }
+  .sources-list li { padding: 0.5rem 0; border-bottom: 1px solid var(--border); font-size: 0.88rem; }
+  .sources-list a { color: var(--accent-hover); }
+
+  footer.brand-footer {
+    margin-top: 4rem; padding: 2rem 0; border-top: 1px solid var(--border);
+    color: var(--ink-soft); font-size: 0.8rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.5rem;
+  }
+
+  a { color: var(--accent-hover); }
+
+  /* UI chrome, labels and figures stay in the brand display font;
+     everything else (running prose) uses --font-body for readability. */
+  .context-card h3,
+  .indicator-name,
+  .indicator-current,
+  .indicator-unit,
+  .change-pill,
+  .gauge-center,
+  .expert-id,
+  .stance-pill,
+  .outlook-card h3,
+  .rec-title,
+  .risk-pill,
+  table.data-table th,
+  table.data-table td,
+  details.disclosure summary,
+  .toc-title,
+  .toc-list,
+  footer.brand-footer {
+    font-family: var(--font-display);
+  }
+
+  @media (max-width: 640px) {
+    .outlook-grid { grid-template-columns: 1fr; }
+  }
+
+  @media print {
+    body { background: #fff; }
+    .page, header.masthead { max-width: 100%; }
+    section { margin-top: 2rem; break-inside: avoid-page; }
+    .card, .indicator-card, .expert-card { break-inside: avoid-page; }
+    details.disclosure:not([open]) > .disclosure-body { display: block !important; }
+    details.disclosure summary::before { display: none; }
+    details.disclosure summary { cursor: default; color: var(--ink); }
+    a { color: var(--ink); text-decoration: underline; }
+  }
+</style>
+</head>
+<body>
+<header class="masthead">
+  <div class="brand">
+    <div class="brand-icon">Y</div>
+    <div class="brand-word">Yirafa Labs</div>
+  </div>
+  <div class="report-date">
+    2027-01-01
+    <div class="report-updated">Datos actualizados: 1 de enero de 2027, 07:10 UTC</div>
+  </div>
+</header>
+
+<div class="page">
+  <div class="hero">
+    <p class="eyebrow">Reporte financiero</p>
+    <h1 class="title">Bitcoin (BTC-USD)</h1>
+    <p class="summary-lead">BTC cotiza en vivo a USD 49.321,05 (07:10 UTC), prácticamente plano (-0,00%) frente al cierre previo de Yahoo -el precio completó un viaje de ida y vuelta: el rally de ayer (impulsado por revisiones a la propuesta cuántica 'Waystone' y liquidaciones de cortos) llegó a tocar USD 51.000-51.692 durante la noche del 30-31 dic, pero se revirtió por completo antes de la apertura estadounidense del 31-dic, cerrando la jornada en USD 49.213,78 según Motley Fool/Nasdaq -confirmando que la zona de USD 50.000-52.000 que Glassnode marcó como resistencia pesada el 30-dic efectivamente contuvo el rally, no lo validó. Motley Fool atribuye la reversión a factores macro: reportes de posibles ataques militares de EE.UU. a Irán que empujaron al petróleo al alza (presión inflacionaria) y rendimientos de bonos del Tesoro en ascenso tras las minutas hawkish de la Fed del 30-dic. Dos correcciones importantes al contraste con el reporte de ayer: primero, la decisión de la Fed del 9 de diciembre fue una **subida** de tasas de 25pb a 4-4,25% (confirmado directamente en la fuente primaria, federalreserve.gov), no el recorte que el reporte de ayer describió de forma imprecisa -el dot plot, según el resumen de Schwab, apunta a al menos dos subidas adicionales en 2027 (mediana 4,6%). Segundo, Strategy sí presentó un Form 8-K el 28 de diciembre (no detectado en el reporte de ayer, que afirmó erróneamente que no había filing nuevo desde el 21-dic): la semana del 21 al 27 de diciembre no hubo compras de BTC -corta la racha de 8 semanas consecutivas de compras-, con las tenencias sin cambios en 855.000 BTC (corroborado por dos fuentes independientes, Benzinga y Forklog). Sobre flujos de ETF: farside.co.uk y sosovalue.com siguen devolviendo error 403 en acceso directo por tercer día consecutivo; una cifra de '-USD 348,1M el 31-dic' que circula en cobertura secundaria (Blockonomi, citada también por CryptoSlate) resultó, al verificar la fuente, corresponder al 31 de diciembre de **2025** (el AUM total y el % de market cap reportados no son compatibles con el precio actual de BTC) -un caso concreto del riesgo de contaminación de fecha que el workflow ya documentaba, y que se descarta explícitamente en vez de citarlo como dato de hoy. El Fear & Greed Index se mantiene sin cambios en 19 ('Extreme Fear') por segundo día consecutivo. Sin desarrollos nuevos en la propuesta cuántica 'Waystone' desde las revisiones del 30-dic de Matt Corallo -los desarrolladores siguen apuntando a fin de enero de 2027 para BIPs concretos. Como novedad de cara adelante: se identificó un calendario de catalizadores para enero 2027 (empleo EE.UU. 8-ene, IPC 13-ene, BoJ 22-ene, decisión de la Fed 27-ene, PIB/PCE 28-ene, vencimiento de opciones de BTC 29-ene) útil para el seguimiento de los próximos reportes.</p>
+  </div>
+
+  
+  <nav class="card toc" aria-label="Índice del reporte">
+    <div class="toc-title">Índice</div>
+    <ol class="toc-list">
+      
+        <li><a href="#contexto"><span class="toc-num">1</span>Qué ha pasado en las últimas semanas</a></li>
+      
+        <li><a href="#indicadores"><span class="toc-num">2</span>Indicadores clave</a></li>
+      
+        <li><a href="#cripto-sentimiento"><span class="toc-num">3</span>Indicadores de sentimiento cripto</a></li>
+      
+        <li><a href="#expertos"><span class="toc-num">4</span>Opiniones de expertos</a></li>
+      
+        <li><a href="#previsiones"><span class="toc-num">5</span>Previsiones</a></li>
+      
+        <li><a href="#recomendaciones"><span class="toc-num">6</span>Recomendaciones y estrategias</a></li>
+      
+        <li><a href="#fuentes"><span class="toc-num">7</span>Fuentes</a></li>
+      
+    </ol>
+  </nav>
+
+  
+  <section id="contexto">
+    <h2 class="section-title">Qué ha pasado en las últimas semanas</h2>
+    <div class="context-grid">
+      
+      <div class="card context-card">
+        <h3>Nuevo: el rally de ayer se revirtió por completo -la resistencia de USD 50.000-52.000 se confirma como tal</h3>
+        <p>El repunte impulsado por el anuncio de revisiones a 'Waystone' (ver reporte de ayer) llevó el precio hasta un máximo de USD 51.000-51.692 durante la madrugada del 30 al 31 de diciembre. Sin embargo, las ganancias se desvanecieron antes de la apertura del mercado estadounidense del 31-dic: según Motley Fool/Nasdaq, BTC cerró la tarde del 31-dic en USD 49.213,78 (-1,46% en el día), de vuelta por debajo de USD 50.000. El mismo artículo atribuye la reversión a dos factores macro que se impusieron sobre el optimismo cuántico: (1) reportes de posibles ataques militares de EE.UU. a Irán, que presionaron al alza el precio del petróleo y con ello las expectativas de inflación, y (2) un ascenso en los rendimientos de bonos del Tesoro tras las minutas hawkish de la Fed publicadas el mismo 30-dic. Los ETFs spot cerraron la jornada en verde pese a la caída del activo subyacente (IBIT +2,05%, FBTC +1,98%), una divergencia que el artículo no explica en detalle. El precio en vivo de hoy (USD 49.321,05, 07:10 UTC) se ubica prácticamente en el mismo nivel del cierre revertido de ayer -no hay continuación de la caída ni recuperación del rally, solo estabilización tras el round-trip.</p>
+      </div>
+      
+      <div class="card context-card">
+        <h3>Corrección: la Fed subió tasas el 9-dic (no las recortó) -el reporte de ayer lo describió de forma imprecisa</h3>
+        <p>Verificado directamente en la fuente primaria (federalreserve.gov): el FOMC decidió el 9 de diciembre de 2026 subir la tasa de referencia en 1/4 de punto porcentual, a un rango de 4 a 4,25% ('The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent'), con voto 12-0. El comunicado oficial no da guía explícita sobre el camino futuro de tasas, pero el resumen de Schwab sobre el 'dot plot' de la misma reunión señala que el Comité espera al menos dos subidas adicionales en 2027, con una mediana proyectada de 4,6%. El reporte de ayer citó la tasa correctamente (4-4,25%) pero describió erróneamente la expectativa de mercado como un 'recorte adicional de 25pb en enero' -la evidencia primaria apunta en la dirección contraria (sesgo hawkish, más subidas, no recortes). Esto es relevante para contextualizar por qué el rally de ayer se revirtió: las minutas hawkish del 30-dic (que refuerzan esta misma postura) fueron uno de los dos factores macro que el análisis de Motley Fool señala como causa de la reversión del precio.</p>
+      </div>
+      
+      <div class="card context-card">
+        <h3>Corrección: Strategy sí presentó un 8-K el 28-dic -no detectado en el reporte de ayer- y cortó su racha de compras de 8 semanas</h3>
+        <p>El reporte de ayer afirmó que no se encontró ningún Form 8-K nuevo de Strategy entre el 28 y 31 de diciembre. Una investigación más profunda de hoy encontró que sí existe: presentado el 28 de diciembre de 2026, cubre la semana del 21 al 27 de diciembre, y muestra que Strategy **no compró BTC** esa semana -corta una racha de 8 semanas consecutivas de compras-, con tenencias totales sin cambios en 855.000 BTC. El dato está corroborado por dos fuentes independientes (Benzinga y Forklog, con cifras idénticas). En la misma semana, la compañía recaudó USD 300M en ventas de acciones, gastó USD 242,6M en recompra de su acción preferente STRC, y sumó el remanente (USD 57,4M) a sus reservas de caja (USD 1,14B en cuenta de efectivo en USD + USD 3,64B reservados para pago de dividendos e intereses de deuda al 27-dic). Ninguna de las dos fuentes reporta una razón explícita de la pausa ni declaraciones de Michael Saylor al respecto -se trata como una pausa táctica no confirmada hasta que se vea el próximo filing semanal.</p>
+      </div>
+      
+      <div class="card context-card">
+        <h3>Caso de contaminación de fecha detectado y descartado: la cifra de '-USD 348,1M el 31-dic' de flujos de ETF corresponde a 2025, no a 2026</h3>
+        <p>Siguiendo la recomendación del reporte de ayer de tratar con cautela cualquier cifra de flujo de ETF no verificada en la fuente primaria, hoy se reintentó el acceso directo a farside.co.uk y sosovalue.com: ambos siguen devolviendo error HTTP 403 por tercer día consecutivo. Varias fuentes secundarias (incluyendo un resumen de CryptoSlate) citan una cifra de '-USD 348,1M' para ETFs de BTC el 31 de diciembre. Al rastrear la fuente original de esa cifra (Blockonomi, citando a SoSoValue, con desglose completo por fondo: IBIT -USD 99,05M, ARKB -USD 76,53M, GBTC -USD 69,09M, FBTC -USD 66,58M, etc.), el artículo está fechado el 1 de enero de **2026** y describe el 31 de diciembre de **2025** -no 2026. La pista reveladora: el AUM total reportado (USD 113,29B, 6,47% del market cap de BTC) es incompatible con el precio actual de BTC (~USD 49.300); a ese precio, un AUM de esa magnitud implicaría un market cap total de BTC muy superior al real. Se descarta explícitamente esta cifra como dato de hoy -es el mismo patrón de contaminación de fecha en cobertura agregada de IA que el workflow ya documentaba como riesgo, ahora confirmado en un caso concreto.</p>
+      </div>
+      
+      <div class="card context-card">
+        <h3>Sin cambios: propuesta cuántica 'Waystone' sin desarrollos nuevos desde las revisiones del 30-dic</h3>
+        <p>No se encontraron anuncios nuevos de Matt Corallo, Pieter Wuille u otros desarrolladores de Bitcoin fechados después del 30-31 de diciembre sobre 'Waystone' o su rival 'Hashstone'. Los desarrolladores siguen apuntando a fines de enero de 2027 para empezar a redactar BIPs concretos de firmas resistentes a cuántica, sin fecha de activación definida -mismo horizonte reportado ayer.</p>
+      </div>
+      
+      <div class="card context-card">
+        <h3>Sin cambios: Fear & Greed Index se mantiene en 19 ('Extreme Fear') por segundo día consecutivo</h3>
+        <p>Tras el salto de 10 a 19 reportado el 31-dic (el mayor salto de la semana en ese momento), el índice no mostró más movimiento hoy pese al round-trip de precio de ayer -el mercado sigue leyendo el episodio como cobertura de cortos puntual, no como un cambio de convicción compradora de fondo.</p>
+      </div>
+      
+      <div class="card context-card">
+        <h3>Nuevo (de cara adelante): calendario de catalizadores macro/cripto para enero de 2027</h3>
+        <p>Un análisis publicado el 25-dic por Admiral Markets identifica seis fechas clave para enero de 2027: informe de empleo de EE.UU. (8-ene), IPC de EE.UU. (13-ene), decisión del Banco de Japón (22-ene), decisión de tasas de la Fed (27-ene, 19:00 GMT), PIB del 4T y PCE de diciembre (28-ene) y vencimiento mensual de opciones de BTC (29-ene, 08:00 GMT). El mismo análisis ubica niveles de referencia técnica: resistencia en USD 51.023 (máximo del 9-dic), ~USD 57.100 (media móvil de 50 días) y USD 61.417 (máximo del 1-dic); soporte en ~USD 46.500 (media móvil de 20 días), USD 44.472 (mínimo del 21-dic) y USD 42.478 (mínimo del 16-dic). El propio artículo advierte que estos niveles tienen un margen de error alto.</p>
+      </div>
+      
+    </div>
+  </section>
+  
+
+  
+  <section id="indicadores">
+    <h2 class="section-title">Indicadores clave</h2>
+    
+    <div class="card indicator-card">
+      <div class="indicator-head">
+        <div>
+          <div class="indicator-name">Precio BTC-USD (última semana)</div>
+          <div class="indicator-desc">Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo. Los cierres del 30-dic y 31-dic resultaron idénticos en la fuente (Yahoo Finance) -el mismo patrón de hueco de dato en activos 24/7 ya documentado en el workflow, que el tool compensa con forward-fill preservando la fecha real. El precio de hoy está prácticamente plano frente al cierre (revertido) de ayer, tras el round-trip del rally de 'Waystone'.</div>
+          <div class="live-tag">En vivo · 07:10 UTC</div>
+        </div>
+        
+        <div class="indicator-value">
+          <div class="indicator-current">USD 49.321,05 <span class="indicator-unit">USD</span></div>
+          
+          <span class="change-pill down">-0.00</span>
+          
+        </div>
+        
+      </div>
+
+      
+        
+        <div class="chart-wrap">
+          <canvas id="chart-0"></canvas>
+        </div>
+        
+        <details class="disclosure">
+          <summary>Ver datos en tabla</summary>
+          <div class="disclosure-body">
+            <table class="data-table">
+              <thead><tr><th>Periodo</th><th>Valor</th></tr></thead>
+              <tbody>
+                
+                <tr><td>26-dic</td><td>49297.64</td></tr>
+                
+                <tr><td>27-dic</td><td>49236.99</td></tr>
+                
+                <tr><td>28-dic</td><td>48965.03</td></tr>
+                
+                <tr><td>29-dic</td><td>48033.08</td></tr>
+                
+                <tr><td>30-dic</td><td>49938.2</td></tr>
+                
+                <tr><td>31-dic</td><td>49938.2</td></tr>
+                
+                <tr><td>01-ene</td><td>49321.05</td></tr>
+                
+              </tbody>
+            </table>
+          </div>
+        </details>
+      
+    </div>
+    
+    <div class="card indicator-card">
+      <div class="indicator-head">
+        <div>
+          <div class="indicator-name">Fear & Greed Index</div>
+          <div class="indicator-desc">Índice de sentimiento del mercado cripto (alternative.me), 0 = miedo extremo, 100 = codicia extrema.</div>
+          <div class="live-tag">En vivo · 07:10 UTC</div>
+        </div>
+        
+        <div class="indicator-value">
+          <div class="indicator-current">19 (Extreme Fear) <span class="indicator-unit">puntos</span></div>
+          
+          <span class="change-pill up">+0</span>
+          
+        </div>
+        
+      </div>
+
+      
+        
+        <div class="gauge-wrap">
+          <canvas id="chart-1" width="320" height="180"></canvas>
+          <div class="gauge-center">
+            <div class="val">19 (Extreme Fear)</div>
+            <div class="unit">puntos</div>
+          </div>
+        </div>
+        
+        <details class="disclosure">
+          <summary>Ver datos en tabla</summary>
+          <div class="disclosure-body">
+            <table class="data-table">
+              <thead><tr><th>Periodo</th><th>Valor</th></tr></thead>
+              <tbody>
+                
+                <tr><td>Fear & Greed</td><td>19</td></tr>
+                
+              </tbody>
+            </table>
+          </div>
+        </details>
+      
+    </div>
+    
+  </section>
+  
+
+  
+  <section id="cripto-sentimiento">
+    <h2 class="section-title">Indicadores de sentimiento cripto</h2>
+    <div class="context-grid">
+      
+      <div class="card indicator-card">
+        <div class="indicator-head">
+          <div>
+            <div class="indicator-name">Fear &amp; Greed Index</div>
+            <div class="indicator-desc">Índice de sentimiento de mercado cripto (0 = miedo extremo, 100 = codicia extrema). Fuente: alternative.me</div>
+          </div>
+          <div class="indicator-value">
+            <div class="indicator-current">19</div>
+          </div>
+        </div>
+        <div class="gauge-wrap">
+          <canvas id="chart-feargreed" width="320" height="180"></canvas>
+          <div class="gauge-center">
+            <div class="val">19</div>
+            <div class="unit">Extreme Fear</div>
+          </div>
+        </div>
+      </div>
+      
+
+      
+      <div class="card indicator-card">
+        <div class="indicator-name">Bitcoin Rainbow Chart</div>
+        <div class="indicator-desc">Bandas de regresión logarítmica sobre el precio histórico de BTC — la referencia más citada de este tipo de gráfico.</div>
+        <img src="assets/btc-rainbow.png" alt="Bitcoin Rainbow Chart" style="width:100%; border-radius:10px; margin-top:1.25rem; border:1px solid var(--border); display:block;">
+        <div class="source-link">Fuente: <a href="https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/" target="_blank" rel="noopener">BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)</a> — capturado el 2027-01-01</div>
+      </div>
+      
+    </div>
+  </section>
+  
+
+  
+  <section id="expertos">
+    <h2 class="section-title">Opiniones de expertos</h2>
+    
+    <details class="card expert-card disclosure" open>
+      <summary>
+        <div class="expert-head">
+          <div>
+            <div class="expert-id">Darius Dale</div>
+            <div class="expert-affil">Fundador y CEO de 42 Macro</div>
+          </div>
+          <span class="stance-pill bullish">bullish</span>
+        </div>
+      </summary>
+      <div class="disclosure-body">
+        <blockquote class="quote">“We think that surprising and dramatic easing in 2027 and beyond is still on the table.”</blockquote>
+        
+        <div class="source-link"><a href="https://longbridge.com/news/306324685" target="_blank" rel="noopener">Ver fuente</a></div>
+        
+      </div>
+    </details>
+    
+    <details class="card expert-card disclosure" open>
+      <summary>
+        <div class="expert-head">
+          <div>
+            <div class="expert-id">Reserva Federal de EE.UU. (FOMC)</div>
+            <div class="expert-affil">Comunicado oficial de política monetaria, 9 de diciembre de 2026</div>
+          </div>
+          <span class="stance-pill bearish">bearish</span>
+        </div>
+      </summary>
+      <div class="disclosure-body">
+        <blockquote class="quote">“The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent.”</blockquote>
+        
+        <div class="source-link"><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" target="_blank" rel="noopener">Ver fuente</a></div>
+        
+      </div>
+    </details>
+    
+  </section>
+  
+
+  
+  <section id="previsiones">
+    <h2 class="section-title">Previsiones</h2>
+    <div class="outlook-grid">
+      <div class="card outlook-card"><h3>Corto plazo</h3><p>El precio en vivo (USD 49.321,05) está prácticamente plano tras el round-trip completo del rally de ayer: subió hasta USD 51.000-51.692 por la noche y se revirtió a USD 49.213,78 antes de la tarde del 31-dic. Esto confirma, por ahora, que USD 50.000-52.000 sigue siendo resistencia (no la rompió de forma sostenida) y que el piso de consolidación de los últimos días (~USD 48.000-49.900) se mantiene vigente. El Fear & Greed Index sigue en 19 ('Extreme Fear') por segundo día -sin señales de cambio de convicción. Niveles a vigilar en el muy corto plazo (vía Admiral Markets): soporte en ~USD 46.500 (media móvil de 20 días) y USD 44.472 (mínimo del 21-dic); resistencia en USD 51.023 y ~USD 57.100.</p></div>
+      <div class="card outlook-card"><h3>Mediano plazo</h3><p>Enero de 2027 trae un calendario macro cargado -empleo de EE.UU. (8-ene), IPC (13-ene), decisión de la Fed (27-ene) y vencimiento de opciones de BTC (29-ene)- tras la subida de tasas del 9-dic a 4-4,25% y minutas hawkish del 30-dic que apuntan a más subidas en 2027 (mediana del dot plot: 4,6%, según Schwab). Esto es un contexto más restrictivo del que el reporte de ayer había descrito. En paralelo, la pausa de Strategy tras 8 semanas de compras consecutivas (855.000 BTC sin cambios desde el 21-dic) es una señal nueva y aún no confirmada como táctica o estructural -el próximo filing semanal (esperado para la semana del 4 de enero) será la primera oportunidad de contrastarla. Los flujos de ETF siguen sin poder verificarse en fuente primaria (farside.co.uk y sosovalue.com, 403 por tercer día); la cifra de '-USD 348,1M el 31-dic' que circula en varias fuentes secundarias se descarta por corresponder a datos de 2025, no de 2026. CoinShares mantiene su proyección de un rango USD 60.000-90.000 para 2027 hasta que la inflación ceda con claridad -sin cambios desde reportes anteriores.</p></div>
+      <div class="card outlook-card"><h3>Largo plazo</h3><p>Sin cambios desde el reporte de ayer: Standard Chartered proyecta USD 100.000 para fines de 2027 (recortado desde USD 200.000 el 4-dic); Bernstein mantiene un caso base de USD 150.000 para mediados de 2027; Galaxy Research proyecta hasta USD 250.000 para fines de 2027 como escenario alto. No se encontraron actualizaciones de ninguna de estas tres firmas desde los reportes anteriores. Darius Dale (42 Macro) ofrece una lectura cualitativa bullish adicional: espera que 2027 sea 'un gran año' para Bitcoin, con un piso de mercado formándose en los próximos meses y una eventual flexibilización monetaria 'sorprendente y dramática' -una tesis en tensión directa con la postura hawkish que la propia Fed confirmó el 9-dic. Sin desarrollos nuevos en la narrativa cuántica/Anthropic ni en la propuesta 'Waystone' desde el 30-dic.</p></div>
+    </div>
+  </section>
+  
+
+  
+  <section id="recomendaciones">
+    <h2 class="section-title">Recomendaciones y estrategias</h2>
+    
+    <div class="card rec-card">
+      <span class="risk-pill bajo">riesgo bajo</span>
+      <div>
+        <div class="rec-title">No citar la cifra de '-USD 348,1M de flujo de ETF el 31-dic' que circula en cobertura secundaria -corresponde a 2025</div>
+        <p class="rec-desc">Rastreada hasta su fuente original (Blockonomi/SoSoValue), la cifra describe el 31 de diciembre de 2025, no de 2026 (el AUM total reportado es incompatible con el precio actual de BTC). Validar cualquier cifra de flujo de ETF citada por agregadores contra el año exacto de publicación antes de usarla, no solo contra la fecha del día que menciona.</p>
+      </div>
+    </div>
+    
+    <div class="card rec-card">
+      <span class="risk-pill medio">riesgo medio</span>
+      <div>
+        <div class="rec-title">Monitorear el próximo filing semanal de Strategy (esperado la semana del 4 de enero) para ver si la pausa de compras se mantiene</div>
+        <p class="rec-desc">La pausa reportada hoy (semana del 21-27 dic, 855.000 BTC sin cambios) corta una racha de 8 semanas consecutivas de compras, pero ninguna de las dos fuentes que la corroboran da una razón explícita. Sin el próximo dato, no se puede distinguir entre una pausa táctica (ej. periodo de blackout por una colocación de acciones, un patrón visto en pausas anteriores de la compañía) y un cambio de apetito.</p>
+      </div>
+    </div>
+    
+    <div class="card rec-card">
+      <span class="risk-pill bajo">riesgo bajo</span>
+      <div>
+        <div class="rec-title">Distinguir la subida de tasas del 9-dic (confirmada en fuente primaria) de cualquier expectativa de recorte futuro</div>
+        <p class="rec-desc">El reporte de ayer describió de forma imprecisa la postura de la Fed como una expectativa de recorte. La fuente primaria (federalreserve.gov) confirma una subida de 25pb a 4-4,25% el 9-dic, con guía (vía resumen de Schwab del dot plot) hacia más subidas en 2027, no recortes -salvo que se trate de una tesis de analista específica (ej. Darius Dale), que debe presentarse como tal y no como consenso.</p>
+      </div>
+    </div>
+    
+  </section>
+  
+
+  
+  <section id="fuentes">
+    <h2 class="section-title">Fuentes</h2>
+    <ul class="sources-list">
+      
+      <li><a href="https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/" target="_blank" rel="noopener">Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000 (Motley Fool/Nasdaq)</a></li>
+      
+      <li><a href="https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm" target="_blank" rel="noopener">Federal Reserve press release, December 9, 2026 (subida de tasas a 4-4,25%)</a></li>
+      
+      <li><a href="https://www.schwab.com/learn/story/fomc-meeting" target="_blank" rel="noopener">FOMC Meeting summary and dot plot reading (Schwab)</a></li>
+      
+      <li><a href="https://forklog.com/en/strategy-halts-bitcoin-purchases-after-eight-weeks-of-accumulation/" target="_blank" rel="noopener">Strategy Halts Bitcoin Purchases After Eight Weeks of Accumulation (Forklog, filing del 28-dic)</a></li>
+      
+      <li><a href="https://blockonomi.com/bitcoin-etfs-close-the-year-with-348m-outflow-ibit-and-arkb-dominate-exits/" target="_blank" rel="noopener">Bitcoin ETFs Close the Year With $348M Outflow (Blockonomi/SoSoValue) -identificado como dato del 31-dic-2025, no 2026</a></li>
+      
+      <li><a href="https://admiralmarkets.com/analytics/traders-blog/bitcoin-january-2027" target="_blank" rel="noopener">Bitcoin in January 2027: 6 Dates That Could Shake BTC (Admiral Markets)</a></li>
+      
+      <li><a href="https://longbridge.com/news/306324685" target="_blank" rel="noopener">Bitcoin Poised For 'Great' 2027 as Fed Eyes Aggressive Rate Cuts, Expert Says (Darius Dale, 42 Macro, vía Longbridge/Benzinga)</a></li>
+      
+    </ul>
+  </section>
+  
+
+  <footer class="brand-footer">
+    <span>Yirafa Labs — reporte generado el 2027-01-01</span>
+    <span>Uso informativo, no constituye asesoría financiera</span>
+  </footer>
+</div>
+
+<script src="assets/vendor/chart.umd.min.js"></script>
+<script>
+  const INDICATORS = [{"as_of": "07:10 UTC", "change": "-0.00", "chart_type": "line", "current_value": "USD 49.321,05", "data": {"labels": ["26-dic", "27-dic", "28-dic", "29-dic", "30-dic", "31-dic", "01-ene"], "values": [49297.64, 49236.99, 48965.03, 48033.08, 49938.2, 49938.2, 49321.05]}, "description": "Cotizaci\u00f3n diaria de los \u00faltimos 7 d\u00edas, con el punto de hoy actualizado al precio en vivo. Los cierres del 30-dic y 31-dic resultaron id\u00e9nticos en la fuente (Yahoo Finance) -el mismo patr\u00f3n de hueco de dato en activos 24/7 ya documentado en el workflow, que el tool compensa con forward-fill preservando la fecha real. El precio de hoy est\u00e1 pr\u00e1cticamente plano frente al cierre (revertido) de ayer, tras el round-trip del rally de \u0027Waystone\u0027.", "name": "Precio BTC-USD (\u00faltima semana)", "unit": "USD"}, {"as_of": "07:10 UTC", "change": "+0", "chart_type": "gauge", "current_value": "19 (Extreme Fear)", "data": {"labels": ["Fear \u0026 Greed"], "values": [19]}, "description": "\u00cdndice de sentimiento del mercado cripto (alternative.me), 0 = miedo extremo, 100 = codicia extrema.", "name": "Fear \u0026 Greed Index", "unit": "puntos"}];
+  const PALETTE = ['#C87E28', '#2a78d6', '#1baf7a', '#8f5cd1', '#c0392b'];
+
+  Chart.defaults.font.family = "'Bricolage Grotesque', system-ui, sans-serif";
+  Chart.defaults.color = '#68687F';
+
+  INDICATORS.forEach((ind, i) => {
+    if (!ind.data || !ind.data.labels || !ind.data.values) return;
+    const canvas = document.getElementById('chart-' + i);
+    if (!canvas) return;
+    const color = PALETTE[i % PALETTE.length];
+
+    if (ind.chart_type === 'gauge') {
+      const max = Math.max(...ind.data.values, 100);
+      const value = ind.data.values[ind.data.values.length - 1];
+      new Chart(canvas, {
+        type: 'doughnut',
+        data: {
+          labels: [ind.name, 'resto'],
+          datasets: [{
+            data: [value, Math.max(max - value, 0)],
+            backgroundColor: [color, '#DCDCE8'],
+            borderWidth: 0,
+          }],
+        },
+        options: {
+          rotation: -90,
+          circumference: 180,
+          cutout: '75%',
+          plugins: { legend: { display: false }, tooltip: { enabled: true } },
+        },
+      });
+      return;
+    }
+
+    new Chart(canvas, {
+      type: ind.chart_type === 'bar' ? 'bar' : 'line',
+      data: {
+        labels: ind.data.labels,
+        datasets: [{
+          label: ind.name,
+          data: ind.data.values,
+          borderColor: color,
+          backgroundColor: ind.chart_type === 'bar' ? color : color + '33',
+          borderRadius: 4,
+          fill: ind.chart_type !== 'bar',
+          tension: 0.35,
+          pointRadius: 3,
+          pointHoverRadius: 5,
+          borderWidth: 2,
+        }],
+      },
+      options: {
+        responsive: true,
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            backgroundColor: '#0F0F1E',
+            titleFont: { weight: '700' },
+            padding: 10,
+            cornerRadius: 8,
+            callbacks: {
+              label: (ctx) => ` ${ctx.formattedValue} ${ind.unit || ''}`.trim(),
+            },
+          },
+        },
+        scales: {
+          x: { grid: { display: false }, border: { color: '#DCDCE8' } },
+          y: { grid: { color: '#F0F0F8' }, border: { display: false } },
+        },
+      },
+    });
+  });
+
+  const FEAR_GREED = {"classification": "Extreme Fear", "color": "#d03b3b", "timestamp": "2027-01-01T00:00:00+00:00", "value": 19};
+  const fgCanvas = document.getElementById('chart-feargreed');
+  if (FEAR_GREED && fgCanvas) {
+    new Chart(fgCanvas, {
+      type: 'doughnut',
+      data: {
+        labels: [FEAR_GREED.classification, 'resto'],
+        datasets: [{
+          data: [FEAR_GREED.value, 100 - FEAR_GREED.value],
+          backgroundColor: [FEAR_GREED.color, '#DCDCE8'],
+          borderWidth: 0,
+        }],
+      },
+      options: {
+        rotation: -90,
+        circumference: 180,
+        cutout: '75%',
+        plugins: {
+          legend: { display: false },
+          tooltip: {
+            callbacks: { label: () => ` ${FEAR_GREED.classification}: ${FEAR_GREED.value}/100` },
+          },
+        },
+      },
+    });
+  }
+</script>
+</body>
+</html>
