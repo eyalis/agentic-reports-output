@@ -1,133 +1,114 @@
 {
   "topic": "Bitcoin (BTC-USD)",
-  "date": "2027-01-01",
-  "generated_at": "1 de enero de 2027, 07:10 UTC",
-  "executive_summary": "BTC cotiza en vivo a USD 49.321,05 (07:10 UTC), prácticamente plano (-0,00%) frente al cierre previo de Yahoo -el precio completó un viaje de ida y vuelta: el rally de ayer (impulsado por revisiones a la propuesta cuántica 'Waystone' y liquidaciones de cortos) llegó a tocar USD 51.000-51.692 durante la noche del 30-31 dic, pero se revirtió por completo antes de la apertura estadounidense del 31-dic, cerrando la jornada en USD 49.213,78 según Motley Fool/Nasdaq -confirmando que la zona de USD 50.000-52.000 que Glassnode marcó como resistencia pesada el 30-dic efectivamente contuvo el rally, no lo validó. Motley Fool atribuye la reversión a factores macro: reportes de posibles ataques militares de EE.UU. a Irán que empujaron al petróleo al alza (presión inflacionaria) y rendimientos de bonos del Tesoro en ascenso tras las minutas hawkish de la Fed del 30-dic. Dos correcciones importantes al contraste con el reporte de ayer: primero, la decisión de la Fed del 9 de diciembre fue una **subida** de tasas de 25pb a 4-4,25% (confirmado directamente en la fuente primaria, federalreserve.gov), no el recorte que el reporte de ayer describió de forma imprecisa -el dot plot, según el resumen de Schwab, apunta a al menos dos subidas adicionales en 2027 (mediana 4,6%). Segundo, Strategy sí presentó un Form 8-K el 28 de diciembre (no detectado en el reporte de ayer, que afirmó erróneamente que no había filing nuevo desde el 21-dic): la semana del 21 al 27 de diciembre no hubo compras de BTC -corta la racha de 8 semanas consecutivas de compras-, con las tenencias sin cambios en 855.000 BTC (corroborado por dos fuentes independientes, Benzinga y Forklog). Sobre flujos de ETF: farside.co.uk y sosovalue.com siguen devolviendo error 403 en acceso directo por tercer día consecutivo; una cifra de '-USD 348,1M el 31-dic' que circula en cobertura secundaria (Blockonomi, citada también por CryptoSlate) resultó, al verificar la fuente, corresponder al 31 de diciembre de **2025** (el AUM total y el % de market cap reportados no son compatibles con el precio actual de BTC) -un caso concreto del riesgo de contaminación de fecha que el workflow ya documentaba, y que se descarta explícitamente en vez de citarlo como dato de hoy. El Fear & Greed Index se mantiene sin cambios en 19 ('Extreme Fear') por segundo día consecutivo. Sin desarrollos nuevos en la propuesta cuántica 'Waystone' desde las revisiones del 30-dic de Matt Corallo -los desarrolladores siguen apuntando a fin de enero de 2027 para BIPs concretos. Como novedad de cara adelante: se identificó un calendario de catalizadores para enero 2027 (empleo EE.UU. 8-ene, IPC 13-ene, BoJ 22-ene, decisión de la Fed 27-ene, PIB/PCE 28-ene, vencimiento de opciones de BTC 29-ene) útil para el seguimiento de los próximos reportes.",
+  "date": "2027-01-02",
+  "generated_at": "2 de enero de 2027, 07:10 UTC",
+  "executive_summary": "BTC cotiza en vivo a USD 46.898,77 (07:10 UTC), -0,93% frente al cierre previo de Yahoo (USD 47.337,44) -pero comparado con el precio en vivo de ayer a la misma hora (USD 49.321,05), la caída acumulada en las últimas 24 horas es de aproximadamente -4,9%, la más pronunciada de la semana. La causa, según al menos dos medios especializados (TheCryptoBasic y ETHNews, ambos con fecha 1-2 de enero) es una intensificación del mismo hilo narrativo de fin de año: nuevos ataques militares de EE.UU./Israel contra Irán, confirmados por Trump el 1-ene, que profundizan el sell-off de bonos del Tesoro y la presión inflacionaria vía petróleo ya documentados el 30-31 de diciembre -no se trata de un catalizador nuevo independiente, sino de una escalada del mismo. CoinDesk vincula además la caída a nuevos aranceles al cobre anunciados por Trump, aunque esa atribución específica no pudo verificarse con el artículo completo (bloqueo de acceso) y se trata con confianza media. El movimiento vino acompañado de liquidaciones forzadas de futuros: TheCryptoBasic cita datos de CoinGlass por USD 198,18 millones en 24 horas, de los cuales USD 181,54 millones en posiciones largas; ETHNews señala que cerca del 80% de esas liquidaciones ocurrió en las últimas cuatro horas antes de su publicación, compatible con un episodio de desapalancamiento rápido. El Fear & Greed Index cayó de 19 a 12 ('Extreme Fear'), su nivel más bajo en esta serie de reportes. En materia de flujos de ETF, farside.co.uk, sosovalue.com y defillama.com siguen devolviendo error 403 -tercer día o más sin poder verificar en fuente primaria- y reapareció en cobertura secundaria (CryptoSlate) la misma cifra de '-USD 348,1 millones el 31-dic' que el reporte de ayer ya había identificado como dato contaminado de 2025: se descarta de nuevo explícitamente. Sin filing nuevo de Strategy desde el 8-K del 28-dic (confirmado); el próximo se espera la semana del 4 de enero. Sin desarrollos nuevos en la propuesta cuántica 'Waystone' desde el 30-dic. Como aporte nuevo de contexto, se identificó un análisis de Matt Weller (Global Head of Research, StoneX/FOREX.com, 22-dic) con una lectura técnica bajista para el primer trimestre de 2027, que cobra relevancia a la luz de la caída de hoy.",
   "recent_context": [
     {
-      "heading": "Nuevo: el rally de ayer se revirtió por completo -la resistencia de USD 50.000-52.000 se confirma como tal",
-      "body": "El repunte impulsado por el anuncio de revisiones a 'Waystone' (ver reporte de ayer) llevó el precio hasta un máximo de USD 51.000-51.692 durante la madrugada del 30 al 31 de diciembre. Sin embargo, las ganancias se desvanecieron antes de la apertura del mercado estadounidense del 31-dic: según Motley Fool/Nasdaq, BTC cerró la tarde del 31-dic en USD 49.213,78 (-1,46% en el día), de vuelta por debajo de USD 50.000. El mismo artículo atribuye la reversión a dos factores macro que se impusieron sobre el optimismo cuántico: (1) reportes de posibles ataques militares de EE.UU. a Irán, que presionaron al alza el precio del petróleo y con ello las expectativas de inflación, y (2) un ascenso en los rendimientos de bonos del Tesoro tras las minutas hawkish de la Fed publicadas el mismo 30-dic. Los ETFs spot cerraron la jornada en verde pese a la caída del activo subyacente (IBIT +2,05%, FBTC +1,98%), una divergencia que el artículo no explica en detalle. El precio en vivo de hoy (USD 49.321,05, 07:10 UTC) se ubica prácticamente en el mismo nivel del cierre revertido de ayer -no hay continuación de la caída ni recuperación del rally, solo estabilización tras el round-trip.",
-      "sources": ["https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/"]
+      "heading": "Nuevo: caída de ~5% en 24h por escalada de los ataques de EE.UU./Israel a Irán, con liquidaciones en cascada",
+      "body": "BTC pasó de USD 49.321,05 (precio en vivo de ayer, 07:10 UTC) a USD 46.898,77 hoy a la misma hora, una caída de ~4,9% en 24 horas -la más pronunciada desde que se sigue esta serie de reportes. TheCryptoBasic (2-ene) titula 'Trump Confirms New US Strikes on Iran as Bitcoin Trades Near $47,000' y cita datos de CoinGlass de USD 198,18 millones liquidados en futuros en 24 horas, USD 181,54 millones de ellos en posiciones largas; el propio artículo matiza que 'los datos de mercado por sí solos no establecen que la acción militar haya causado todo el selloff'. ETHNews (2-ene, citando a Reuters) reporta que BTC 'cayó por debajo de USD 47.000 el 2 de enero cuando Estados Unidos e Israel reanudaron operaciones militares contra Irán', y agrega que 'aproximadamente el 80% de las liquidaciones reportadas en 24 horas ocurrió en las últimas cuatro horas', consistente con un episodio de desapalancamiento rápido. CoinDesk, por su parte, vincula la caída también a un sell-off del mercado de bonos y a nuevos aranceles al cobre anunciados por Trump -esa atribución específica no pudo verificarse con el artículo completo (bloqueo de acceso al origen) y se trata con confianza media. No se encontró ningún catalizador nuevo e independiente (regulación, hackeo, problema de exchange): es la misma narrativa de Irán/bonos/inflación del 30-31 de diciembre, ahora intensificada por ataques confirmados.",
+      "sources": ["https://thecryptobasic.com/2027/01/02/trump-confirms-new-us-strikes-on-iran-as-bitcoin-trades-near-47000/", "https://ethnews.com/bitcoin-falls-below-47000-as-u-s-iran-strikes-drag-crypto-lower/"]
     },
     {
-      "heading": "Corrección: la Fed subió tasas el 9-dic (no las recortó) -el reporte de ayer lo describió de forma imprecisa",
-      "body": "Verificado directamente en la fuente primaria (federalreserve.gov): el FOMC decidió el 9 de diciembre de 2026 subir la tasa de referencia en 1/4 de punto porcentual, a un rango de 4 a 4,25% ('The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent'), con voto 12-0. El comunicado oficial no da guía explícita sobre el camino futuro de tasas, pero el resumen de Schwab sobre el 'dot plot' de la misma reunión señala que el Comité espera al menos dos subidas adicionales en 2027, con una mediana proyectada de 4,6%. El reporte de ayer citó la tasa correctamente (4-4,25%) pero describió erróneamente la expectativa de mercado como un 'recorte adicional de 25pb en enero' -la evidencia primaria apunta en la dirección contraria (sesgo hawkish, más subidas, no recortes). Esto es relevante para contextualizar por qué el rally de ayer se revirtió: las minutas hawkish del 30-dic (que refuerzan esta misma postura) fueron uno de los dos factores macro que el análisis de Motley Fool señala como causa de la reversión del precio.",
-      "sources": ["https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm", "https://www.schwab.com/learn/story/fomc-meeting"]
+      "heading": "Sin cambios: flujos de ETF siguen bloqueados en fuente primaria, y reaparece la cifra contaminada de '-USD 348,1M el 31-dic'",
+      "body": "farside.co.uk, sosovalue.com y defillama.com devolvieron error HTTP 403 en los tres intentos de hoy -mismo bloqueo reportado ayer, ahora extendido a una tercera fuente. Como alerta específica: la cifra de '-USD 348,1 millones el 31 de diciembre', que el reporte de ayer rastreó hasta un artículo de Blockonomi fechado realmente en 31-dic-**2025** (no 2026) y descartó por ese motivo, reapareció hoy en cobertura de CryptoSlate sobre flujos de ETF de fin de año. No fue posible abrir el artículo completo de CryptoSlate (bloqueo de acceso) para confirmar el año exacto que cita, pero dado que es la misma cifra exacta ya identificada como contaminada, se recomienda seguir descartándola como dato de 2026 hasta verificación directa. No se encontró ninguna cifra de flujo de ETF del 31-dic-2026 o 1-ene-2027 que se pueda confirmar como genuina.",
+      "sources": ["https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026/"]
     },
     {
-      "heading": "Corrección: Strategy sí presentó un 8-K el 28-dic -no detectado en el reporte de ayer- y cortó su racha de compras de 8 semanas",
-      "body": "El reporte de ayer afirmó que no se encontró ningún Form 8-K nuevo de Strategy entre el 28 y 31 de diciembre. Una investigación más profunda de hoy encontró que sí existe: presentado el 28 de diciembre de 2026, cubre la semana del 21 al 27 de diciembre, y muestra que Strategy **no compró BTC** esa semana -corta una racha de 8 semanas consecutivas de compras-, con tenencias totales sin cambios en 855.000 BTC. El dato está corroborado por dos fuentes independientes (Benzinga y Forklog, con cifras idénticas). En la misma semana, la compañía recaudó USD 300M en ventas de acciones, gastó USD 242,6M en recompra de su acción preferente STRC, y sumó el remanente (USD 57,4M) a sus reservas de caja (USD 1,14B en cuenta de efectivo en USD + USD 3,64B reservados para pago de dividendos e intereses de deuda al 27-dic). Ninguna de las dos fuentes reporta una razón explícita de la pausa ni declaraciones de Michael Saylor al respecto -se trata como una pausa táctica no confirmada hasta que se vea el próximo filing semanal.",
-      "sources": ["https://forklog.com/en/strategy-halts-bitcoin-purchases-after-eight-weeks-of-accumulation/"]
+      "heading": "Sin cambios: Strategy sin filing nuevo desde el 28-dic; próximo esperado la semana del 4 de enero",
+      "body": "Confirmado: no se encontró ningún Form 8-K ni declaración nueva de Strategy desde el filing del 28-dic (semana del 21-27 dic, sin compras, 855.000 BTC sin cambios, reportado en el informe de ayer). El próximo filing semanal sigue esperado para la semana del 4 de enero de 2027 -sin adelantos ni novedades."
     },
     {
-      "heading": "Caso de contaminación de fecha detectado y descartado: la cifra de '-USD 348,1M el 31-dic' de flujos de ETF corresponde a 2025, no a 2026",
-      "body": "Siguiendo la recomendación del reporte de ayer de tratar con cautela cualquier cifra de flujo de ETF no verificada en la fuente primaria, hoy se reintentó el acceso directo a farside.co.uk y sosovalue.com: ambos siguen devolviendo error HTTP 403 por tercer día consecutivo. Varias fuentes secundarias (incluyendo un resumen de CryptoSlate) citan una cifra de '-USD 348,1M' para ETFs de BTC el 31 de diciembre. Al rastrear la fuente original de esa cifra (Blockonomi, citando a SoSoValue, con desglose completo por fondo: IBIT -USD 99,05M, ARKB -USD 76,53M, GBTC -USD 69,09M, FBTC -USD 66,58M, etc.), el artículo está fechado el 1 de enero de **2026** y describe el 31 de diciembre de **2025** -no 2026. La pista reveladora: el AUM total reportado (USD 113,29B, 6,47% del market cap de BTC) es incompatible con el precio actual de BTC (~USD 49.300); a ese precio, un AUM de esa magnitud implicaría un market cap total de BTC muy superior al real. Se descarta explícitamente esta cifra como dato de hoy -es el mismo patrón de contaminación de fecha en cobertura agregada de IA que el workflow ya documentaba como riesgo, ahora confirmado en un caso concreto.",
-      "sources": ["https://blockonomi.com/bitcoin-etfs-close-the-year-with-348m-outflow-ibit-and-arkb-dominate-exits/"]
+      "heading": "Sin cambios: propuesta cuántica 'Waystone' sin desarrollos desde el 30-dic",
+      "body": "No se encontraron anuncios nuevos de los desarrolladores de Bitcoin sobre 'Waystone' desde las revisiones del 30-dic ya reportadas. Sigue vigente el horizonte de fin de enero de 2027 para BIPs concretos, sin fecha de activación definida."
     },
     {
-      "heading": "Sin cambios: propuesta cuántica 'Waystone' sin desarrollos nuevos desde las revisiones del 30-dic",
-      "body": "No se encontraron anuncios nuevos de Matt Corallo, Pieter Wuille u otros desarrolladores de Bitcoin fechados después del 30-31 de diciembre sobre 'Waystone' o su rival 'Hashstone'. Los desarrolladores siguen apuntando a fines de enero de 2027 para empezar a redactar BIPs concretos de firmas resistentes a cuántica, sin fecha de activación definida -mismo horizonte reportado ayer."
-    },
-    {
-      "heading": "Sin cambios: Fear & Greed Index se mantiene en 19 ('Extreme Fear') por segundo día consecutivo",
-      "body": "Tras el salto de 10 a 19 reportado el 31-dic (el mayor salto de la semana en ese momento), el índice no mostró más movimiento hoy pese al round-trip de precio de ayer -el mercado sigue leyendo el episodio como cobertura de cortos puntual, no como un cambio de convicción compradora de fondo."
-    },
-    {
-      "heading": "Nuevo (de cara adelante): calendario de catalizadores macro/cripto para enero de 2027",
-      "body": "Un análisis publicado el 25-dic por Admiral Markets identifica seis fechas clave para enero de 2027: informe de empleo de EE.UU. (8-ene), IPC de EE.UU. (13-ene), decisión del Banco de Japón (22-ene), decisión de tasas de la Fed (27-ene, 19:00 GMT), PIB del 4T y PCE de diciembre (28-ene) y vencimiento mensual de opciones de BTC (29-ene, 08:00 GMT). El mismo análisis ubica niveles de referencia técnica: resistencia en USD 51.023 (máximo del 9-dic), ~USD 57.100 (media móvil de 50 días) y USD 61.417 (máximo del 1-dic); soporte en ~USD 46.500 (media móvil de 20 días), USD 44.472 (mínimo del 21-dic) y USD 42.478 (mínimo del 16-dic). El propio artículo advierte que estos niveles tienen un margen de error alto.",
-      "sources": ["https://admiralmarkets.com/analytics/traders-blog/bitcoin-january-2027"]
+      "heading": "Nuevo contexto: lectura técnica bajista de StoneX (Matt Weller) para el primer trimestre de 2027",
+      "body": "Un análisis de Matt Weller, Global Head of Research en StoneX (matriz de FOREX.com), publicado el 22 de diciembre, advierte que 'puede ser difícil que Bitcoin suba de forma significativa, especialmente en los primeros [meses] del año' y que 'el camino de menor resistencia sigue siendo a la baja', señalando un posible soporte técnico cerca de USD 39.000. Para mejorar la lectura de largo plazo, Weller plantea que haría falta un rebote por encima de ~USD 53.000, idealmente junto con una resolución al problema de seguridad criptográfica vinculado a la narrativa cuántica (la misma que cubre 'Waystone'); sin ese rebote temprano, advierte que 'cualquier fallo en formar un piso a comienzos de 2027 efectivamente \"rompería\" el gráfico' de su patrón cíclico de referencia. Esta lectura, publicada antes de la caída de hoy, cobra relevancia retrospectiva: el precio no ha logrado acercarse a esos USD 53.000 y, en cambio, se alejó más de ese nivel."
     }
   ],
   "indicators": [
     {
       "name": "Precio BTC-USD (última semana)",
-      "description": "Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo. Los cierres del 30-dic y 31-dic resultaron idénticos en la fuente (Yahoo Finance) -el mismo patrón de hueco de dato en activos 24/7 ya documentado en el workflow, que el tool compensa con forward-fill preservando la fecha real. El precio de hoy está prácticamente plano frente al cierre (revertido) de ayer, tras el round-trip del rally de 'Waystone'.",
+      "description": "Cotización diaria de los últimos 7 días, con el punto de hoy actualizado al precio en vivo. La serie muestra una caída sostenida desde el cierre del 31-dic (USD 49.323,19) hasta hoy, pasando por un cierre del 1-ene ya notablemente más bajo (USD 47.345,85) -confirmando que la caída no fue un evento puntual de unas horas sino una tendencia que se extendió durante todo el día de ayer hasta hoy.",
       "chart_type": "line",
       "data": {
-        "labels": ["26-dic", "27-dic", "28-dic", "29-dic", "30-dic", "31-dic", "01-ene"],
-        "values": [49297.64, 49236.99, 48965.03, 48033.08, 49938.20, 49938.20, 49321.05]
+        "labels": ["27-dic", "28-dic", "29-dic", "30-dic", "31-dic", "01-ene", "02-ene"],
+        "values": [49236.99, 48965.03, 48033.08, 49938.20, 49323.19, 47345.85, 46898.77]
       },
       "unit": "USD",
-      "current_value": "USD 49.321,05",
-      "change": "-0.00",
+      "current_value": "USD 46.898,77",
+      "change": "-0.93",
       "as_of": "07:10 UTC"
     },
     {
       "name": "Fear & Greed Index",
-      "description": "Índice de sentimiento del mercado cripto (alternative.me), 0 = miedo extremo, 100 = codicia extrema.",
+      "description": "Índice de sentimiento del mercado cripto (alternative.me), 0 = miedo extremo, 100 = codicia extrema. Cayó de 19 a 12 en un día, su nivel más bajo en esta serie de reportes.",
       "chart_type": "gauge",
       "data": {
         "labels": ["Fear & Greed"],
-        "values": [19]
+        "values": [12]
       },
       "unit": "puntos",
-      "current_value": "19 (Extreme Fear)",
-      "change": "+0",
+      "current_value": "12 (Extreme Fear)",
+      "change": "-7",
       "as_of": "07:10 UTC"
     }
   ],
   "expert_opinions": [
+    {
+      "expert": "Matt Weller",
+      "affiliation": "Global Head of Research, StoneX / FOREX.com",
+      "quote": "it may be difficult for Bitcoin to move meaningfully higher, especially in the first [months] of the year... the path of least resistance remains to the downside",
+      "source_url": "https://www.forex.com/en-uk/news-and-analysis/2027-bitcoin-outlook-ai-security-narrative-set-to-weigh-throughout-q1/",
+      "stance": "bearish"
+    },
     {
       "expert": "Darius Dale",
       "affiliation": "Fundador y CEO de 42 Macro",
       "quote": "We think that surprising and dramatic easing in 2027 and beyond is still on the table.",
       "source_url": "https://longbridge.com/news/306324685",
       "stance": "bullish"
-    },
-    {
-      "expert": "Reserva Federal de EE.UU. (FOMC)",
-      "affiliation": "Comunicado oficial de política monetaria, 9 de diciembre de 2026",
-      "quote": "The Committee decided to raise the target range for the federal funds rate by 1/4 percentage point to 4 to 4-1/4 percent.",
-      "source_url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm",
-      "stance": "bearish"
     }
   ],
   "outlook": {
-    "short_term": "El precio en vivo (USD 49.321,05) está prácticamente plano tras el round-trip completo del rally de ayer: subió hasta USD 51.000-51.692 por la noche y se revirtió a USD 49.213,78 antes de la tarde del 31-dic. Esto confirma, por ahora, que USD 50.000-52.000 sigue siendo resistencia (no la rompió de forma sostenida) y que el piso de consolidación de los últimos días (~USD 48.000-49.900) se mantiene vigente. El Fear & Greed Index sigue en 19 ('Extreme Fear') por segundo día -sin señales de cambio de convicción. Niveles a vigilar en el muy corto plazo (vía Admiral Markets): soporte en ~USD 46.500 (media móvil de 20 días) y USD 44.472 (mínimo del 21-dic); resistencia en USD 51.023 y ~USD 57.100.",
-    "medium_term": "Enero de 2027 trae un calendario macro cargado -empleo de EE.UU. (8-ene), IPC (13-ene), decisión de la Fed (27-ene) y vencimiento de opciones de BTC (29-ene)- tras la subida de tasas del 9-dic a 4-4,25% y minutas hawkish del 30-dic que apuntan a más subidas en 2027 (mediana del dot plot: 4,6%, según Schwab). Esto es un contexto más restrictivo del que el reporte de ayer había descrito. En paralelo, la pausa de Strategy tras 8 semanas de compras consecutivas (855.000 BTC sin cambios desde el 21-dic) es una señal nueva y aún no confirmada como táctica o estructural -el próximo filing semanal (esperado para la semana del 4 de enero) será la primera oportunidad de contrastarla. Los flujos de ETF siguen sin poder verificarse en fuente primaria (farside.co.uk y sosovalue.com, 403 por tercer día); la cifra de '-USD 348,1M el 31-dic' que circula en varias fuentes secundarias se descarta por corresponder a datos de 2025, no de 2026. CoinShares mantiene su proyección de un rango USD 60.000-90.000 para 2027 hasta que la inflación ceda con claridad -sin cambios desde reportes anteriores.",
-    "long_term": "Sin cambios desde el reporte de ayer: Standard Chartered proyecta USD 100.000 para fines de 2027 (recortado desde USD 200.000 el 4-dic); Bernstein mantiene un caso base de USD 150.000 para mediados de 2027; Galaxy Research proyecta hasta USD 250.000 para fines de 2027 como escenario alto. No se encontraron actualizaciones de ninguna de estas tres firmas desde los reportes anteriores. Darius Dale (42 Macro) ofrece una lectura cualitativa bullish adicional: espera que 2027 sea 'un gran año' para Bitcoin, con un piso de mercado formándose en los próximos meses y una eventual flexibilización monetaria 'sorprendente y dramática' -una tesis en tensión directa con la postura hawkish que la propia Fed confirmó el 9-dic. Sin desarrollos nuevos en la narrativa cuántica/Anthropic ni en la propuesta 'Waystone' desde el 30-dic."
+    "short_term": "El precio en vivo (USD 46.898,77) confirma una caída acumulada de ~4,9% en 24 horas, la más fuerte de esta serie de reportes, atribuida por prensa especializada a una escalada de los ataques de EE.UU./Israel a Irán (confirmados por Trump el 1-ene) y a liquidaciones forzadas de futuros largos (USD 198-247M en 24h según distintas fuentes). El Fear & Greed Index se desplomó de 19 a 12 ('Extreme Fear'), su lectura más baja hasta ahora. El soporte de ~USD 46.500 (media móvil de 20 días, referencia de Admiral Markets) está siendo puesto a prueba directamente por el precio actual; por debajo, el siguiente nivel de referencia es USD 44.472 (mínimo del 21-dic). No hay señales en la cobertura de que el episodio de liquidaciones haya terminado.",
+    "medium_term": "El cuadro de enero 2027 se vuelve más tenso: a la agenda ya conocida (empleo EE.UU. 8-ene, IPC 13-ene, decisión de la Fed 27-ene) se suma ahora una escalada geopolítica activa con Irán, que según la cobertura de CoinDesk también estaría ligada a un sell-off de bonos del Tesoro y nuevos aranceles al cobre -aunque esta última atribución específica no pudo verificarse en fuente primaria-. Strategy sigue sin comprar BTC desde el 21-dic (855.000 BTC sin cambios); el filing de la semana del 4-ene será la primera oportunidad real de ver si la pausa se revierte en medio de la caída de precio, lo que sería una señal particularmente informativa dado el contexto de stress. Los flujos de ETF siguen sin poder verificarse en fuente primaria (farside.co.uk, sosovalue.com y defillama.com, los tres en 403); se descarta de nuevo la cifra de '-USD 348,1M el 31-dic' que reapareció hoy en cobertura secundaria, por ser la misma cifra ya identificada como correspondiente a 2025. CoinShares mantiene su proyección de un rango USD 60.000-90.000 para 2027 -sin actualización encontrada tras la caída de hoy.",
+    "long_term": "Sin cambios en las proyecciones de las firmas ya citadas en reportes anteriores: Standard Chartered USD 100.000 para fines de 2027, Bernstein USD 150.000 para mediados de 2027, Galaxy Research hasta USD 250.000 como escenario alto. Se suma hoy una lectura técnica bajista de Matt Weller (StoneX): sin un rebote por encima de ~USD 53.000 a comienzos de 2027 -que la caída de hoy aleja aún más-, advierte que el patrón cíclico de referencia que usa para su tesis de largo plazo quedaría 'roto', con soporte técnico posible cerca de USD 39.000 si el mercado no logra formar un piso pronto. Esto contrasta directamente con la postura bullish de Darius Dale (42 Macro, sin actualización desde el reporte anterior), que sigue esperando una flexibilización monetaria sorpresiva en 2027 -una tesis que, por ahora, no se refleja en el comportamiento del mercado ni en la política de tasas confirmada de la Fed."
   },
   "recommendations": [
     {
-      "title": "No citar la cifra de '-USD 348,1M de flujo de ETF el 31-dic' que circula en cobertura secundaria -corresponde a 2025",
-      "description": "Rastreada hasta su fuente original (Blockonomi/SoSoValue), la cifra describe el 31 de diciembre de 2025, no de 2026 (el AUM total reportado es incompatible con el precio actual de BTC). Validar cualquier cifra de flujo de ETF citada por agregadores contra el año exacto de publicación antes de usarla, no solo contra la fecha del día que menciona.",
+      "title": "Extremar cautela ante el apalancamiento tras el episodio de liquidaciones en cascada",
+      "description": "TheCryptoBasic y ETHNews reportan entre USD 198 y 247 millones (según fuente) en liquidaciones de futuros en 24 horas, con ~80% concentrado en las últimas horas antes de la publicación -un patrón de desapalancamiento rápido que puede amplificar movimientos de precio en ambas direcciones mientras persista la tensión geopolítica con Irán.",
+      "risk_level": "alto"
+    },
+    {
+      "title": "Seguir descartando la cifra de '-USD 348,1M de flujo de ETF el 31-dic' -reapareció hoy en CryptoSlate pero sigue siendo de 2025",
+      "description": "La misma cifra que el reporte de ayer rastreó hasta un artículo de Blockonomi fechado en 2025 (no 2026) volvió a circular hoy en cobertura de CryptoSlate sobre el cierre de año. No se pudo verificar el año exacto citado por CryptoSlate (bloqueo de acceso), pero al tratarse del mismo número exacto, se recomienda seguir tratándola como dato contaminado hasta confirmación directa en fuente primaria.",
       "risk_level": "bajo"
     },
     {
-      "title": "Monitorear el próximo filing semanal de Strategy (esperado la semana del 4 de enero) para ver si la pausa de compras se mantiene",
-      "description": "La pausa reportada hoy (semana del 21-27 dic, 855.000 BTC sin cambios) corta una racha de 8 semanas consecutivas de compras, pero ninguna de las dos fuentes que la corroboran da una razón explícita. Sin el próximo dato, no se puede distinguir entre una pausa táctica (ej. periodo de blackout por una colocación de acciones, un patrón visto en pausas anteriores de la compañía) y un cambio de apetito.",
+      "title": "Monitorear el filing semanal de Strategy de la semana del 4 de enero en el contexto de la caída actual",
+      "description": "Strategy no ha comprado BTC desde la semana del 21-dic. Ver si retoma compras, las mantiene pausadas, o incluso reduce exposición justo después de una caída de ~5% sería una señal mucho más informativa que en un periodo de precio estable -especialmente relevante dado que no ha habido declaraciones públicas de la compañía sobre la pausa.",
       "risk_level": "medio"
-    },
-    {
-      "title": "Distinguir la subida de tasas del 9-dic (confirmada en fuente primaria) de cualquier expectativa de recorte futuro",
-      "description": "El reporte de ayer describió de forma imprecisa la postura de la Fed como una expectativa de recorte. La fuente primaria (federalreserve.gov) confirma una subida de 25pb a 4-4,25% el 9-dic, con guía (vía resumen de Schwab del dot plot) hacia más subidas en 2027, no recortes -salvo que se trate de una tesis de analista específica (ej. Darius Dale), que debe presentarse como tal y no como consenso.",
-      "risk_level": "bajo"
     }
   ],
   "sources": [
     {
-      "title": "Crypto Market Today, Dec. 31: Bitcoin's Rally Fizzles as Prices Slip Below $50,000 (Motley Fool/Nasdaq)",
-      "url": "https://www.fool.com/coverage/stock-market-today/2026/12/31/crypto-market-today-dec-31-bitcoin-s-rally-fizzles-as-prices-slip-below-usd50-000-can-crypto-rebound-in-2027/"
+      "title": "Trump Confirms New US Strikes on Iran as Bitcoin Trades Near $47,000 (TheCryptoBasic, 2-ene-2027)",
+      "url": "https://thecryptobasic.com/2027/01/02/trump-confirms-new-us-strikes-on-iran-as-bitcoin-trades-near-47000/"
     },
     {
-      "title": "Federal Reserve press release, December 9, 2026 (subida de tasas a 4-4,25%)",
-      "url": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20261209a.htm"
+      "title": "Bitcoin Falls Below $47,000 as U.S.-Iran Strikes Drag Crypto Lower (ETHNews, 2-ene-2027, vía Reuters)",
+      "url": "https://ethnews.com/bitcoin-falls-below-47000-as-u-s-iran-strikes-drag-crypto-lower/"
     },
     {
-      "title": "FOMC Meeting summary and dot plot reading (Schwab)",
-      "url": "https://www.schwab.com/learn/story/fomc-meeting"
+      "title": "2027 Bitcoin Outlook: AI Security Narrative Set To Weigh Throughout Q1 (Matt Weller, StoneX/FOREX.com, 22-dic-2026)",
+      "url": "https://www.forex.com/en-uk/news-and-analysis/2027-bitcoin-outlook-ai-security-narrative-set-to-weigh-throughout-q1/"
     },
     {
-      "title": "Strategy Halts Bitcoin Purchases After Eight Weeks of Accumulation (Forklog, filing del 28-dic)",
-      "url": "https://forklog.com/en/strategy-halts-bitcoin-purchases-after-eight-weeks-of-accumulation/"
-    },
-    {
-      "title": "Bitcoin ETFs Close the Year With $348M Outflow (Blockonomi/SoSoValue) -identificado como dato del 31-dic-2025, no 2026",
-      "url": "https://blockonomi.com/bitcoin-etfs-close-the-year-with-348m-outflow-ibit-and-arkb-dominate-exits/"
-    },
-    {
-      "title": "Bitcoin in January 2027: 6 Dates That Could Shake BTC (Admiral Markets)",
-      "url": "https://admiralmarkets.com/analytics/traders-blog/bitcoin-january-2027"
+      "title": "US Spot Bitcoin ETFs Head For First Annual Net Outflow (CryptoNews, contexto de cierre de año, citando a Farside Investors)",
+      "url": "https://cryptonews.com/news/us-spot-bitcoin-etfs-first-annual-net-outflow-2026/"
     },
     {
       "title": "Bitcoin Poised For 'Great' 2027 as Fed Eyes Aggressive Rate Cuts, Expert Says (Darius Dale, 42 Macro, vía Longbridge/Benzinga)",
@@ -136,16 +117,16 @@
   ],
   "crypto_extras": {
     "fear_greed": {
-      "value": 19,
+      "value": 12,
       "classification": "Extreme Fear",
       "color": "#d03b3b",
-      "timestamp": "2027-01-01T00:00:00+00:00"
+      "timestamp": "2027-01-02T00:00:00+00:00"
     },
     "btc_rainbow": {
       "image": ".tmp/bitcoin-btc-rainbow.png",
       "source": "BlockchainCenter.net (Dynamic Bitcoin Rainbow Chart)",
       "source_url": "https://www.blockchaincenter.net/en/bitcoin-rainbow-chart/",
-      "captured_at": "2027-01-01"
+      "captured_at": "2027-01-02"
     }
   }
 }
